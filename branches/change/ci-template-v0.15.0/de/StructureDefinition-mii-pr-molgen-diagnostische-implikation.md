@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_MolGen_DiagnostischeImplikation |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_MolGen_DiagnostischeImplikation |
 
  
 Dieses Profil beschreibt den Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit. 
@@ -133,7 +133,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   "name" : "MII_PR_MolGen_DiagnostischeImplikation",
   "title" : "MII PR MolGen Diagnostische Implikation",
   "status" : "active",
-  "date" : "2026-11-27T14:15:51+00:00",
+  "date" : "2026-11-30T08:53:57+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

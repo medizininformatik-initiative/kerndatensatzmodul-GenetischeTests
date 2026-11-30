@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_MolGen_Mikrosatelliteninstabilitaet |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_MolGen_Mikrosatelliteninstabilitaet |
 
  
 Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem CG STU3 MolecularBiomarker-Profil 
@@ -110,7 +110,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   "name" : "MII_PR_MolGen_Mikrosatelliteninstabilitaet",
   "title" : "MII PR MolGen Mikrosatelliteninstabilität",
   "status" : "active",
-  "date" : "2026-11-27T14:15:51+00:00",
+  "date" : "2026-11-30T08:53:57+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

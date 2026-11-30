@@ -3,7 +3,7 @@ MII_IG_MolGen : Validation Results
 
 err = 2080, warn = 962, info = 3744, broken links = 0
 IG Publisher Version: 3.0.7 Out of date - current version is 3.0.8
-Generated Fri Nov 27 14:24:14 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen)
+Generated Mon Nov 30 09:00:26 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen)
  Build Errors : 34 / 109 / 0
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/Bundle-mii-exa-befund-bundle-1-braf : 0 / 75 / 100
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/Bundle-mii-exa-befund-bundle-befund-2-nipbl-clinical : 0 / 79 / 83
@@ -7324,9 +7324,9 @@ WARNING: ValueSet/mii-vs-molgen-familiaere-linie: ValueSet.jurisdiction[0].codin
 WARNING: ValueSet/mii-vs-molgen-familiaere-linie: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
 WARNING: Resource: The resource ValueSet/mii-vs-molgen-familiaere-linie should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-molgen-familiaere-linie'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: 62a5972f-adea-4368-bba0-96e1898e13ef
+Information: X-Request-Id: 456028ea-2fa0-4451-b1cb-8e1c04266143
 WARNING: ValueSet.where(id = 'mii-vs-molgen-familiaere-linie'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: c68c606d-827c-45e0-82b5-ff7292af1afa
+Information: X-Request-Id: 141dbd0f-a04e-4188-908a-b7a73dbaf86d
 
 
 == fsh-generated/resources/ValueSet-mii-vs-molgen-family-member-snomed.json ==
@@ -7336,9 +7336,9 @@ WARNING: ValueSet/mii-vs-molgen-family-member-snomed: ValueSet.jurisdiction[0].c
 WARNING: ValueSet/mii-vs-molgen-family-member-snomed: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
 WARNING: Resource: The resource ValueSet/mii-vs-molgen-family-member-snomed should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-molgen-family-member-snomed'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: 5a44cdaa-25f0-41a5-8858-dadec8b2f134
+Information: X-Request-Id: a2b854f9-c8dc-4acc-90d8-172af7d40cb8
 WARNING: ValueSet.where(id = 'mii-vs-molgen-family-member-snomed'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: ef504f84-1440-489a-8509-121627dbc105
+Information: X-Request-Id: 9ccbe433-1a0f-4fb0-8f1f-d773fa641efa
 
 
 == fsh-generated/resources/ValueSet-mii-vs-molgen-verwandtschaftsgrad.json ==
@@ -7348,9 +7348,9 @@ WARNING: ValueSet/mii-vs-molgen-verwandtschaftsgrad: ValueSet.jurisdiction[0].co
 WARNING: ValueSet/mii-vs-molgen-verwandtschaftsgrad: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
 WARNING: Resource: The resource ValueSet/mii-vs-molgen-verwandtschaftsgrad should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-molgen-verwandtschaftsgrad'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: fa5b41e6-0ab3-4923-a5df-2c92931ec8a8
+Information: X-Request-Id: 3bb3712a-fcb2-4484-9f36-bd7c01301719
 WARNING: ValueSet.where(id = 'mii-vs-molgen-verwandtschaftsgrad'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: d2a8704a-3955-4959-a40c-1bcedcd7b9fa
+Information: X-Request-Id: b79602bb-b579-4209-8473-a2d894355eab
 
 
 == fsh-generated/resources/ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.json ==
@@ -7360,9 +7360,9 @@ WARNING: ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis: ValueSet.jurisdictio
 WARNING: ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
 WARNING: Resource: The resource ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-molgen-verwandtschaftsverhaeltnis'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: 71ec2b69-5276-46d1-bbf7-7ce278498da2
+Information: X-Request-Id: 96f2b001-576e-49e0-a046-fbd5aaf0b788
 WARNING: ValueSet.where(id = 'mii-vs-molgen-verwandtschaftsverhaeltnis'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250701' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/900000000000207008/version/20260701, http://snomed.info/sct/900000000000207008/version/20240701, http://snomed.info/sct/11000274103/version/20261115, or http://snomed.info/sct/11010000107/version/20261021
-Information: X-Request-Id: c6edf182-5bff-42b5-8c8f-d6ea47d1e2cc
+Information: X-Request-Id: af2757c7-61ff-4aed-9c10-6e0bdbd44d57
 
 
 == input/resources/Parameters-expansion-manifest.json ==

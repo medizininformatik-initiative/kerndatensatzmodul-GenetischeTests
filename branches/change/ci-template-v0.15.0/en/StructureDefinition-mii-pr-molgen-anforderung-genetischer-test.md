@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test | *Version*:2027.0.0-ballot.rc1 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_MolGen_AnforderungGenetischerTest |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_MolGen_AnforderungGenetischerTest |
 
  
 Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst. 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-anf
   "name" : "MII_PR_MolGen_AnforderungGenetischerTest",
   "title" : "MII PR MolGen Anforderung genetischer Test",
   "status" : "active",
-  "date" : "2026-11-27T14:15:51+00:00",
+  "date" : "2026-11-30T08:53:57+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
