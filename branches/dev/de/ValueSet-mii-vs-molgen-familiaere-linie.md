@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-familiaere-linie | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-09-11 | *Maschinenlesbarer Name*:MII_VS_MolGen_FamiliaereLinie |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_MolGen_FamiliaereLinie |
 
  
 ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen. 
@@ -23,6 +23,8 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -41,7 +43,7 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
   "name" : "MII_VS_MolGen_FamiliaereLinie",
   "title" : "MII VS MolGen Familiäre Linie",
   "status" : "active",
-  "date" : "2026-09-11T11:03:31+00:00",
+  "date" : "2026-11-30T17:56:17+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
