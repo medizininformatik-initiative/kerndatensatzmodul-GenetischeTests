@@ -15,8 +15,7 @@ the MII IG template package
 (`de.medizininformatikinitiative.template`) in `ig.ini` — **today by repository
 URL** (`template = https://github.com/medizininformatik-initiative/ig-template-mii-kds`;
 the IG Publisher fetches the released `main` at build time), because that
-package has no registry release yet. The vendored local folder
-`template = #ig-template` remains the offline/reproducibility fallback, and the
+package has no registry release yet. The
 endgame is `template = de.medizininformatikinitiative.template#<version>` once
 the package is published (see
 [`docs/recipes/switch-template-to-published.md`](docs/recipes/switch-template-to-published.md)
@@ -70,13 +69,11 @@ Author identity is the configured human committer.
   The interim template URL in `ig.ini` is the one sanctioned exception — it
   follows the template's released `main` by design (see `ig.ini`'s header);
   the published package pin restores strict pinning.
-- **`ig-template/` is a machine-synced mirror**, maintained by
-  `scripts/sync-ig-template.sh` (`--check` fails on drift; `sync-ig-template.yml`
-  runs it). It is the offline/reproducibility fallback (`template = #ig-template`)
-  behind the default URL form in `ig.ini`. Never hand-edit it, and never rewrite
-  the `template =` line into a package pin — `scripts/first-run-bootstrap.sh`
-  tells module owners to leave that line alone until the package is published.
-  Fix the source in `ig-template-mii-kds` and re-sync.
+- **The IG template is not vendored here.** `ig.ini` references
+  [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds) by URL; there is no
+  `ig-template/` folder to sync. Template fixes go to that repository, not
+  into this module. Never rewrite the `template =` line into a package pin
+  before the package is published.
 - **The single convention checker** is `wiki-consistency-check` +
   `scripts/convention-check.mjs` (placeholder-aware). Do not add a second
   metadata linter. `convention-check.yml` also runs `scripts/language-model-check.sh`
