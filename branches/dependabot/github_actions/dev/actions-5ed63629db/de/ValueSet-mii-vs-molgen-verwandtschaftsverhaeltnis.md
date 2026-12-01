@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-10-14 | *Maschinenlesbarer Name*:MII_VS_MolGen_Verwandtsverhaeltnis |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_MolGen_Verwandtsverhaeltnis |
 
  
 ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen. 
@@ -43,7 +43,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "name" : "MII_VS_MolGen_Verwandtsverhaeltnis",
   "title" : "MII VS MolGen Verwandtschaftsverhaeltnis",
   "status" : "active",
-  "date" : "2026-10-14T10:26:12+00:00",
+  "date" : "2026-11-30T23:59:05+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

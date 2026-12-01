@@ -5,6 +5,8 @@
 
 ## Profile
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese Seite listet die FHIR-Profile des Moduls **Molekulargenetischer Befundbericht** (Namenskonvention `MII_PR_<Modul>_<Name>`, siehe [`docs/recipes/add-a-profile.md`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-GenetischeTests/blob/main/docs/recipes/add-a-profile.md) in diesem Repository sowie die MII-Namenskonventionen). Die Extensions des Moduls stehen auf der Seite [Extensions](extensions.md).
 
 ### Profil-Vererbungshierarchie

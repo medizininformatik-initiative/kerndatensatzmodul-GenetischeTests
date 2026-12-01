@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsverhaeltnis | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-10-14 | *Maschinenlesbarer Name*:MII_EX_MolGen_Verwandtschaftsverhaeltnis |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_MolGen_Verwandtschaftsverhaeltnis |
 
 Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.
 
@@ -82,7 +82,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
   "name" : "MII_EX_MolGen_Verwandtschaftsverhaeltnis",
   "title" : "MII EX MolGen Verwandtschaftsverhaeltnis",
   "status" : "active",
-  "date" : "2026-10-14T10:26:12+00:00",
+  "date" : "2026-11-30T23:59:05+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

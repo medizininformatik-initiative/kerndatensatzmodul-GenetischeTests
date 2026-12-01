@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-family-member-snomed | *Version*:2027.0.0-ballot.rc1 |
-| Active as of 2026-10-14 | *Computable Name*:MII_VS_MolGen_FamilyMember_SNOMED |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_MolGen_FamilyMember_SNOMED |
 
  
 The ValueSet contains codes for related family member types from SNOMED CT. 
@@ -43,7 +43,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "name" : "MII_VS_MolGen_FamilyMember_SNOMED",
   "title" : "MII VS MolGen Family Member SNOMED",
   "status" : "active",
-  "date" : "2026-10-14T10:26:12+00:00",
+  "date" : "2026-11-30T23:59:05+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
