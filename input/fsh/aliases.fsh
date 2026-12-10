@@ -47,7 +47,7 @@ Alias: $v3-RoleCode-vs = http://terminology.hl7.org/ValueSet/v3-PersonalRelation
 
 
 // ---- appended from mii-kds-module-template v0.13.0 (aliases.fsh) during the IG-template migration; module definitions win ----
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────
