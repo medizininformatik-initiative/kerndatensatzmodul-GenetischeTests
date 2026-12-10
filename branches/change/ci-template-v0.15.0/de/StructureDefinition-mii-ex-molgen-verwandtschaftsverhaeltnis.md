@@ -74,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
   "name" : "MII_EX_MolGen_Verwandtschaftsverhaeltnis",
   "title" : "MII EX MolGen Verwandtschaftsverhaeltnis",
   "status" : "active",
-  "date" : "2026-12-10T10:45:25+00:00",
+  "date" : "2026-12-10T17:51:52+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
