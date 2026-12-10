@@ -24,8 +24,6 @@ The ValueSet contains codes for related family member types from SNOMED CT.
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Beschreibung der obigen Tabelle(n)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -43,7 +41,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "name" : "MII_VS_MolGen_FamilyMember_SNOMED",
   "title" : "MII VS MolGen Family Member SNOMED",
   "status" : "active",
-  "date" : "2026-12-10T17:51:52+00:00",
+  "date" : "2026-12-10T18:44:30+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

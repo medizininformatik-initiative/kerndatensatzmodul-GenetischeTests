@@ -24,8 +24,6 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -43,7 +41,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "name" : "MII_VS_MolGen_FamiliaereLinie",
   "title" : "MII VS MolGen Familiäre Linie",
   "status" : "active",
-  "date" : "2026-12-10T17:51:52+00:00",
+  "date" : "2026-12-10T18:44:30+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
