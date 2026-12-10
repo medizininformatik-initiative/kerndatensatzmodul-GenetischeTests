@@ -25,7 +25,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | image/png | [https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png) | Exome Coverage Distribution Plot |
+| * | png | [https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png) | Exome Coverage Distribution Plot |
 
 
 

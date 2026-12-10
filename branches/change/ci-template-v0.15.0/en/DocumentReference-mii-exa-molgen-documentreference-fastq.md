@@ -25,7 +25,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | application/gzip | [https://www.medizininformatik-initiative.de/fhir/files/sample_R1.fastq.gz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/sample_R1.fastq.gz) | Forward reads |
+| * | gzip | [https://www.medizininformatik-initiative.de/fhir/files/sample_R1.fastq.gz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/sample_R1.fastq.gz) | Forward reads |
 
 
 > **content**
@@ -35,7 +35,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | application/gzip | [https://www.medizininformatik-initiative.de/fhir/files/sample_R2.fastq.gz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/sample_R2.fastq.gz) | Reverse reads |
+| * | gzip | [https://www.medizininformatik-initiative.de/fhir/files/sample_R2.fastq.gz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/sample_R2.fastq.gz) | Reverse reads |
 
 
 

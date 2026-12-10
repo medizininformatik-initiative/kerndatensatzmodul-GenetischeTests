@@ -25,7 +25,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | text/plain | [https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed) | Agilent SureSelect Human All Exon V7 Target Regions |
+| * | plain | [https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed) | Agilent SureSelect Human All Exon V7 Target Regions |
 
 
 
