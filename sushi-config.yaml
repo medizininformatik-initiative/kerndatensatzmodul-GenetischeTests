@@ -277,7 +277,7 @@ dependencies:
   # Bumped 2026-09-01 to the 2027 ballot release candidate (there is no released
   # 2027.0.0 yet; dist-tags.latest still points at 2026.0.0). Measured: identical
   # canonical set, no artefact removed, this module's generated resources byte-identical.
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot.rc3
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
 
   # Source pin: 1.5.x, resolved to 1.5.4 at migration time.
   # Bumped 2026-09-01 to 1.6.0 -- a FINAL release and the registry's dist-tags.latest.
@@ -299,15 +299,15 @@ dependencies:
   # Source pin was 6.1.x, resolved to 6.1.0 at migration time. Bumped 2026-09-02 to
   # 7.3.0 by maintainer decision - the major jump the migration deliberately did not
   # make on its own. 7.3.0 is dist-tags.latest and what the module template pins.
-  hl7.terminology.r4: 7.3.0
+  hl7.terminology.r4: 7.5.0
 
   # Template machinery, NOT source identity (migration skill step 3): the template's
   # CRMI meta.profile claims require this package. Gate A.
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
 
   # Pinned directly against the IG Publisher's auto-injection; SUSHI resolved "latest"
   # to 5.3.0 at the source baseline, so this freezes the state that was measured.
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
