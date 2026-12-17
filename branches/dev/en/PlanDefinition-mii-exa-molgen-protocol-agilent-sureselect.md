@@ -1,18 +1,6 @@
-# Agilent SureSelect Human All Exon V7 Protocol - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Agilent SureSelect Human All Exon V7 Protocol**
+# Agilent SureSelect Human All Exon V7 Protocol - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## PlanDefinition: Agilent SureSelect Human All Exon V7 Protocol 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/PlanDefinition/mii-exa-molgen-protocol-agilent-sureselect | *Version*:2027.0.0-ballot.rc1 |
-| Active as of 2026-11-30 | *Computable Name*:AgilentSureSelectV7 |
-
- 
-Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome 
 
 -------
 
@@ -20,20 +8,46 @@ Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the hu
 
 -------
 
-* **Actions: **: **Url: **
-  * : [Agilent SureSelect Human All Exon V7 Kit Protocol](PlanDefinition-mii-exa-molgen-protocol-agilent-sureselect.md)
-* **Actions: **: **Version: **
-  * : 2027.0.0-ballot.rc1
-* **Actions: **: **Title: **
-  * : Agilent SureSelect Human All Exon V7 Kit Protocol
-* **Actions: **: **Date: **
-  * : 2026-11-30 17:56:17+0000
-* **Actions: **: **Publisher: **
-  * : Medizininformatik-Initiative
-* **Actions: **: **Description: **
-  * : Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome
-* **Actions: **: **Jurisdiction: **
-  * : DE
+* Metadata: Title
+  * ?: Agilent SureSelect Human All Exon V7 Kit Protocol
+* Metadata: Version
+  * ?: 2027.0.0-ballot.1
+* Metadata: Jurisdiction
+  * ?: Germany
+* Metadata: Steward (Publisher)
+  * ?: Medizininformatik-Initiative
+* Metadata: Steward Contact
+  * ?: Medizininformatik-Initiative
+* Metadata: Description
+  * ?: Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome
+* Metadata: Type
+  * ?: Protocol
+* Metadata: PlanDefinition Action
+* Metadata: Title
+  * ?: DNA Fragmentation
+* Metadata: Description
+  * ?: Fragment genomic DNA to 150-200bp using Covaris
+* Metadata: PlanDefinition Action
+* Metadata: Title
+  * ?: Library Preparation
+* Metadata: Description
+  * ?: End repair, A-tailing, adapter ligation
+* Metadata: PlanDefinition Action
+* Metadata: Title
+  * ?: Hybridization
+* Metadata: Description
+  * ?: Hybridize with SureSelect baits for 24 hours at 65°C
+* Metadata: PlanDefinition Action
+* Metadata: Title
+  * ?: Capture
+* Metadata: Description
+  * ?: Streptavidin bead capture and washing
+* Metadata: PlanDefinition Action
+* Metadata: Title
+  * ?: Amplification
+* Metadata: Description
+  * ?: PCR amplification of captured library
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 
@@ -44,7 +58,7 @@ Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the hu
   "resourceType" : "PlanDefinition",
   "id" : "mii-exa-molgen-protocol-agilent-sureselect",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/PlanDefinition/mii-exa-molgen-protocol-agilent-sureselect",
-  "version" : "2027.0.0-ballot.rc1",
+  "version" : "2027.0.0-ballot.1",
   "name" : "AgilentSureSelectV7",
   "title" : "Agilent SureSelect Human All Exon V7 Kit Protocol",
   "type" : {
@@ -55,7 +69,7 @@ Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the hu
     }]
   },
   "status" : "active",
-  "date" : "2026-11-30T17:56:17+00:00",
+  "date" : "2026-12-17T09:44:04+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

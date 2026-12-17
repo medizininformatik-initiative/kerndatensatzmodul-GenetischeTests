@@ -1,8 +1,4 @@
-# mii-exa-molgen-specimen-1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-specimen-1**
+# mii-exa-molgen-specimen-1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Specimen: mii-exa-molgen-specimen-1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot.rc2&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)
+Profil: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
 
 **identifier**: `https://biobank.uk-musterstadt.de/fhir/sid/proben`/5432
 
@@ -20,7 +16,7 @@ Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?
 
 **type**: Tissue specimen from colon (specimen)
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 ### Collections
 

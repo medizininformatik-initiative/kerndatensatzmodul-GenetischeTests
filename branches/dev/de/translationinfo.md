@@ -1,7 +1,4 @@
-# Hinweise zur Übersetzung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Hinweise zur Übersetzung**
+# Hinweise zur Übersetzung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Hinweise zur Übersetzung
 

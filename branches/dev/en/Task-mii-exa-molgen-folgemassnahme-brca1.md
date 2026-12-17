@@ -1,8 +1,4 @@
-# Empfohlene Folgemaßnahme bei BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Empfohlene Folgemaßnahme bei BRCA1 Variante**
+# Empfohlene Folgemaßnahme bei BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Task: Empfohlene Folgemaßnahme bei BRCA1 Variante
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profiles: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.md) version: 2027.0.0-ballot.rc1, [Followup Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-followup-recommendation.html) version: 3.0.0
+Profiles: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.md) version: 2027.0.0-ballot.1, [Followup Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-followup-recommendation.html) version: 3.0.0
 
-**basedOn**: [ServiceRequest Molecular genetic test (procedure)](ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.md)
+**basedOn**: [ServiceRequest Panelanalyse TruRisk®-V3 mit NGS basierter CNV-Analyse Bestimmung des Polygenen Risikoscores (PRS) für Brustkrebs](ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.md)
 
 **status**: Requested
 
@@ -24,7 +20,7 @@ Profiles: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-m
 
 **description**: Eine genetische Beratung hinsichtlich einer gezielten Testung leiblicher Familienmitglieder wird empfohlen.
 
-**for**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-brca1.md)
+**for**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 
 
@@ -35,7 +31,7 @@ Profiles: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-m
   "resourceType" : "Task",
   "id" : "mii-exa-molgen-folgemassnahme-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/followup-recommendation|3.0.0"]
   },
   "basedOn" : [{

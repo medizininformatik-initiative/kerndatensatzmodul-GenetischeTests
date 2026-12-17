@@ -1,8 +1,4 @@
-# BRAF Variante Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **BRAF Variante Diagnostische Implikation**
+# BRAF Variante Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Observation: BRAF Variante Diagnostische Implikation
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0-ballot.rc1, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
+Profils: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0-ballot.1, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
 
 **status**: Final
 
@@ -20,11 +16,11 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
 
 **code**: Diagnostic Implication
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **effective**: 2022-04-07
 
-**performer**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**performer**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 **derivedFrom**: [Observation Genetic variant assessment](Observation-mii-exa-molgen-variante-1.md)
 
@@ -44,7 +40,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-diagnostische-implikation-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"]
   },
   "status" : "final",

@@ -1,8 +1,4 @@
-# Anforderung Whole Exome Sequencing - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Anforderung Whole Exome Sequencing**
+# Anforderung Whole Exome Sequencing - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example ServiceRequest: Anforderung Whole Exome Sequencing
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **status**: Completed
 
@@ -20,11 +16,11 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: Whole exome sequence analysis in Blood or Tissue by Molecular genetics method
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **authoredOn**: 2024-01-10
 
-**requester**: [Practitioner Klaus Müller ](Practitioner-mii-exa-molgen-practitioner-ordering.md)
+**requester**: [Klaus Müller (https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids#54321)](Practitioner-mii-exa-molgen-practitioner-ordering.md)
 
 **reasonCode**: Unklare Entwicklungsverzögerung mit Dysmorphiezeichen, V.a. genetisches Syndrom nach unauffälliger Chromosomenanalyse und Array-CGH
 
@@ -37,7 +33,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-wes",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "status" : "completed",
   "intent" : "order",

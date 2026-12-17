@@ -1,8 +1,4 @@
-# Anforderung BRAF Genetische Testung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Anforderung BRAF Genetische Testung**
+# Anforderung BRAF Genetische Testung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel ServiceRequest: Anforderung BRAF Genetische Testung
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -22,11 +18,11 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: BRAF: Exon 15 (Codon 600)
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **authoredOn**: 2022-04-07
 
-**requester**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 **reasonCode**: Adenocarcinoma of anorectum (disorder)
 
@@ -43,7 +39,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "status" : "active",
   "intent" : "order",

@@ -1,8 +1,4 @@
-# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
+# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Guidance for Implementers
 

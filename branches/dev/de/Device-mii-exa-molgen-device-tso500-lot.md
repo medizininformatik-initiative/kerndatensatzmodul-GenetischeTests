@@ -1,8 +1,4 @@
-# TSO500 v2 Kit Lot 20240518 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TSO500 v2 Kit Lot 20240518**
+# TSO500 v2 Kit Lot 20240518 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Device: TSO500 v2 Kit Lot 20240518
 
@@ -14,7 +10,7 @@
 
 **identifier**: `https://www.medizininformatik-initiative.de/fhir/sid/lab-devices`/TSO500v2-LOT-20240518-A
 
-**definition**: [DeviceDefinition: identifier = https://www.medizininformatik-initiative.de/fhir/sid/panel-catalog#TSO500-v2; manufacturer[x] = Illumina Inc.; modelNumber = 20130527; type = ; version = 2](DeviceDefinition-mii-exa-molgen-devicedef-tso500.md)
+**definition**: [DeviceDefinition: identifier = https://www.medizininformatik-initiative.de/fhir/sid/panel-catalog#TSO500-v2; manufacturer[x] = Illumina Inc.; modelNumber = 20130527; type = Comprehensive genomic profiling capture panel; version = 2](DeviceDefinition-mii-exa-molgen-devicedef-tso500.md)
 
 **status**: Active
 

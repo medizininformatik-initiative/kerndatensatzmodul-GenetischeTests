@@ -1,8 +1,4 @@
-# TruSight Oncology 500 v2 Panel (DeviceDefinition) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TruSight Oncology 500 v2 Panel (DeviceDefinition)**
+# TruSight Oncology 500 v2 Panel (DeviceDefinition) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel DeviceDefinition: TruSight Oncology 500 v2 Panel (DeviceDefinition)
 

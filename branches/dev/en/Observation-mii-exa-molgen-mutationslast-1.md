@@ -1,8 +1,4 @@
-# Beispiel Mutationslast in Tumorprobe - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Mutationslast in Tumorprobe**
+# Beispiel Mutationslast in Tumorprobe - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Observation: Beispiel Mutationslast in Tumorprobe
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutationslast.md) version: 2027.0.0-ballot.rc1, [Molecular Biomarker](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-molecular-biomarker.html) version: 3.0.0
+Profiles: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutationslast.md) version: 2027.0.0-ballot.1, [Molecular Biomarker](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-molecular-biomarker.html) version: 3.0.0
 
 **status**: Final
 
@@ -20,9 +16,9 @@ Profiles: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutati
 
 **code**: Mutations/Megabase [# Ratio] in Tumor
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
-**performer**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**performer**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 **value**: 12 Mutations/Megabase (Details: UCUM code1/1000000{Base} = '1/1000000{Base}')
 
@@ -37,7 +33,7 @@ Profiles: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutati
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-mutationslast-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-biomarker|3.0.0"]
   },
   "status" : "final",

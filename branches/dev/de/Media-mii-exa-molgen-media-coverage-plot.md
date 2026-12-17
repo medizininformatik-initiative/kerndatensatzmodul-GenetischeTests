@@ -1,8 +1,4 @@
-# Coverage Plot - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Coverage Plot**
+# Coverage Plot - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Media: Coverage Plot
 
@@ -16,7 +12,7 @@
 
 **type**: Image
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **created**: 2024-01-20 10:00:00+0100
 
@@ -25,7 +21,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | png | [https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png) | Exome Coverage Distribution Plot |
+| * | png | [https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/plots/coverage_wes_2024001.png) | Exome Coverage Distribution Plot |
 
 
 

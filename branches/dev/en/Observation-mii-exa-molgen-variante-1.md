@@ -1,8 +1,4 @@
-# BRAF Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **BRAF Variante**
+# BRAF Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Observation: BRAF Variante
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.rc1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
-**basedOn**: [ServiceRequest Molecular genetic test (procedure)](ServiceRequest-mii-exa-molgen-anforderung-1.md)
+**basedOn**: [ServiceRequest BRAF: Exon 15 (Codon 600)](ServiceRequest-mii-exa-molgen-anforderung-1.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 **code**: Genetic variant assessment
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **effective**: 2022-04-07
 
@@ -63,7 +59,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "basedOn" : [{

@@ -1,8 +1,4 @@
-# FFPE-Tumorgewebe (NSCLC) fuer TSO500 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **FFPE-Tumorgewebe (NSCLC) fuer TSO500**
+# FFPE-Tumorgewebe (NSCLC) fuer TSO500 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Specimen: FFPE-Tumorgewebe (NSCLC) fuer TSO500
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot.rc2&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)
+Profil: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
 
 **identifier**: `https://www.charite.de/fhir/sid/bioproben`/specimen_tso500_ffpe_01
 
@@ -20,7 +16,7 @@ Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?
 
 **type**: Formalin-fixed paraffin-embedded tissue specimen
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **receivedTime**: 2024-05-16 09:20:00+0200
 

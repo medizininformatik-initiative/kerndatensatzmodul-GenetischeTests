@@ -1,8 +1,4 @@
-# Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs**
+# Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel ServiceRequest: Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/gen_test_03
 
@@ -24,11 +20,11 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: Panelanalyse TruRisk®-V3 mit NGS basierter CNV-Analyse Bestimmung des Polygenen Risikoscores (PRS) für Brustkrebs
 
-**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-brca1.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 **authoredOn**: 2022-11-01
 
-**requester**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 **reasonCode**: Family history of malignant neoplasm of breast (situation), Family history of malignant neoplasm of ovary (situation), Hereditary breast and/or ovarian cancer syndrome, BREAST-OVARIAN CANCER, FAMILIAL, SUSCEPTIBILITY TO, 1; BROVCA1
 
@@ -43,7 +39,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-trurisk-panel",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

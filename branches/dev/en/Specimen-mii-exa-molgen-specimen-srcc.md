@@ -1,8 +1,4 @@
-# mii-exa-molgen-specimen-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-specimen-srcc**
+# mii-exa-molgen-specimen-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Specimen: mii-exa-molgen-specimen-srcc
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot.rc2&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)
+Profile: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
 
 **identifier**: `https://www.charite.de/fhir/sid/bioproben`/00070024
 
@@ -20,7 +16,7 @@ Profile: [MII PR Biobank Specimen Bioprobe Core](https://simplifier.net/resolve?
 
 **type**: Blood specimen with edetic acid (specimen)
 
-**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-srcc.md)
+**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual))](Patient-mii-exa-molgen-patient-srcc.md)
 
 **receivedTime**: 2022-11-30
 

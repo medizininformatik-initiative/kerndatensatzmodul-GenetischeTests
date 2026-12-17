@@ -1,8 +1,4 @@
-# mii-exa-molgen-patient - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-patient**
+# mii-exa-molgen-patient - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Patient: mii-exa-molgen-patient
 
@@ -12,15 +8,15 @@
 
 -------
 
-Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))
+Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))
 
 -------
 
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Ids: | * Gesetzliche Krankenversicherung/Z234567890 (use: official, )
-* Private Krankenversicherung/123456 (use: secondary, )
+| Other Ids: | * Gesetzliche Krankenversicherung/Z234567890 (use: official)
+* Private Krankenversicherung/123456 (use: secondary)
  |
 | Alt. Name: | Haffer (Name changed for Marriage) |
 | Contact Detail | Anna-Louisa-Karsch Str. 2 Berlin DE-BE 10178 DE |

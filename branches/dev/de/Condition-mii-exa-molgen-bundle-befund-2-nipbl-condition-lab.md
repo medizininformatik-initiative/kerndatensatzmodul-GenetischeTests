@@ -1,8 +1,4 @@
-# mii-exa-molgen-bundle-befund-2-nipbl-condition-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-bundle-befund-2-nipbl-condition-lab**
+# mii-exa-molgen-bundle-befund-2-nipbl-condition-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Condition: mii-exa-molgen-bundle-befund-2-nipbl-condition-lab
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot.rc1/StructureDefinition-mii-pr-diagnose-condition.html)
+Profil: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-diagnose-condition.html)
 
 **clinicalStatus**: Active
 
@@ -20,13 +16,13 @@ Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github
 
 **code**: Angeborene Fehlbildungssyndrome, die vorwiegend mit Kleinwuchs einhergehen
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **recordedDate**: 2022-03-05 10:49:00+0100
 
-**recorder**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**recorder**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
-**asserter**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**asserter**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 
 

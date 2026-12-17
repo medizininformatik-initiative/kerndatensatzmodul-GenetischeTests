@@ -1,8 +1,4 @@
-# Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang**
+# Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel DiagnosticReport: Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang
 
@@ -12,23 +8,23 @@
 
 -------
 
-Profiles: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.0-ballot.rc1, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
+Profils: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.0-ballot.1, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
 
-## Genetic analysis report (Genetics) 
+### Genetic analysis report (Genetics) 
 
 | | |
 | :--- | :--- |
-| Subject | Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, )) |
-| Performer | [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
+| Subject | Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual)) |
+| Performer | [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
 
 **Report Details**
 
 * **Code**: [Diagnostic Implication](Observation-mii-exa-molgen-diagnostische-implikation-2.md)
-  * **Value**: 
+  * **Wert**: 
   * **Flags**: Final
   * **Relevant Time**: 2022-03-16
 * **Code**: [Genetic variant assessment](Observation-mii-exa-molgen-variante-2.md)
-  * **Value**: Present
+  * **Wert**: Present
   * **Flags**: Final
   * **Relevant Time**: 2022-03-16
 
@@ -43,7 +39,7 @@ Nachweis der pathogenen Variante c.2207del p.(Pro736Glnfs*58) (heterozygot) im N
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-molgen-befundbericht-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"]
   },
   "extension" : [{

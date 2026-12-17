@@ -1,8 +1,4 @@
-# mii-exa-molgen-patient-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-patient-srcc**
+# mii-exa-molgen-patient-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Patient: mii-exa-molgen-patient-srcc
 
@@ -12,7 +8,7 @@
 
 -------
 
-Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, ))
+Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual))
 
 -------
 

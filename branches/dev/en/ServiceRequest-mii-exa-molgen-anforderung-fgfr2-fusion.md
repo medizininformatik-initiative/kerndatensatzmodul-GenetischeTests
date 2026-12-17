@@ -1,8 +1,4 @@
-# mii-exa-molgen-anforderung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-anforderung-fgfr2-fusion**
+# mii-exa-molgen-anforderung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example ServiceRequest: mii-exa-molgen-anforderung-fgfr2-fusion
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/PRK4QE59A
 
@@ -24,11 +20,11 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: Therapierelevante genetische Veränderungen bei Intrahepatischem Gallengangskarzinom
 
-**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
+**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized: 3337167192 (use: usual))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
 
 **authoredOn**: 2022-11-30
 
-**requester**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 **reasonCode**: Intrahepatic bile duct carcinoma (disorder)
 
@@ -41,7 +37,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

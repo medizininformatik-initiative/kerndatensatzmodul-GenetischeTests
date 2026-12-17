@@ -1,8 +1,4 @@
-# Ordering Practitioner - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Ordering Practitioner**
+# Ordering Practitioner - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Practitioner: Ordering Practitioner
 
@@ -12,9 +8,9 @@
 
 -------
 
-**identifier**: `https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids`/54321
+Klaus Müller (https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids#54321)
 
-**name**: Klaus Müller 
+-------
 
 
 

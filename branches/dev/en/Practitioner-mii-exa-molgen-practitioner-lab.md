@@ -1,8 +1,4 @@
-# mii-exa-molgen-practitioner-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-practitioner-lab**
+# mii-exa-molgen-practitioner-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Practitioner: mii-exa-molgen-practitioner-lab
 
@@ -12,9 +8,13 @@
 
 -------
 
-**active**: true
+Dr. Daniel Schmidt(official)
 
-**name**: Dr. Daniel Schmidt(Official)
+-------
+
+| | |
+| :--- | :--- |
+| Active: | true |
 
 
 

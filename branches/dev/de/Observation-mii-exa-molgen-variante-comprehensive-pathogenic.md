@@ -1,8 +1,4 @@
-# KMT2A Pathogenic Variant from WES - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **KMT2A Pathogenic Variant from WES**
+# KMT2A Pathogenic Variant from WES - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Observation: KMT2A Pathogenic Variant from WES
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.rc1
+Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
 
 **code**: Genetic variant assessment
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **effective**: 2024-01-10
 
@@ -45,7 +41,7 @@ Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-comprehensive-pathogenic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"]
   },
   "status" : "final",
   "category" : [{

@@ -1,8 +1,4 @@
-# mii-exa-molgen-condition-nipbl-clinical - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-condition-nipbl-clinical**
+# mii-exa-molgen-condition-nipbl-clinical - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Condition: mii-exa-molgen-condition-nipbl-clinical
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot.rc1/StructureDefinition-mii-pr-diagnose-condition.html)
+Profil: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-diagnose-condition.html)
 
 **clinicalStatus**: Active
 
@@ -20,22 +16,22 @@ Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github
 
 **code**: Angeborene Fehlbildungssyndrome, die vorwiegend mit Kleinwuchs einhergehen
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **onset**: 2021-09-19 --> (ongoing)
 
 **recordedDate**: 2022-03-06 07:36:00+0100
 
-**recorder**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**recorder**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
-**asserter**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**asserter**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 ### Evidences
 
 | | |
 | :--- | :--- |
 | - | **Detail** |
-| * | [Diagnostic Report for 'Genetic analysis report' for '->Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))'](DiagnosticReport-mii-exa-molgen-befundbericht-2.md) |
+| * | [Diagnostic Report for 'Genetic analysis report' for '->Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))'](DiagnosticReport-mii-exa-molgen-befundbericht-2.md) |
 
 
 

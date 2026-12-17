@@ -1,14 +1,6 @@
-# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Startseite
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen | *Version*:2027.0.0-ballot.rc1 |
-| Active Stand: 2026-09-02 | *Maschinenlesbarer Name*:MII_IG_MolGen |
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
@@ -18,8 +10,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des KDS-Moduls
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-02 |
-| Version | 2027.0.0-ballot.rc1 (CalVer`YYYY.n.n`) |
+| Datum | 2026-09-16 |
+| Version | 2027.0.0-ballot.1 |
 | Status | active |
 | Realm | DE |
 
@@ -47,7 +39,26 @@ Wissenschaftlerinnen und Wissenschaftler, die KDS-Daten für die medizinische Fo
 
 Dieses Modul ist Teil des MII-Kerndatensatzes; die übrigen KDS-Module und ihre Abhängigkeiten sind unter [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/) beschrieben. Wie sich dieses Modul zu den anderen MII-Modulen verhält, beschreibt die [Anleitung für Implementierende](implementer-guidance.md).
 
+Dieser Leitfaden baut auf den folgenden Paketen auf. Die Tabelle stammt aus `dependencies:` in `sushi-config.yaml` und kann deshalb nicht von dem abweichen, was der Build tatsächlich auflöst:
+
+| | | |
+| :--- | :--- | :--- |
+| `hl7.fhir.uv.genomics-reporting` | `3.0.0` | HL7 Clinical Genomics Reporting STU3 — die internationale Basis, von der jedes genetische Profil hier abstammt |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
+| `de.basisprofil.r4` | `1.6.0` | Deutsche Basisprofile — Identifikatoren, Adressen, Versicherung |
+| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Basis — Patient, Encounter und die modulübergreifenden Grundlagen |
+| `de.medizininformatikinitiative.kerndatensatz.biobank` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Biobank — die Specimen-Profile, auf die die genomischen Studien verweisen |
+| `hl7.terminology.r4` | `7.3.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
+| `hl7.fhir.uv.crmi` | `2.0.0` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | HL7-Extension-Paket |
+
 Weitere FHIR-Implementierungsleitfäden finden sich in der offiziellen **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
+
+### Danksagung
+
+Zwölf der einundzwanzig Profile dieses Moduls leiten sich unmittelbar von [HL7 Clinical Genomics Reporting STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/) ab — Variante, Genotyp, Molekulare Konsequenz, Molekularer Biomarker, die beiden Implikationsprofile, GenomicStudy und GenomicStudyAnalysis und der Befundbericht selbst. Das fachliche Modell dahinter, die Komponentenstruktur, die Terminologiebindungen und die Benennung stammen von der **HL7 Clinical Genomics Working Group**. Dieses Modul schränkt ein, benennt auf Deutsch und ergänzt den MII-Kontext; es erfindet die Modellierung nicht neu.
+
+Das betrifft auch die Autorenangabe in den Artefakt-Metadaten. Die Artefakte dieses Moduls tragen eine [CRMI](https://hl7.org/fhir/uv/crmi/)-Auszeichnung, darunter `artifact-author`. Diese Angabe bezieht sich auf die **MII-spezifische Einschränkung**, nicht auf das zugrunde liegende Modell. Clinical Genomics Reporting führt selbst keine CRMI-Metadaten; die Auszeichnung hier ersetzt keine Urheberschaft und beansprucht keine.
 
 ### Impressum
 

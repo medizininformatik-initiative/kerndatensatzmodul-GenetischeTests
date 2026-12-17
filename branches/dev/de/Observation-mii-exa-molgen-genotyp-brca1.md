@@ -1,8 +1,4 @@
-# Genotyp BRCA1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Genotyp BRCA1**
+# Genotyp BRCA1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Observation: Genotyp BRCA1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.0-ballot.rc1, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
+Profils: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.0-ballot.1, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) 
 
 **code**: Genotype display name
 
-**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-brca1.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 **effective**: 2022-11-01
 
@@ -47,7 +43,7 @@ Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) 
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-genotyp-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"]
   },
   "status" : "final",

@@ -197,182 +197,579 @@
         <language value="de"/>
         <text>
           <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="PlanDefinition_mii-exa-molgen-protocol-agilent-sureselect"> </a>
-<div>
-    <table class="grid dict">
-        
-        <tr>
-            <th scope="row"><b>Id: </b></th>
-            <td style="padding-left: 4px;">mii-exa-molgen-protocol-agilent-sureselect</td>
-        </tr>
-        
+  <table class="narrative-table">
+    <tbody>
+<tr>
 
-        
 
-        
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
 
-        
 
-        
-        <tr>
-            <th scope="row"><b>Title: </b></th>
-            <td style="padding-left: 4px;">Agilent SureSelect Human All Exon V7 Kit Protocol</td>
-        </tr>
-        
+</tr>
 
-        
+<tr>
 
-        
 
-        
+<th scope="row" class="row-header">Title</th>
 
-        
-        <tr>
-            <th scope="row"><b>Type: </b></th>
-            <td style="padding-left: 4px;">
-                
-                    
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>system: </b> <span><a href="http://terminology.hl7.org/7.3.0/CodeSystem-plan-definition-type.html">http://terminology.hl7.org/CodeSystem/plan-definition-type</a></span>
-                        </p>
-                        
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>code: </b> <span>protocol</span>
-                        </p>
-                        
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>display: </b> <span>Protocol</span>
-                        </p>
-                        
-                    
-                
-                
-            </td>
-        </tr>
-        
 
-        
 
-        
+<td class="content-container">Agilent SureSelect Human All Exon V7 Kit Protocol</td>
 
-        
 
-        
-        <tr>
-            <th scope="row"><b>Description: </b></th>
-            <td style="padding-left: 4px;"><div><p>Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome</p>
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container"><div><p>Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome</p>
 </div></td>
-        </tr>
-        
 
-        
 
-        
+</tr>
 
-        
 
-        
 
-        
 
-        
 
-        
 
-        
 
-        
 
-        
 
-        
+<tr>
 
-        
 
-        
-        <tr>
-            <th scope="row"><b>Actions: </b></th>
-            <td style="padding-left: 4px;">
-                <table class="grid-dict">
-                    
-                    <tr>
-                        <td>
-                            
-                            <b> DNA Fragmentation:</b> Fragment genomic DNA to 150-200bp using Covaris
-                            
-                            <br/>
-                            
-                            
-                            
-                            
-                            
-                        </td>
-                    </tr>
-                    
-                    <tr>
-                        <td>
-                            
-                            <b> Library Preparation:</b> End repair, A-tailing, adapter ligation
-                            
-                            <br/>
-                            
-                            
-                            
-                            
-                            
-                        </td>
-                    </tr>
-                    
-                    <tr>
-                        <td>
-                            
-                            <b> Hybridization:</b> Hybridize with SureSelect baits for 24 hours at 65°C
-                            
-                            <br/>
-                            
-                            
-                            
-                            
-                            
-                        </td>
-                    </tr>
-                    
-                    <tr>
-                        <td>
-                            
-                            <b> Capture:</b> Streptavidin bead capture and washing
-                            
-                            <br/>
-                            
-                            
-                            
-                            
-                            
-                        </td>
-                    </tr>
-                    
-                    <tr>
-                        <td>
-                            
-                            <b> Amplification:</b> PCR amplification of captured library
-                            
-                            <br/>
-                            
-                            
-                            
-                            
-                            
-                        </td>
-                    </tr>
-                    
-                </table>
-            </td>
-        </tr>
-        
-    </table>
-</div>
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">
+    Protocol
+
+
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header">PlanDefinition Action</th>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">DNA Fragmentation</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container">Fragment genomic DNA to 150-200bp using Covaris</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header">PlanDefinition Action</th>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">Library Preparation</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container">End repair, A-tailing, adapter ligation</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header">PlanDefinition Action</th>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">Hybridization</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container">Hybridize with SureSelect baits for 24 hours at 65°C</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header">PlanDefinition Action</th>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">Capture</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container">Streptavidin bead capture and washing</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header">PlanDefinition Action</th>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">Amplification</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container">PCR amplification of captured library</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
 </div>
         </text>
         <name value="AgilentSureSelectV7"/>
@@ -487,7 +884,7 @@
         <id value="mii-exa-molgen-genomic-study-comprehensive-wes-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -532,7 +929,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-library-prep-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -583,7 +980,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-sequencing-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -634,7 +1031,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-bioinformatics-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -672,7 +1069,7 @@
       <ServiceRequest>
         <id value="mii-exa-molgen-anforderung-wes-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -714,7 +1111,7 @@
       <Observation>
         <id value="mii-exa-molgen-variante-comprehensive-pathogenic-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -813,7 +1210,7 @@
       <Observation>
         <id value="mii-exa-molgen-diagnostische-implikation-comprehensive-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1"/>
         </meta>
         <language value="de"/>
         <text>
@@ -908,7 +1305,7 @@
       <DiagnosticReport>
         <id value="mii-exa-molgen-befundbericht-comprehensive-wes-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.rc1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1"/>
           <profile value="http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"/>
         </meta>
         <language value="de"/>

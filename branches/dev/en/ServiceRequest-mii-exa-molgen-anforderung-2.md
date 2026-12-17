@@ -1,8 +1,4 @@
-# Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom**
+# Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example ServiceRequest: Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/gen_test_02
 
@@ -24,11 +20,11 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom (MIM122470),autosomal dominanter Erbgang
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **authoredOn**: 2022-03-16
 
-**requester**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 **reasonCode**: Premature infant (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
 
@@ -50,7 +46,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

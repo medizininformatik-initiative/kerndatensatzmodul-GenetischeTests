@@ -1,8 +1,4 @@
-# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Polygener Risiko Score BRCA1 Variante**
+# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example RiskAssessment: Polygener Risiko Score BRCA1 Variante
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **occurrence**: 2022-11-01
 
@@ -38,7 +34,7 @@ Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molge
   "resourceType" : "RiskAssessment",
   "id" : "mii-exa-molgen-prs-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.0-ballot.1"]
   },
   "status" : "final",
   "subject" : {

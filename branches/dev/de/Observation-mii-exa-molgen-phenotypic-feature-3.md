@@ -1,8 +1,4 @@
-# mii-exa-molgen-phenotypic-feature-3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-phenotypic-feature-3**
+# mii-exa-molgen-phenotypic-feature-3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Observation: mii-exa-molgen-phenotypic-feature-3
 
@@ -18,11 +14,11 @@
 
 **code**: Microcephaly
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **effective**: 2022-03-13 09:30:00+0100
 
-**performer**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**performer**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
 **value**: Present
 

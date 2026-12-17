@@ -6,10 +6,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>mii-exa-molgen-bundle-befund-2-nipbl - JSON Representation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1</title>
+    <title>mii-exa-molgen-bundle-befund-2-nipbl - JSON Representation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -23,9 +24,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -50,6 +51,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -65,10 +67,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"17.83"}
     h3,h4,h5,h6{--heading-prefix:"17.83"}</style>
@@ -141,10 +144,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.rc1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - Release
 
 
 
@@ -157,7 +160,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -246,13 +249,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/Bundle-mii-exa-molgen-bundle-befund-2-nipbl.json.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/Bundle-mii-exa-molgen-bundle-befund-2-nipbl.json.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -267,7 +270,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>mii-exa-molgen-bundle-befund-2-nipbl</b></li>
@@ -284,7 +287,8 @@
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0-ballot.rc1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
 
 
 
@@ -338,8 +342,8 @@
 
   <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a>" : "mii-exa-molgen-bundle-befund-2-nipbl",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a>" : "de",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-bundle-befund-2-nipbl",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a>" : "transaction",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.timestamp">timestamp</a>" : "2022-11-21T14:44:00+01:00",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>" : [
@@ -347,9 +351,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-patient-2",
       "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a>" : "mii-exa-molgen-patient-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-patient-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>" : [
@@ -399,7 +403,7 @@
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.use">use</a>" : "official",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>" : "Müller",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">_family</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#string.extension">extension</a>" : [
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/humanname-own-name",
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "Müller"
@@ -437,18 +441,18 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-befundbericht-2",
       "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html">resourceType</a>" : "DiagnosticReport",
-        "<a href="http://hl7.org/fhir/R4/resource.html#DiagnosticReport.id">id</a>" : "mii-exa-molgen-befundbericht-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#DiagnosticReport.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-befundbericht-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.rc1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html" style="color: Maroon">&#x1F517;</a> ,
+            <a href="StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> ,
             "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#DiagnosticReport.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#DiagnosticReport.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#DiagnosticReport.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueRelatedArtifact</a>" : {
@@ -484,7 +488,7 @@
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report-note",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueAnnotation</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Annotation.extension">extension</a>" : [
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/annotation-code",
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
@@ -504,37 +508,37 @@
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
-              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-21.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-21"
+              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-21.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-21"
             }
           },
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
-              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-22.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-22"
+              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-22.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-22"
             }
           },
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
-              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-23.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-23"
+              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-23.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-23"
             }
           },
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
-              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-24.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-24"
+              <a href="ChargeItem-mii-exa-molgen-chargeitem-ebm-24.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-24"
             }
           },
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
-              <a href="Condition-mii-exa-molgen-bundle-befund-2-nipbl-condition-lab.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab"
+              <a href="Condition-mii-exa-molgen-bundle-befund-2-nipbl-condition-lab.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab"
             }
           }
         ],
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.basedOn">basedOn</a>" : [
           {
-            <a href="ServiceRequest-mii-exa-molgen-anforderung-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/mii-exa-molgen-anforderung-2"
+            <a href="ServiceRequest-mii-exa-molgen-anforderung-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/mii-exa-molgen-anforderung-2"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.status">status</a>" : "final",
@@ -559,24 +563,24 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.performer">performer</a>" : [
           {
-            <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
+            <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.specimen">specimen</a>" : [
           {
-            <a href="Specimen-mii-exa-molgen-specimen-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
+            <a href="Specimen-mii-exa-molgen-specimen-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.result">result</a>" : [
           {
-            <a href="Observation-mii-exa-molgen-diagnostische-implikation-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-diagnostische-implikation-2"
+            <a href="Observation-mii-exa-molgen-diagnostische-implikation-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-diagnostische-implikation-2"
           },
           {
-            <a href="Observation-mii-exa-molgen-variante-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-variante-2"
+            <a href="Observation-mii-exa-molgen-variante-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-variante-2"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/diagnosticreport.html#DiagnosticReport.conclusion">conclusion</a>" : "Nachweis der pathogenen Variante c.2207del p.(Pro736Glnfs*58) (heterozygot) im NIPBL-Gen."
@@ -590,14 +594,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-anforderung-2",
       "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/servicerequest.html">resourceType</a>" : "ServiceRequest",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.id">id</a>" : "mii-exa-molgen-anforderung-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-anforderung-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"
+            <a href="StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ServiceRequest.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ServiceRequest.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.identifier">identifier</a>" : [
@@ -640,11 +644,11 @@
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom (MIM122470),autosomal dominanter Erbgang"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.authoredOn">authoredOn</a>" : "2022-03-16",
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.requester">requester</a>" : {
-          <a href="Practitioner-mii-exa-molgen-practitioner-physician.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-physician"
+          <a href="Practitioner-mii-exa-molgen-practitioner-physician.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-physician"
         },
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.reasonCode">reasonCode</a>" : [
           {
@@ -710,21 +714,21 @@
         ],
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.reasonReference">reasonReference</a>" : [
           {
-            <a href="Observation-mii-exa-molgen-phenotypic-feature-1.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-1"
+            <a href="Observation-mii-exa-molgen-phenotypic-feature-1.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-1"
           },
           {
-            <a href="Observation-mii-exa-molgen-phenotypic-feature-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-2"
+            <a href="Observation-mii-exa-molgen-phenotypic-feature-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-2"
           },
           {
-            <a href="Observation-mii-exa-molgen-phenotypic-feature-3.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-3"
+            <a href="Observation-mii-exa-molgen-phenotypic-feature-3.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-3"
           },
           {
-            <a href="Observation-mii-exa-molgen-phenotypic-feature-4.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-4"
+            <a href="Observation-mii-exa-molgen-phenotypic-feature-4.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-phenotypic-feature-4"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/servicerequest.html#ServiceRequest.specimen">specimen</a>" : [
           {
-            <a href="Specimen-mii-exa-molgen-specimen-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
+            <a href="Specimen-mii-exa-molgen-specimen-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
           }
         ]
       },
@@ -737,14 +741,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-chargeitem-ebm-21",
       "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/chargeitem.html">resourceType</a>" : "ChargeItem",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-21",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-21",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" style="color: Maroon">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
+            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ChargeItem.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.status">status</a>" : "billable",
@@ -758,7 +762,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.quantity">quantity</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 72
@@ -773,14 +777,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-chargeitem-ebm-22",
       "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/chargeitem.html">resourceType</a>" : "ChargeItem",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-22",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-22",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" style="color: Maroon">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
+            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ChargeItem.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.status">status</a>" : "billable",
@@ -794,7 +798,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.quantity">quantity</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 6
@@ -809,14 +813,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-chargeitem-ebm-23",
       "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/chargeitem.html">resourceType</a>" : "ChargeItem",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-23",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-23",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" style="color: Maroon">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
+            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ChargeItem.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.status">status</a>" : "billable",
@@ -830,7 +834,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.quantity">quantity</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 1
@@ -845,14 +849,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-chargeitem-ebm-24",
       "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/chargeitem.html">resourceType</a>" : "ChargeItem",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-24",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-chargeitem-ebm-24",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" style="color: Maroon">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
+            <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/chargeitem-de-ebm" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://fhir.de/StructureDefinition/chargeitem-de-ebm"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ChargeItem.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ChargeItem.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.status">status</a>" : "billable",
@@ -866,7 +870,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/chargeitem.html#ChargeItem.quantity">quantity</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 1
@@ -881,9 +885,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-practitioner-lab",
       "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/practitioner.html">resourceType</a>" : "Practitioner",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">id</a>" : "mii-exa-molgen-practitioner-lab",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-practitioner-lab",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.active">active</a>" : true,
@@ -910,9 +914,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-practitioner-physician",
       "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/practitioner.html">resourceType</a>" : "Practitioner",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">id</a>" : "mii-exa-molgen-practitioner-physician",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-practitioner-physician",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.active">active</a>" : true,
@@ -939,14 +943,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-specimen-2",
       "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/specimen.html">resourceType</a>" : "Specimen",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.id">id</a>" : "mii-exa-molgen-specimen-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-specimen-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot.rc2&amp;canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"
+            <a href="file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Specimen.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.identifier">identifier</a>" : [
@@ -966,7 +970,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.receivedTime">receivedTime</a>" : "2021-11-24",
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.collection">collection</a>" : {
@@ -982,18 +986,18 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-diagnostische-implikation-2",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-molgen-diagnostische-implikation-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-diagnostische-implikation-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-molgen-diagnostische-implikation.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.rc1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html" style="color: Maroon">&#x1F517;</a> ,
+            <a href="StructureDefinition-mii-pr-molgen-diagnostische-implikation.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> ,
             "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueRelatedArtifact</a>" : {
@@ -1033,17 +1037,17 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2022-03-16",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.performer">performer</a>" : [
           {
-            <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
+            <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.derivedFrom">derivedFrom</a>" : [
           {
-            <a href="Observation-mii-exa-molgen-variante-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-variante-2"
+            <a href="Observation-mii-exa-molgen-variante-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-molgen-variante-2"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component">component</a>" : [
@@ -1128,20 +1132,20 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-variante-2",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-molgen-variante-2",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-variante-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-molgen-variante.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.rc1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html" style="color: Maroon">&#x1F517;</a> ,
+            <a href="StructureDefinition-mii-pr-molgen-variante.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"<a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> ,
             "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.basedOn">basedOn</a>" : [
           {
-            <a href="ServiceRequest-mii-exa-molgen-anforderung-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/mii-exa-molgen-anforderung-2"
+            <a href="ServiceRequest-mii-exa-molgen-anforderung-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ServiceRequest/mii-exa-molgen-anforderung-2"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1174,7 +1178,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2022-03-16",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueCodeableConcept</a>" : {
@@ -1201,10 +1205,10 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.specimen">specimen</a>" : {
-          <a href="Specimen-mii-exa-molgen-specimen-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
+          <a href="Specimen-mii-exa-molgen-specimen-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Specimen/mii-exa-molgen-specimen-2"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.device">device</a>" : {
-          <a href="Device-mii-exa-molgen-device-sequencer-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Device/mii-exa-molgen-device-sequencer-2"
+          <a href="Device-mii-exa-molgen-device-sequencer-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Device/mii-exa-molgen-device-sequencer-2"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component">component</a>" : [
           {
@@ -1388,14 +1392,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "mii-exa-molgen-bundle-befund-2-nipbl-condition-lab",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-molgen-bundle-befund-2-nipbl-condition-lab",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot.rc1/StructureDefinition-mii-pr-diagnose-condition.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
+            <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-diagnose-condition.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.clinicalStatus">clinicalStatus</a>" : {
@@ -1417,7 +1421,7 @@
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.code">code</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
             {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Coding.extension">extension</a>" : [
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Element.extension">extension</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://fhir.de/StructureDefinition/icd-10-gm-diagnosesicherheit",
                   "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCoding</a>" : {
@@ -1439,14 +1443,14 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>" : {
-          <a href="Patient-mii-exa-molgen-patient-2.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
+          <a href="Patient-mii-exa-molgen-patient-2.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-molgen-patient-2"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recordedDate">recordedDate</a>" : "2022-03-05T10:49:00+01:00",
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recorder">recorder</a>" : {
-          <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
+          <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.asserter">asserter</a>" : {
-          <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
+          <a href="Practitioner-mii-exa-molgen-practitioner-lab.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Practitioner/mii-exa-molgen-practitioner-lab"
         }
       },
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request">request</a>" : {
@@ -1474,9 +1478,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -1484,8 +1490,12 @@
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 17:56+0000">2026-11-30</span>
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-17 09:44:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1495,9 +1505,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1519,7 +1528,9 @@
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

@@ -1,8 +1,4 @@
-# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **BED File for Target Regions**
+# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel DocumentReference: BED File for Target Regions
 
@@ -16,7 +12,7 @@
 
 **type**: BED file - Agilent SureSelect V7 target regions
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 > **content**
 
@@ -25,7 +21,7 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Title** |
-| * | plain | [https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.meta@2027.0.0-ballot.rc3&canonical=https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed) | Agilent SureSelect Human All Exon V7 Target Regions |
+| * | plain | [https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/files/agilent_v7_targets.bed) | Agilent SureSelect Human All Exon V7 Target Regions |
 
 
 

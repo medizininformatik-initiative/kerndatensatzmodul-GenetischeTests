@@ -13,10 +13,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title> - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1</title>
+    <title> - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -30,9 +31,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -57,6 +58,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -72,10 +74,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:""}
     h3,h4,h5,h6{--heading-prefix:""}</style>
@@ -148,10 +151,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.rc1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - Release
 
 
 
@@ -164,7 +167,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -253,13 +256,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/validate.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/validate.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -274,7 +277,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           
@@ -290,7 +293,7 @@
           <div class="inner-wrapper">
 
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0-ballot.rc1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
 
 
 <h2 data-page-title="Instanz validieren">Instanz validieren</h2>
@@ -302,7 +305,7 @@ aus diesem Build - nichts muss nachgeschlagen werden:</p>
 
 <table class="table table-condensed" style="width:auto">
   <tbody>
-    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1</code></td></tr>
+    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1</code></td></tr>
     <tr><th scope="row">Canonical</th><td><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen</code></td></tr>
     <tr><th scope="row">FHIR-Version</th><td><code>4.0.1</code></td></tr>
     <tr><th scope="row">Terminologieserver</th><td><code>https://tx.fhir.org</code></td></tr>
@@ -328,8 +331,8 @@ Instanz an diesen externen Dienst.</p>
   <li><a href="https://validator.fhir.org/" target="_blank" rel="noopener">https://validator.fhir.org/</a> öffnen.</li>
   <li>Unter <em>FHIR Version</em> <code>4.0.1</code> belassen.</li>
   <li>Unter <em>Implementation Guides</em> <code>de.medizininformatikinitiative.kerndatensatz.molgen</code>
-      eingeben und die Version <code>2027.0.0-ballot.rc1</code> wählen -
-      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1</code>. Fehlt die Version, liegt das
+      eingeben und die Version <code>2027.0.0-ballot.1</code> wählen -
+      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1</code>. Fehlt die Version, liegt das
       Paket nicht in der Registry, die der Validator liest (etwa ein CI-Build):
       dann Weg B mit der Paketdatei nutzen.</li>
   <li>Unter <em>Profiles</em> die kanonische URL des zu prüfenden Profils
@@ -343,7 +346,7 @@ Instanz an diesen externen Dienst.</p>
 <p><code>validator_cli.jar</code> aus den
 <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank" rel="noopener">HL7-FHIR-Core-Releases</a>
 herunterladen (Java 11 oder neuer), dann:</p>
-<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1 -tx https://tx.fhir.org instance.json</code></pre>
+<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 -tx https://tx.fhir.org instance.json</code></pre>
 <p><code>-profile &lt;canonical&gt;</code> erzwingt ein Profil,
 <code>-ig pfad/zu/package.tgz</code> ersetzt die Registry, wenn die Version
 dort nicht liegt. <code>-tx n/a</code> schaltet Terminologieprüfungen ganz ab.</p>
@@ -378,7 +381,7 @@ sobald ein Terminologieserver bereitsteht. Er gehört zum FDPG-Data-Node-Stack:<
 sowie seine
 <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank" rel="noopener">Seite in der Data-Node-Dokumentation</a>.
 Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
-<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1</code> ergänzen oder
+<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1</code> ergänzen oder
 auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.</p>
 <p><strong>Seine Schnittstelle ist nicht die aus Weg C.</strong> Er beantwortet
 <code>POST /validateResource</code> mit der Ressource als Rumpf, den Optionen
@@ -408,10 +411,10 @@ oben). Auf dieser Website wird nichts gespeichert. Der erste Lauf lädt das
 Paket auf dem Validator und kann eine Minute dauern; weitere Läufe nutzen diese
 Sitzung.</p>
 </div>
-<form class="ig-validate" onsubmit="return false"
+<form class="ig-validate"
       data-validator-url="https://validator.fhir.org"
       data-package-id="de.medizininformatikinitiative.kerndatensatz.molgen"
-      data-package-version="2027.0.0-ballot.rc1"
+      data-package-version="2027.0.0-ballot.1"
       data-fhir-version="4.0.1"
       data-locale="de"
       data-label-severity="Schweregrad" data-label-line="Zeile:Spalte"
@@ -457,7 +460,7 @@ Sitzung.</p>
   </div>
   <p class="ig-validate-status" role="status" aria-live="polite" style="margin-top:10px"></p>
   <div class="ig-validate-result"></div>
-  <button type="submit" class="btn btn-primary">Validieren</button>
+  <button type="submit" class="btn btn-primary" disabled>Validieren</button>
 <p class="ig-validate-status ig-validate-nojs">Dieses Live-Feld braucht JavaScript; ohne JavaScript nutzen Sie die Wege A bis E oben.</p>
 </form>
 
@@ -473,9 +476,11 @@ Sitzung.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -483,8 +488,12 @@ Sitzung.</p>
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.rc1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 17:56+0000">2026-11-30</span>
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-17 09:44:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -494,9 +503,8 @@ Sitzung.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -518,7 +526,9 @@ Sitzung.</p>
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

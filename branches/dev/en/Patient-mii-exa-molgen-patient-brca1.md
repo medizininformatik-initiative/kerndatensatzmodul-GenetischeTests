@@ -1,8 +1,4 @@
-# mii-exa-molgen-patient-brca1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-patient-brca1**
+# mii-exa-molgen-patient-brca1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Patient: mii-exa-molgen-patient-brca1
 
@@ -12,14 +8,14 @@
 
 -------
 
-Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number (use: usual, ))
+Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 9166147031 (use: usual))
 
 -------
 
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Id: | Gesetzliche Krankenversicherung/Z977188448 (use: official, ) |
+| Other Id: | Gesetzliche Krankenversicherung/Z977188448 (use: official) |
 | Contact Detail | Anna-Louisa-Karsch Str. 2 Berlin DE-BE 10178 DE |
 
 
