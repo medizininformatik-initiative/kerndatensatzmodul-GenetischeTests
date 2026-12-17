@@ -162,7 +162,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-emp
   "title" : "MII EX MolGen Empfohlene Maßnahme",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T09:44:04+00:00",
+  "date" : "2026-12-17T10:07:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

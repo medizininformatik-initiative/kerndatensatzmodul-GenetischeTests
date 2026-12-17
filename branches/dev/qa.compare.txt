@@ -1,7 +1,7 @@
 MII_IG_MolGen : Validation Results
 =========================================
 
-err = 43, warn = 891, info = 4384, broken links = 2
+err = 43, warn = 890, info = 4384, broken links = 2
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.molgen#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen)
  Build Errors : 37 / 110 / 0
@@ -41,7 +41,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/FamilyMemberHistory-mii-exa-molgen-family-member-history-mi : 0 / 2 / 6
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/FamilyMemberHistory-mii-exa-molgen-family-member-history-retinal : 0 / 1 / 4
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/FamilyMemberHistory-mii-exa-molgen-family-member-history-srcc : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/ImplementationGuide-mii-ig-molgen : 0 / 7 / 106
+ /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/ImplementationGuide-mii-ig-molgen : 0 / 6 / 106
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/Media-mii-exa-molgen-media-coverage-plot : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/Observation-mii-exa-molgen-diagnostische-implikation-1 : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-GenetischeTests/kerndatensatzmodul-GenetischeTests/fsh-generated/resources/Observation-mii-exa-molgen-diagnostische-implikation-2 : 0 / 1 / 10
@@ -911,8 +911,8 @@ INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[4].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[5].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-subject to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[6].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-authored to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-requester to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasoncode to 2027.0.0-ballot
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasonreference to 2027.0.0-ballot
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasoncode to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasonreference to 2027.0.0
 INFORMATION: CapabilityStatement.rest[0].resource[1].profile: Pinned the version of http://hl7.org/fhir/StructureDefinition/DiagnosticReport to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
@@ -1005,9 +1005,9 @@ INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[9].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Task-requester to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Task-status to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Task-subject to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[13].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasoncode to 2027.0.0-ballot
-INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[14].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasonreference to 2027.0.0-ballot
-INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[15].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-for to 2027.0.0-ballot
+INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[13].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasoncode to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[14].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasonreference to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[5].searchParam[15].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-for to 2027.0.0
 INFORMATION: CapabilityStatement.rest[0].resource[6].profile: Pinned the version of http://hl7.org/fhir/StructureDefinition/FamilyMemberHistory to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
@@ -1019,8 +1019,8 @@ INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[6].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-relationship to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-sex to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-status to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[10].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasoncode to 2027.0.0-ballot
-INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[11].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasonreference to 2027.0.0-ballot
+INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[10].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasoncode to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[6].searchParam[11].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasonreference to 2027.0.0
 INFORMATION: CapabilityStatement/mii-cps-molgen-capabilitystatement: CapabilityStatement.extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-molgen-capabilitystatement: CapabilityStatement.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-molgen-capabilitystatement: CapabilityStatement.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1237,7 +1237,6 @@ WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.extension[4].ext
 INFORMATION: ImplementationGuide/mii-ig-molgen: ImplementationGuide.extension[16].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.dependsOn[2].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4'
-WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.dependsOn[2]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-molgen: ImplementationGuide.dependsOn[4]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.biobank#2027.0.0-ballot released on 2026-09-11, but the most recent appropriate version is 2026.0.1. This reference is getting old and the more recent version should be considered

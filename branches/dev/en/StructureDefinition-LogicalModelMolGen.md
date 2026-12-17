@@ -158,7 +158,7 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
   "title" : "MII LM MolGen LogicalModel",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T09:44:04+00:00",
+  "date" : "2026-12-17T10:07:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

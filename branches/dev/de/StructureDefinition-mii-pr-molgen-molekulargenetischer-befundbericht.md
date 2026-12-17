@@ -299,7 +299,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   "title" : "MII PR MolGen Molekulargenetischer Befundbericht",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T09:44:04+00:00",
+  "date" : "2026-12-17T10:07:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
