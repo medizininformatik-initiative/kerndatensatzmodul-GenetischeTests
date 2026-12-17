@@ -22,8 +22,8 @@ This page records the changes between the released versions of the
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the KDS calendar
 versioning scheme described on the [Versioning](version-history.html) page.
 
-Each version gets its own section with the release date and the changes grouped
-by category:
+Each version gets its own section with the release date and its changes. These
+categories are available for them:
 
 * **Added** — new profiles, extensions, value sets, search parameters, pages.
 * **Changed** — modified constraints, bindings, guidance or documentation.
@@ -35,10 +35,14 @@ by category:
 Leave out the categories with nothing to report. Where a change is driven by an
 issue or a pull request, link it.
 
-<!-- TODO:REVIEW The version sections migrated from Simplifier group their entries by topic
-     instead of by the Keep a Changelog categories listed above. That is one of the two
-     groupings the template allows; decide at Gate C whether to convert the sections to
-     categories. -->
+The version sections group their entries **by topic** — by the profile or area
+affected — rather than by these categories. The template allows either, and for a FHIR
+module the topical axis carries further: a renamed component is *Added* and *Removed* at
+once, and someone asking what changed about Variante finds it in one place.
+
+**Security is the exception.** Changes with a security or data-protection impact always
+get their own block under that name — they have to be findable without reading through
+topical sections. There have been none so far.
 
 <div class="ig-highlight ig-highlight-red">
 <h5>Breaking changes MUST be reported and explained</h5>
@@ -86,8 +90,260 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 ##### Changed
 
-* **SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest and the `$sct` alias, following the MII Terminology Version Policy for v2027.
+* **SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2026-07-01) in the expansion manifest and the `$sct` alias, following the MII Terminology Version Policy for v2027.
 * **Dependencies raised to the pins of the Meta module**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
+#### Version 2027.0.0-ballot.1
+
+**Date:** 2026-09-16 · **Ballot**
+
+A correction to the dependency statements. **No profile, extension, value set or example
+changes.**
+
+##### No breaking changes
+
+##### Dependencies moved to the MII modules' ballot versions
+
+`2027.0.0-ballot` pointed at release candidates of the three MII modules although the
+ballot version of all three was available:
+
+| Module | was | now |
+|---|---|---|
+| `kerndatensatz.meta` | `2027.0.0-ballot.rc3` | `2027.0.0-ballot` |
+| `kerndatensatz.base` | `2027.0.0-ballot.rc1` | `2027.0.0-ballot` |
+| `kerndatensatz.biobank` | `2027.0.0-ballot.rc2` | `2027.0.0-ballot` |
+
+A ballot validating against other modules' candidates is inconsistent — reviewers would
+have checked against states that are themselves marked provisional.
+
+**Without consequence for the content, and that is measured.** A build against the old and
+a build against the new dependencies differ in **none of 139 of 140 resources**; the sole
+difference is the ImplementationGuide resource with the three changed version statements.
+The upstream packages did grow — meta from 173 to 177, base from 36 to 38, biobank from 44
+to 49 resources — but none of it touches what this module uses: eight search parameters
+from meta, one IG reference from base, and `SpecimenCore` from biobank.
+
+#### Version 2027.0.0-ballot
+
+**Date:** 2026-09-15 · **Ballot**
+
+The ballot version of the 2027 line. **Content-identical to 2027.0.0-ballot.rc3** — this
+publication carries the ballot label; it changes nothing in profiles, extensions, value
+sets or examples.
+
+##### No breaking changes
+
+No artifact changed against rc3. Whoever implemented against rc3 implements against this
+version.
+
+##### What the three candidates brought here
+
+* **rc1** moved the module onto the MII KDS module template: the guide is built by the
+  HL7 IG Publisher rather than Simplifier, English with a German translation.
+* **rc2** pinned every externally versioned code system — SNOMED CT, LOINC, HGNC, HPO,
+  Sequence Ontology and ICD-10-GM — and brought the Clinical Genomics STU2-to-STU3
+  migration into the guide as a page.
+* **rc3** closed out the metadata and the editing: CRMI on all 33 artifacts, the
+  module-specific security and privacy section, the acknowledgement of the HL7 Clinical
+  Genomics Working Group, and the documented known issues.
+
+##### Publication status
+
+The FHIR IG Registry entry carries this version as edition **2027**. The
+`publication-request.json` states `status: release`, as the MII reference modules do.
+
+#### Version 2027.0.0-ballot.rc3
+
+**Date:** 2026-09-14 · **Release candidate**
+
+The third candidate closes what rc2 left open: the artifact metadata, the security
+analysis, and the outstanding editorial notes.
+
+##### No breaking changes
+
+Checked: no canonical URL, profile name, slice or cardinality changed. What is added is
+metadata on the artifacts and text in the guide. Instances valid against rc2 remain valid.
+
+##### Metadata
+
+* **CRMI is wired up on all 33 artifacts** — 22 StructureDefinitions, 4 ValueSets, 6
+  SearchParameters and the CapabilityStatement. Up to rc2 only the ImplementationGuide
+  itself claimed CRMI while 32 finished rule sets sat unused in the repository; the
+  published rc2 package carries 0 of 22 StructureDefinitions with a CRMI claim.
+
+  This covers `artifact-author`, the MII-wide governance statements for editor, reviewer
+  and endorser, `artifact-topic`, `resource-approvalDate`, `artifact-versionPolicy`,
+  `cqf-knowledgeCapability` and the package provenance. The SearchParameters additionally
+  carry `artifact-title`, because `crmi-publishablesearchparameter` requires a title and
+  SearchParameter has no native `title`.
+
+##### Security and privacy
+
+* **The module-specific section is written.** It had stood as a placeholder since the
+  migration and outlived rc1 and rc2, although it said itself that it had to be done
+  before the first release.
+
+  It is grounded in the elements the module actually carries: HGVS at DNA and genomic
+  level with exact positions, reference and alternate allele, the germline/somatic
+  distinction, and the family-history data about relatives. What carries the section
+  follows from that — **the sequence detail is itself the identifier**, which is why
+  pseudonymisation at profile level does not remove the re-identification risk. Five
+  requirements as SHALL, SHOULD and MAY each name the risk they address.
+
+##### Documentation
+
+* **The Clinical Genomics Working Group is acknowledged on the home page.** Twelve of the
+  twenty-one profiles derive directly from Clinical Genomics Reporting STU3; the domain
+  model, the component structure, the terminology bindings and the naming come from there.
+  The `artifact-author` statement refers to the MII-specific constraint and claims no
+  authorship of the model.
+
+* **Breaking changes now carry the `BREAKING:` prefix** in their headings — the
+  Familienanamnese canonical URL and the URL namespace migration, both from the 2026 line.
+
+* All **editorial notes from the template migration are resolved**: six were pure records,
+  five needed a decision and got one. The "(CalVer `YYYY.n.n`)" parenthesis after the
+  version was an authoring hint from the template and has been removed.
+
+#### Version 2027.0.0-ballot.rc2
+
+**Date:** 2026-09-07 · **Release candidate**
+
+The first candidate was formally published; this one closes what that exposed.
+
+##### No breaking changes
+
+Checked rather than assumed, because the CalVer number carries no warning of its own.
+
+The SNOMED CT pin moves a full year, from `20250701` to `20260701`, which is the one
+change here that could have removed or inactivated codes. All **49** distinct SNOMED
+codes this module uses were looked up against both versions on the MII terminology
+server: **none differs** — same existence, same display. Instances valid against rc1
+remain valid against rc2.
+
+The five newly pinned systems constrain future expansions but change nothing today:
+each was pinned to the version the server already resolved to by default. The
+remaining changes are documentation and release automation.
+
+##### Terminology
+
+* **Every externally versioned code system is now pinned**, not just SNOMED CT. The
+  expansion manifest bound one system out of sixteen candidates, while its own
+  documentation promised that an expansion "produces the same codes today, at release
+  time, and three years later". LOINC alone carries 286 codings here and was unpinned.
+
+  | Code system | Version | Codings |
+  |---|---|---|
+  | SNOMED CT | `…/version/20260701` (was `20250701`) | 134 |
+  | LOINC | `2.83` | 286 |
+  | HGNC | `20250704` | 61 |
+  | Human Phenotype Ontology | `20250303` | 27 |
+  | Sequence Ontology | `20241118` | 14 |
+  | ICD-10-GM | `2026` | 16 |
+
+  Every version was read from the MII terminology server rather than guessed. HGVS, ATC
+  and Orphanet are not pinned because the server returns no version for them; UCUM is
+  unversioned by design.
+
+##### Documentation
+
+* **Migration from STU2 to STU3** is now a page in the guide. It consolidates two
+  documents that lay unpublished in the repository root and corrects three errors found
+  while checking them against the built artifacts — most importantly the second
+  `category` required on Mikrosatelliteninstabilität and Mutationslast, which was given
+  with the wrong code and the wrong system, and which is the most common validation
+  failure when moving 2025-line data forward.
+
+* That guidance carries **no StructureMaps**, deliberately: data integration at a Data
+  Integration Center runs on its own ETL and rarely includes a FHIR mapping engine, so
+  the mappings are stated declaratively instead.
+
+##### Release automation
+
+* Five defects in the shared module template were fixed here, each of which only bites a
+  module doing something for the first time: the release guard treated documented
+  `{{…}}` placeholders in comments as an un-instantiated template and silently skipped
+  the entire release path; the first formal publication created neither
+  `package-registry.json` nor the two RSS feeds its own `publish-setup.json` declares;
+  the `-go-publish` invocation did not receive the terminology allowlist the build
+  invocation gets; and the registry validator rejected the `"<sequence> <Status>"`
+  edition name that any non-release publication receives.
+
+##### Known issues
+
+This version's QA report lists **53 errors**. Each was examined; the baseline and its
+triage live in `known_errors.txt` in the repository. Two groups are explained here,
+because they otherwise read as data defects.
+
+**Nine SNOMED CT codes in the family-relationship value set.** The report calls them "not
+valid in the system". They are valid. Each of the nine was looked up individually on the
+MII terminology server against the version pinned here,
+`…/900000000000207008/version/20260701` — all present, all active, all with the expected
+display:
+
+| Code | Display |
+|---|---|
+| `66839005` | Father |
+| `699110007` | Second degree blood relative |
+| `13646006` | Natural parent |
+| `60614009` | Natural brother |
+| `73678001` | Natural sister |
+| `45929001` | Half-brother |
+| `2272004` | Half-sister |
+| `62296006` | Natural grandfather |
+| `17945006` | Natural grandmother |
+
+What fails is the **shape of the request**, not the code. The full message says so:
+*"Type-level request to `$validate-code` must specify either valueSet or url parameter."*
+The validator asks about a code without the context the server needs to check it, the
+server refuses the request, and the validator reports that as an invalid code. None of
+this module's data is affected.
+
+**A gene-fusion code that is not one.** The example `mii-exa-molgen-variante-fgfr` carries
+this in its `gene-fusion` component:
+
+```
+http://www.genenames.org/geneId#HGNC:3689::HGNC:2697   "FGFR2::DBP"
+```
+
+That is the HGVS way of writing a fusion — two HGNC identifiers joined by `::`. HGNC
+knows `HGNC:3689` and `HGNC:2697` separately; the concatenation is not a code there. The
+error is left in place **deliberately** for this version: a workable model of gene fusions
+does not belong here but in the
+[Molecular Tumor Board extension module](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard),
+which provides a detailed representation based on the **dnpm** data set. Until then the
+example shows what is meant without pretending the coding holds up terminologically.
+
+##### Documentation (second pass)
+
+* **The domain model is now visible in the guide.** It sat in the repository as an image
+  that no page embedded; it is now on [Logical Models](logical-models.html), because it
+  illustrates exactly what that page describes. Its PlantUML source became bilingual in
+  the process: one language-neutral structure and one label file per language, assigning
+  the same 113 variables. Two full copies would have drifted apart over the years.
+
+* **Four open questions answered rather than deferred.** The `prognosis` component is
+  dropped **without a successor** — checked against every STU3 profile (`implication`,
+  `diagnostic-implication`, `therapeutic-implication`, `molecular-consequence`): none
+  carries a prognosis slice, and no `genomic-implication` profile exists. The value-set
+  reference on TherapeutischeImplikation named the dead STU2 canonical
+  `therapeutic-implication-vs` and now names `genetic-therapeutic-implications-vs`, which
+  is what the parent binds. The eight package dependencies are tabulated on the home page.
+
+* **The grouping of this changelog is settled.** Version sections stay topical rather than
+  following the Keep a Changelog categories, because a renamed component is *Added* and
+  *Removed* at once. **Security** is the exception and always gets its own block.
+
+##### Release automation (second pass)
+
+* **A release is no longer published by hand.** The workflow used to create a draft whose
+  body read "Add your own release notes here" — so the manual step was not the review, it
+  was retyping what this page already said. The workflow now reads the version's section
+  from here and publishes with it. If the section is missing, it drafts instead of
+  publishing.
+
+* `fhirpkg.lock.json` still named `rc1` for `kerndatensatz.biobank` while
+  `sushi-config.yaml` points at `rc2`. The build was never affected — SUSHI resolves
+  against `sushi-config.yaml` — but the lock file was lying.
 
 #### Version 2027.0.0-ballot.rc1
 
@@ -248,7 +504,7 @@ a German translation.
 
 #### Version 2026.0.1
 
-##### Hotfix: Familienanamnese canonical URL
+##### BREAKING: Hotfix Familienanamnese canonical URL
 
 **Breaking change fix**
 
@@ -293,7 +549,7 @@ Consolidation of 18 terminology pages into 4 clear pages, organized by origin:
 
 Individual pages removed: ClinVar-Evidence-Level, Condition-Inheritance-Pattern, DNAChangeType, Evidence-Level-Examples, Functional-Effect, HGNC, HGVS, HighLowcodes, MolecularConsequence, PharmGKB-Evidence-Level, TBD-Codes, Variant-Confidence-Status, VariantInheritance
 
-###### URL namespace migration
+###### BREAKING: URL namespace migration
 
 - `example.org` URLs replaced by the MII FHIR namespace (`https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/`)
 
@@ -472,7 +728,7 @@ MII IG Modul Molekulargenetischer Befundbericht/
     - now inherits from the new Molekularer Biomarker module
     - `component[conclusion-string]` is therefore dropped
   - Therapeutische Implikation
-    - component[prognosis] is dropped <!-- TODO:REVIEW The source broke off mid-sentence here ("weil in den (Gründe?)"); the rationale is missing and needs to be supplied. -->
+    - `component[prognosis]` is dropped **without a successor**. Checked against every STU3 profile: neither `therapeutic-implication` nor `diagnostic-implication`, `molecular-consequence` or the shared parent `implication` carries a prognosis slice. Anyone who used to set this value has nowhere to put it in STU3.
     - `component[predicted-therapeutic-implication]` changed to `component[therapeutic-implication]`
   - Untersuchte Region
     - the profile is dropped; information about location and instruments is coded via GenomicStudy/GenomicStudyAnalysis instead
