@@ -133,7 +133,7 @@ The following scenarios are based on the implemented examples and show typical u
 
 * **Question**: Predictive testing for BRCA1/2 mutations
 * **Method**: TruRisk panel (BRCA1, BRCA2, further genes)
-* **Result**: Pathogenic BRCA1 variant c.5266dupC
+* **Result**: Pathogenic BRCA1 variant c.5266dup
 * **Implication**: Increased cancer risk, intensified surveillance, prophylactic options, cascade screening
 * **Example**: `mii-exa-molgen-befundbericht-trurisk-panel`
 

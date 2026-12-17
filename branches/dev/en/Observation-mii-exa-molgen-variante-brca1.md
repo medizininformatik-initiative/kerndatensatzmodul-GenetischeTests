@@ -34,9 +34,9 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 > **component****code**: Cytogenetic (chromosome) location**value**: 17q21.31
 
-> **component****code**: DNA change (c.HGVS)**value**: NM_007294.3:c.5266dupC
+> **component****code**: DNA change (c.HGVS)**value**: NM_007294.4:c.5266dup
 
-> **component****code**: Transcript reference sequence [ID]**value**: NM_007294.3
+> **component****code**: Transcript reference sequence [ID]**value**: NM_007294.4
 
 > **component****code**: DNA change type**value**: Duplication
 
@@ -150,7 +150,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NM_007294.3:c.5266dupC"
+        "code" : "NM_007294.4:c.5266dup"
       }]
     }
   },
@@ -164,7 +164,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://www.ncbi.nlm.nih.gov/refseq",
-        "code" : "NM_007294.3"
+        "code" : "NM_007294.4"
       }]
     }
   },

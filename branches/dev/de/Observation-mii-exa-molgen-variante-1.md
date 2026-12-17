@@ -32,13 +32,13 @@ Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
 
 > **component****code**: Gene studied [ID]**value**: BRAF
 
-> **component****code**: Genomic reference sequence [ID]**value**: NM_004333.4
+> **component****code**: Genomic reference sequence [ID]**value**: NM_004333.6
 
 > **component****code**: DNA region name [Identifier]**value**: Exon #15
 
 > **component****code**: DNA region name [Identifier]**value**: Codon #582 - #612
 
-> **component****code**: DNA change (c.HGVS)**value**: NM_004333.4:c.1799T>A
+> **component****code**: DNA change (c.HGVS)**value**: NM_004333.6:c.1799T>A
 
 > **component****code**: Amino acid change (pHGVS)**value**: p.(Val600Glu)
 
@@ -137,7 +137,7 @@ Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://www.ncbi.nlm.nih.gov/refseq",
-        "code" : "NM_004333.4"
+        "code" : "NM_004333.6"
       }]
     }
   },
@@ -172,7 +172,7 @@ Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NM_004333.4:c.1799T>A"
+        "code" : "NM_004333.6:c.1799T>A"
       }]
     }
   },

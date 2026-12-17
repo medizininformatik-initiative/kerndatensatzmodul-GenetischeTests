@@ -951,7 +951,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4",
+      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -960,7 +960,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
           },
           {
             "url" : "content",
-            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4"
+            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]

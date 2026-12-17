@@ -550,6 +550,14 @@ STU3-Elemente (die <code class="language-plaintext highlighter-rouge">representa
 <h5 id="beispiele">Beispiele</h5>
 
 <ul>
+  <li>Die RefSeq-Transkript-IDs in den Beispielen tragen die Version des aktuellen
+MANE-Release (v1.5) — 31 IDs über 30 Gene, zum Beispiel BRCA1 <code class="language-plaintext highlighter-rouge">NM_007294.3</code> →
+<code class="language-plaintext highlighter-rouge">NM_007294.4</code> und BRAF <code class="language-plaintext highlighter-rouge">NM_004333.4</code> → <code class="language-plaintext highlighter-rouge">NM_004333.6</code>. Die beiden HGVS-Ausdrücke auf
+einem angehobenen Transkript, <code class="language-plaintext highlighter-rouge">NM_004333.6:c.1799T&gt;A</code> und <code class="language-plaintext highlighter-rouge">NM_007294.4:c.5266dup</code>,
+beschreiben dieselbe genomische Veränderung wie zuvor (mit VariantValidator geprüft);
+letzterer verzichtet zudem auf die redundante Base des bisherigen <code class="language-plaintext highlighter-rouge">c.5266dupC</code>. Die
+Beispiel-Transkript-ID im Definitionstext von
+<code class="language-plaintext highlighter-rouge">Variante.component:representative-transcript-ref-seq</code> zieht mit.</li>
   <li>Die beiden Specimen-Ressourcen im Transaktions-Bundle
 <code class="language-plaintext highlighter-rouge">mii-exa-molgen-bundle-comprehensive-wes</code> entsprechen jetzt <code class="language-plaintext highlighter-rouge">SpecimenCore</code> (bisher
 waren es einfache <code class="language-plaintext highlighter-rouge">Specimen</code>-Ressourcen) und tragen einen <code class="language-plaintext highlighter-rouge">status</code>. Ihre Probenarten
@@ -1543,7 +1551,7 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:32:00 +0000">
+  <span title="2026-12-17 10:58:00 +0000">
     2026-12-17
   </span>
 
