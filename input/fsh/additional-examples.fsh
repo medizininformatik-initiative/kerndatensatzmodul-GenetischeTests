@@ -597,52 +597,52 @@ Usage: #example
 Instance: mii-exa-molgen-untersuchte-region-srcc-apc
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:583, APC, NM_000038.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:583, APC, NM_000038.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-atm
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:795, ATM, NM_000051.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:795, ATM, NM_000051.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-brca1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1100, BRCA1, NM_007294.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1100, BRCA1, NM_007294.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-brca2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1101, BRCA2, NM_000059.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1101, BRCA2, NM_000059.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-cdh1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1748, CDH1, NM_004360.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1748, CDH1, NM_004360.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-mlh1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7127, MLH1, NM_000249.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7127, MLH1, NM_000249.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7325, MSH2, NM_000251.2)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7325, MSH2, NM_000251.3)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh3
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7326, MSH3, NM_002439.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7326, MSH3, NM_002439.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh6
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7329, MSH6, NM_000179.2)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7329, MSH6, NM_000179.3)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-mutyh
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7527, MUTYH, NM_001128425.1)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7527, MUTYH, NM_001128425.2)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-nthl1
 InstanceOf: mii-pr-molgen-untersuchte-region
@@ -652,7 +652,7 @@ Usage: #example
 Instance: mii-exa-molgen-untersuchte-region-srcc-pms2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9122, PMS2, NM_000535.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9122, PMS2, NM_000535.7)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-pold1
 InstanceOf: mii-pr-molgen-untersuchte-region
@@ -662,22 +662,22 @@ Usage: #example
 Instance: mii-exa-molgen-untersuchte-region-srcc-pole
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9177, POLE, NM_006231.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9177, POLE, NM_006231.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-stk11
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11389, STK11, NM_000455.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11389, STK11, NM_000455.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-smad4
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:6770, SMAD4, NM_005359.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:6770, SMAD4, NM_005359.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-tp53
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11998, TP53, NM_000546.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11998, TP53, NM_000546.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-ctnna1
 InstanceOf: mii-pr-molgen-untersuchte-region

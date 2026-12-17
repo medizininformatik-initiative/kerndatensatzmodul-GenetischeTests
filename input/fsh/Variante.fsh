@@ -122,9 +122,9 @@ Description: "Dieses Profil ermöglicht eine vollständige Beschreibung der gefu
 
 * component[representative-transcript-ref-seq] MS
 * component[representative-transcript-ref-seq] ^short = "Transkript-Referenzsequenz"
-* component[representative-transcript-ref-seq] ^definition = "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4"
+* component[representative-transcript-ref-seq] ^definition = "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6"
 * insert Translation(component[representative-transcript-ref-seq] ^short, de-DE, Transkript-Referenzsequenz)
-* insert Translation(component[representative-transcript-ref-seq] ^definition, de-DE, Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4)
+* insert Translation(component[representative-transcript-ref-seq] ^definition, de-DE, Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6)
 
 * component[exact-start-end] MS
 * component[exact-start-end] ^short = "Exakte Start-End-Position"
@@ -285,13 +285,13 @@ Description: "Beispiel für genetische Variante im BRAF Gen an Hand von NGS."
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:1097 "BRAF"
 * component[genomic-ref-seq].code = $LNC#48013-7 "Genomic reference sequence [ID]"
-* component[genomic-ref-seq].valueCodeableConcept = $RefSeq#NM_004333.4
+* component[genomic-ref-seq].valueCodeableConcept = $RefSeq#NM_004333.6
 * component[dna-region][+].code = $LNC#47999-8 "DNA region name [Identifier]"
 * component[dna-region][=].valueString = "Exon #15"
 * component[dna-region][+].code = $LNC#47999-8 "DNA region name [Identifier]"
 * component[dna-region][=].valueString = "Codon #582 - #612"
 * component[representative-coding-hgvs].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_004333.4:c.1799T>A
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_004333.6:c.1799T>A
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
 * component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Val600Glu)
 * component[sample-allelic-frequency].code = $LNC#81258-6 "Sample variant allelic frequency [NFr]"
@@ -405,8 +405,8 @@ Description: "Beispiel für genetische Variante BRCA1"
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:1100 "BRCA1"
 * component[cytogenetic-location].valueCodeableConcept = $ChromLoc#17q21.31
-* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_007294.3:c.5266dupC
-* component[representative-transcript-ref-seq].valueCodeableConcept = $RefSeq#NM_007294.3
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_007294.4:c.5266dup
+* component[representative-transcript-ref-seq].valueCodeableConcept = $RefSeq#NM_007294.4
 * component[coding-change-type].valueCodeableConcept = $SO#SO:1000035 "Duplication"
 * component[allelic-read-depth].valueQuantity = 50 $UCUM#1 "Abdeckung der Fragmente"
 * component[variation-code].valueCodeableConcept = $dbSNP#rs80357906

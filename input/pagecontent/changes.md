@@ -179,6 +179,13 @@ GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match
 
 ##### Examples
 
+* The RefSeq transcript ids in the examples carry the version of the current MANE
+  release (v1.5) — 31 ids across 30 genes, for instance BRCA1 `NM_007294.3` →
+  `NM_007294.4` and BRAF `NM_004333.4` → `NM_004333.6`. The two HGVS expressions on a
+  bumped transcript, `NM_004333.6:c.1799T>A` and `NM_007294.4:c.5266dup`, describe the
+  same genomic change as before (checked with VariantValidator); the latter also drops
+  the redundant base of the former `c.5266dupC`. The example transcript id in the
+  definition text of `Variante.component:representative-transcript-ref-seq` follows.
 * The two Specimen resources inside the transaction bundle
   `mii-exa-molgen-bundle-comprehensive-wes` now conform to `SpecimenCore` (they were
   plain `Specimen` resources) and carry `status`. Their specimen types were corrected:

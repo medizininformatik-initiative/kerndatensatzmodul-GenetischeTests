@@ -294,7 +294,7 @@ typische Anwendungsfälle des Moduls:
 
 - **Fragestellung**: Prädiktive Testung auf BRCA1/2-Mutationen
 - **Methode**: TruRisk Panel (BRCA1, BRCA2, weitere Gene)
-- **Ergebnis**: Pathogene BRCA1-Variante c.5266dupC
+- **Ergebnis**: Pathogene BRCA1-Variante c.5266dup
 - **Implikation**: Erhöhtes Krebsrisiko, intensivierte Vorsorge, prophylaktische Optionen, Kaskadenscreening
 - **Beispiel**: `mii-exa-molgen-befundbericht-trurisk-panel`
 
