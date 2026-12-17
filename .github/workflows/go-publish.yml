@@ -542,6 +542,17 @@ jobs:
             echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
           fi
 
+      # FHIR packages that exist only on the BfArM ZTS (transitive dependencies of
+      # kerndatensatz.base 2027.0.0: kbv.all.terminology.allergyintolerance,
+      # bfarm.terminologien.icdo3) must be in the package cache before SUSHI, the
+      # IG Publisher or the validator need them. No-op without such dependencies.
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ vars.ZTS_PACKAGES }}
+          sushi-config: source/sushi-config.yaml
+
       - name: Seed the comparison cache (previous-version packages)
         # No-op unless the module's sushi-config.yaml activates
         # `version-comparison`. The go-publish checkout lives in source/;
