@@ -128,12 +128,15 @@ Usage: #inline
 * gender = #male
 * birthDate = "1970-01-01"
 
+// Both specimens follow the core Specimen profile (SpecimenCore), which the Base
+// module package ships from 2027.0.0 on -- no dependency on the Biobank package.
 Instance: mii-exa-molgen-specimen-blood-edta-bundle
-InstanceOf: Specimen
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #inline
+* status = #available
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"
 * identifier.value = "EDTA-2024-001"
-* type = $SCT#119361006 "Plasma specimen"
+* type = $SCT#445295009 "Blood specimen with edetic acid (specimen)"
 * subject = Reference(Patient/mii-exa-molgen-patient-wes)
 * collection.collectedDateTime = "2024-01-15T09:30:00+01:00"
 * container.type = $SCT#767384004 "Evacuated blood collection tube with clot activator"
@@ -141,15 +144,18 @@ Usage: #inline
 * container.specimenQuantity = 10 'mL' "milliliter"
 
 Instance: mii-exa-molgen-specimen-dna-library-bundle
-InstanceOf: Specimen
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #inline
+* status = #available
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"
 * identifier.value = "LIB-2024-001"
-* type = $SCT#119342007 "Saliva specimen"
+* type = $SCT#258566005 "Deoxyribonucleic acid specimen"
 * type.text = "DNA Library"
 * subject = Reference(Patient/mii-exa-molgen-patient-wes)
 * parent = Reference(Specimen/mii-exa-molgen-specimen-blood-edta)
+* collection.collectedDateTime = "2024-01-15T09:30:00+01:00"
 * processing.description = "DNA extraction and library preparation using Agilent SureSelect"
+* processing.procedure = $SCT#104166004 "Nucleic acid molecular isolation or extraction method"
 * processing.timeDateTime = "2024-01-16T14:00:00+01:00"
 
 Instance: mii-exa-molgen-documentreference-bed-file-bundle

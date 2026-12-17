@@ -94,12 +94,115 @@ werden können.</p>
 
 ---
 
-#### Unveröffentlicht
+#### Version 2027.0.0
 
-##### Geändert
+**Datum:** 2026-12-17 · **Release**
 
-* **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2026-07-01) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
-* **Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
+Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
+MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
+statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
+angeglichene Logical Model. **Kein Profil, keine Extension, kein ValueSet und kein
+SearchParameter dieses Moduls ändert sich gegenüber 2027.0.0-ballot.1.**
+
+##### Keine Breaking Changes
+
+Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist inhaltlich identisch
+mit 2027.0.0-ballot.1; nur die Version, die jedes Artefakt trägt, wechselt auf
+`2027.0.0`. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
+dieses Modul *referenziert*, steht unten unter „Specimen“ und „Was die
+Upstream-Releases geändert haben“.
+
+##### Abhängigkeiten auf die veröffentlichten MII-Module
+
+| Paket | vorher | jetzt |
+|---|---|---|
+| `kerndatensatz.meta` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.base` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.biobank` | `2027.0.0-ballot` | — (entfernt) |
+| `hl7.terminology.r4` | `7.3.0` | `7.5.0` |
+| `hl7.fhir.uv.crmi` | `2.0.0` | `3.0.0-ballot` |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | `5.4.1` |
+
+Die drei HL7-Pakete folgen den Versionen, die Meta und Basis 2027.0.0 festlegen, damit
+die gesamte 2027er-Linie denselben Paketsatz auflöst. `hl7.fhir.uv.genomics-reporting`
+3.0.0 und `de.basisprofil.r4` 1.6.0 bleiben unverändert; beide sind die jeweils letzte
+veröffentlichte Version.
+
+##### SNOMED CT auf die German Edition gepinnt
+
+Das Expansions-Manifest und der `$sct`-Alias pinnen SNOMED CT auf die German Edition
+2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf
+International 2026-10-01; vorher: International 2026-07-01), gemäß der MII Terminology
+Version Policy für v2027. Basis 2027.0.0 pinnt dieselbe Edition in seinen ValueSets.
+
+##### Datum der Artefakte
+
+Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt ein `date`.
+Die publishable-Profile von `hl7.fhir.uv.crmi` 3.0.0-ballot verlangen es; unter 2.0.0 war
+es optional.
+
+##### Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket
+
+Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen
+`https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore`,
+das die Specimen-Beispiele instanziieren. Ab 2027.0.0 liefert das Basis-Paket
+(`de.medizininformatikinitiative.kerndatensatz.base`) dieses Profil mitsamt allen
+Extensions, ValueSets und dem Substance-Profil aus, auf die es verweist. Die Abhängigkeit
+von `de.medizininformatikinitiative.kerndatensatz.biobank` entfällt deshalb.
+
+* **Die kanonische URL des Profils ist unverändert.** Angaben in `Specimen.meta.profile`
+  und Referenzen auf Specimen-Ressourcen bleiben, wie sie sind.
+* **Das Profil selbst hat sich weiterentwickelt** zwischen dem Biobank-Ballot-Paket und
+  Basis 2027.0.0. Das ist eine Änderung des Upstream-Profils, nicht dieses Moduls, sie
+  erreicht aber alle, die Specimen-Ressourcen zusammen mit molekulargenetischen Befunden
+  validieren: Der Extension-Slice `infektiositaetsstatus` wurde durch `biosafety-level`
+  ersetzt; der ICD-O-3-Slice von `collection.bodySite` bindet an das BfArM-ValueSet
+  `https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography` statt an das ValueSet des
+  Onkologie-Moduls; `collection.quantity`, `container.capacity` und
+  `container.specimenQuantity` setzen jetzt die SimpleQuantity-Regel durch (kein
+  Comparator); neue optionale Slices gibt es für `processing.time[x]` (dateTime),
+  `collection.fastingStatus[x]` (Duration) und `container.additive[x]` (CodeableConcept).
+* Keines der Specimen-Beispiele dieses Moduls hat eines der betroffenen Elemente
+  verwendet.
+
+##### Was die Upstream-Releases für dieses Modul geändert haben
+
+Gemessen zwischen den Ballot-Paketen und den veröffentlichten, beschränkt auf das, was
+dieses Modul referenziert:
+
+* **Meta** ist von 176 auf 178 Canonicals gewachsen und hat keines entfernt. Die sieben
+  Meta-SearchParameter, die das CapabilityStatement dieses Moduls nennt, sind unverändert.
+* **Basis** ist von 37 auf 52 Canonicals gewachsen und hat keines entfernt. `Diagnose`
+  erlaubt zusätzlich `Range` für `onset[x]` und `abatement[x]` und hat die optionale
+  Extension `Ursache` erhalten — beides lockert das Profil. `PatientPseudonymisiert` trägt
+  auf dem Slice Strassenanschrift jetzt die Adress-Invarianten `add-1` bis `add-7`.
+
+##### Logical Model und UML an STU3 angeglichen
+
+Das Logical Model hat die Elemente erhalten, die die STU3-Migration in den Profilen
+eingeführt hatte: Art der Untersuchung, Durchführungszeitraum, untersuchte
+Variationstypen, Referenzgenom-Version und untersuchte Probe unter *Methoden*, die Gruppen
+*Molekulare Konsequenz* und *Molekularer Biomarker* unter *Ergebnisse* sowie
+*Bemerkungen*. Bestehende Elementpfade sind unverändert. Die Mappings zeigen auf die
+STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz,
+`DiagnosticReport.conclusionCode`, GenomicStudy und GenomicStudyAnalysis). Das
+[UML-Diagramm](uml-diagrams.html) wurde entsprechend neu gezeichnet.
+
+##### Beispiele
+
+* Die beiden Specimen-Ressourcen im Transaktions-Bundle
+  `mii-exa-molgen-bundle-comprehensive-wes` entsprechen jetzt `SpecimenCore` (bisher
+  waren es einfache `Specimen`-Ressourcen) und tragen einen `status`. Ihre Probenarten
+  wurden korrigiert: Die EDTA-Blutprobe war als Plasma kodiert, die DNA-Library als
+  Speichel.
+
+**Nachgemessen.** Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
+die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
+der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
+ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle.
+
 #### Version 2027.0.0-ballot.1
 
 **Datum:** 2026-09-16 · **Ballot**
