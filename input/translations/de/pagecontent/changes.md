@@ -94,6 +94,12 @@ werden können.</p>
 
 ---
 
+#### Unveröffentlicht
+
+##### Geändert
+
+* **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2026-07-01) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
+* **Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
 #### Version 2027.0.0-ballot.1
 
 **Datum:** 2026-09-16 · **Ballot**
