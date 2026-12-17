@@ -129,6 +129,19 @@ die gesamte 2027er-Linie denselben Paketsatz auflöst. `hl7.fhir.uv.genomics-rep
 3.0.0 und `de.basisprofil.r4` 1.6.0 bleiben unverändert; beide sind die jeweils letzte
 veröffentlichte Version.
 
+##### SNOMED CT auf die German Edition gepinnt
+
+Das Expansions-Manifest und der `$sct`-Alias pinnen SNOMED CT auf die German Edition
+2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf
+International 2026-10-01; vorher: International 2026-07-01), gemäß der MII Terminology
+Version Policy für v2027. Basis 2027.0.0 pinnt dieselbe Edition in seinen ValueSets.
+
+##### Datum der Artefakte
+
+Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt ein `date`.
+Die publishable-Profile von `hl7.fhir.uv.crmi` 3.0.0-ballot verlangen es; unter 2.0.0 war
+es optional.
+
 ##### Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket
 
 Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen
@@ -186,7 +199,7 @@ STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz
 
 **Nachgemessen.** Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
 die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
-der Versionsangabe, und drei unterscheiden sich inhaltlich — die
+der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
 ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
 der nennt, wo Specimen profiliert ist) und das oben genannte Bundle.
 

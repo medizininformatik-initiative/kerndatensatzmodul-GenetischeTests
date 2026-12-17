@@ -157,6 +157,7 @@
   "title": "MII PR MolGen Polygener Risiko Score",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-17",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -545,6 +546,20 @@
           ]
         },
         "mustSupport": true
+      },
+      {
+        "id": "RiskAssessment.prediction.extension",
+        "path": "RiskAssessment.prediction.extension",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "url"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        }
       },
       {
         "id": "RiskAssessment.prediction.extension:whenCodeableConcept",

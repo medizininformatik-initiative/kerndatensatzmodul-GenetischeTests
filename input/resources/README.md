@@ -19,13 +19,19 @@ when a downstream project re-validates data against the published package.
 
 MII policy — meta wiki, [*Terminology Version
 Policy*](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
-each MII CalVer release is bound to one SNOMED CT International release.
+each MII CalVer release is bound to one SNOMED CT release: the International
+Edition up to `v2026.*`, the German Edition (Germany National Extension, module
+`11000274103`) from `v2027.*`. The German Edition contains the International
+content of the release it is based on plus the German descriptions. It is on
+the MII terminology server (`ontoserver.mii-termserv.de`); tx.fhir.org resolves
+it through the terminology ecosystem to the HL7 Germany terminology server
+(`tx.fhir.de`).
 
-| MII release (CalVer) | SNOMED CT International release | Version string |
+| MII release (CalVer) | SNOMED CT edition (based on International) | Version string |
 |---|---|---|
-| `v2025.*` | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
-| `v2026.*` | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
-| `v2027.*` | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701` |
+| `v2025.*` | International 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
+| `v2026.*` | International 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
+| `v2027.*` | German Edition 2026-11-15 (2026-10-01) | `http://snomed.info/sct/11000274103/version/20261115` |
 
 ### Which systems are pinned, and which cannot be
 
@@ -34,7 +40,7 @@ Pinned, each version read from the MII terminology server
 
 | Code system | Version | Codings in this module |
 |---|---|---|
-| SNOMED CT | `…/version/20260701` | 134 |
+| SNOMED CT | `…/11000274103/version/20261115` (German Edition) | 134 |
 | LOINC | `2.83` | 286 |
 | HGNC | `20250704` | 61 |
 | Human Phenotype Ontology | `20250303` | 27 |
@@ -54,8 +60,8 @@ the `hl7.terminology.r4` package pin in `sushi-config.yaml`, not from here. The 
 identifier systems (74 codings, `…/sid/…` and NamingSystems) are not code systems at
 all.
 
-The shipped file carries the **verified `v2027.*` pin**, matching the 2026
-dependency line this template pins in `sushi-config.yaml`. When your module moves
+The shipped file carries the **`v2027.*` pin** (German Edition 2026-11-15),
+matching the 2027 dependency line this module pins in `sushi-config.yaml`. When your module moves
 to a later CalVer line, look the release up in that wiki table and update this
 file **and** the `$sct` alias in `input/fsh/aliases.fsh`. Do not guess a version —
 if the wiki has no row for your CalVer line yet, ask the MII Taskforce Core Data

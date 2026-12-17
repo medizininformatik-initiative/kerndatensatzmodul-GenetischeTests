@@ -69,7 +69,7 @@
   // The IG Publisher jar is deliberately NOT installed here: the CI
   // workflows and the first-build recipe fetch it pinned to an exact
   // version, keeping this container decoupled from publisher releases.
-  "postCreateCommand": "npm install -g fsh-sushi@3.20.1 && gem install jekyll -v 4.4.1 && sudo apt-get update && sudo apt-get install -y graphviz",
+  "postCreateCommand": "npm install -g fsh-sushi@3.21.1 && gem install jekyll -v 4.4.1 && sudo apt-get update && sudo apt-get install -y graphviz",
 
   "customizations": {
     "vscode": {

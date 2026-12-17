@@ -119,6 +119,19 @@ The three HL7 packages follow the versions Meta and Base 2027.0.0 pin, so that t
 2027 line resolves the same package set. `hl7.fhir.uv.genomics-reporting` 3.0.0 and
 `de.basisprofil.r4` 1.6.0 are unchanged; both are the latest released versions.
 
+##### SNOMED CT pinned to the German Edition
+
+The expansion manifest and the `$sct` alias pin SNOMED CT to the German Edition
+2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`, based on International
+2026-10-01; before: International 2026-07-01), following the MII Terminology Version
+Policy for v2027. Base 2027.0.0 pins the same edition in its value sets.
+
+##### Artifact date
+
+Every profile, extension, logical model and value set now carries a `date`. The
+publishable profiles of `hl7.fhir.uv.crmi` 3.0.0-ballot require it; under 2.0.0 it was
+optional.
+
 ##### Specimen: the core profile now comes from the Base package
 
 This module uses exactly one artifact of the Biobank module: the core Specimen profile
@@ -172,8 +185,8 @@ GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match
   the EDTA blood sample was coded as plasma, the DNA library as saliva.
 
 **Measured.** A build before and a build after this change differ as follows across the
-140 generated resources: 37 are byte-identical, 100 differ only in the version string,
-and three differ in content — the ImplementationGuide resource (dependencies), the
+140 generated resources: 37 are byte-identical, 100 differ only in the version string
+and the newly set date, and three differ in content — the ImplementationGuide resource (dependencies), the
 logical model (one definition text naming where Specimen is profiled) and the bundle
 named above.
 
