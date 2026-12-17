@@ -43,7 +43,7 @@ Request 1 - BRAF
  
 ---
 
-Example of the Specimen (sample) referenced in Request 1, based on the profile of the MII Biobank module.
+Example of the Specimen (sample) referenced in Request 1, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 
 ---
 
@@ -52,7 +52,7 @@ Request 2 - NIPBL
  
 ---
 
-Example of the Specimen (sample) referenced in Request 2, based on the profile of the MII Biobank module.
+Example of the Specimen (sample) referenced in Request 2, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 
 ---
 
@@ -68,6 +68,6 @@ Example of the request for the Risk-Panel
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-anforderung-1`](ServiceRequest-mii-exa-molgen-anforderung-1.html) — Request 1 - BRAF
-- [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.html) — Example des in der Request 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+- [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.html) — Example of the Specimen (sample) referenced in Request 1, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 - [`mii-exa-molgen-anforderung-2`](ServiceRequest-mii-exa-molgen-anforderung-2.html) — Request 2 - NIPBL
-- [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.html) — Example des in der Request 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+- [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.html) — Example of the Specimen (sample) referenced in Request 2, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.

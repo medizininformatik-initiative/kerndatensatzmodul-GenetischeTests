@@ -86,6 +86,97 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 ---
 
+#### Version 2027.0.0
+
+**Date:** 2026-12-17 · **Release**
+
+The release of the 2027 line. It moves the module onto the released versions of the MII
+modules it builds on, takes the core Specimen profile from the Base package instead of the
+Biobank package, and carries the logical model that was brought in line with Clinical
+Genomics Reporting STU3. **No profile, extension, value set or search parameter of this
+module changes against 2027.0.0-ballot.1.**
+
+##### No breaking changes
+
+Every profile, extension and value set of this module is content-identical to
+2027.0.0-ballot.1; only the version each artifact carries moves to `2027.0.0`. Data that
+validated against the ballot version validates against this one, as far as this module's
+own profiles are concerned. What changed in the profiles this module *references* is
+listed under "Specimen" and "What the upstream releases changed" below.
+
+##### Dependencies moved to the released MII modules
+
+| Package | was | now |
+|---|---|---|
+| `kerndatensatz.meta` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.base` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.biobank` | `2027.0.0-ballot` | — (removed) |
+| `hl7.terminology.r4` | `7.3.0` | `7.5.0` |
+| `hl7.fhir.uv.crmi` | `2.0.0` | `3.0.0-ballot` |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | `5.4.1` |
+
+The three HL7 packages follow the versions Meta and Base 2027.0.0 pin, so that the whole
+2027 line resolves the same package set. `hl7.fhir.uv.genomics-reporting` 3.0.0 and
+`de.basisprofil.r4` 1.6.0 are unchanged; both are the latest released versions.
+
+##### Specimen: the core profile now comes from the Base package
+
+This module uses exactly one artifact of the Biobank module: the core Specimen profile
+`https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore`,
+which the Specimen examples instantiate. From 2027.0.0 on, the Base package
+(`de.medizininformatikinitiative.kerndatensatz.base`) ships that profile together with
+every extension, value set and the Substance profile it references. The dependency on
+`de.medizininformatikinitiative.kerndatensatz.biobank` is therefore gone.
+
+* **The canonical URL of the profile is unchanged.** `Specimen.meta.profile` values and
+  references to Specimen resources stay as they are.
+* **The profile itself moved on** between the Biobank ballot package and Base 2027.0.0.
+  This is a change of the upstream profile, not of this module, but it reaches anyone who
+  validates Specimen resources along with molecular genetic reports:
+  the extension slice `infektiositaetsstatus` was replaced by `biosafety-level`; the
+  ICD-O-3 slice of `collection.bodySite` binds to the BfArM value set
+  `https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography` instead of the oncology
+  module's value set; `collection.quantity`, `container.capacity` and
+  `container.specimenQuantity` now enforce the SimpleQuantity rule (no comparator); new
+  optional slices exist for `processing.time[x]` (dateTime), `collection.fastingStatus[x]`
+  (Duration) and `container.additive[x]` (CodeableConcept).
+* None of the Specimen examples of this module used any of the affected elements.
+
+##### What the upstream releases changed for this module
+
+Measured between the ballot packages and the released ones, restricted to what this
+module references:
+
+* **Meta** grew from 176 to 178 canonicals and removed none. The seven Meta search
+  parameters named in this module's CapabilityStatement are unchanged.
+* **Base** grew from 37 to 52 canonicals and removed none. `Diagnose` additionally allows
+  `Range` for `onset[x]` and `abatement[x]` and gained the optional extension `Ursache` —
+  both loosen the profile. `PatientPseudonymisiert` now carries the address invariants
+  `add-1` to `add-7` on the street-address slice.
+
+##### Logical model and UML brought in line with STU3
+
+The logical model gained the elements the STU3 migration had introduced in the profiles:
+type of study, period of performance, variation types studied, reference genome version
+and studied specimen under *Methoden*, the groups *Molekulare Konsequenz* and
+*Molekularer Biomarker* under *Ergebnisse*, and *Bemerkungen*. Existing element paths are
+unchanged. The mappings point at the STU3 elements (the `representative-*` slices of
+Variante, Molekulare Konsequenz, `DiagnosticReport.conclusionCode`, GenomicStudy and
+GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match.
+
+##### Examples
+
+* The two Specimen resources inside the transaction bundle
+  `mii-exa-molgen-bundle-comprehensive-wes` now conform to `SpecimenCore` (they were
+  plain `Specimen` resources) and carry `status`. Their specimen types were corrected:
+  the EDTA blood sample was coded as plasma, the DNA library as saliva.
+
+**Measured.** A build before and a build after this change differ as follows across the
+140 generated resources: 37 are byte-identical, 100 differ only in the version string,
+and three differ in content — the ImplementationGuide resource (dependencies), the
+logical model (one definition text naming where Specimen is profiled) and the bundle
+named above.
+
 #### Version 2027.0.0-ballot.1
 
 **Date:** 2026-09-16 · **Ballot**

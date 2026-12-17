@@ -21,8 +21,13 @@ BEFUNDBERICHT zum MODUL
 #### Beziehung zum Modul Bioproben
 
 Das Modul MOLEKULARGENETISCHER BEFUNDBERICHT referenziert für die Erfassung der
-Charakteristika der zur Analyse verwendeten Probe das Modul
+Charakteristika der zur Analyse verwendeten Probe das Kernprofil Specimen
+(`SpecimenCore`) des Moduls
 [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank).
+Ab 2027.0.0 wird dieses Profil mit dem Paket des Basismoduls
+(`de.medizininformatikinitiative.kerndatensatz.base`) ausgeliefert, sodass dieses
+Modul nicht mehr vom Biobank-Paket abhängt; die kanonische URL des Profils ist
+unverändert.
 
 #### Beziehung zum Modul Fall
 

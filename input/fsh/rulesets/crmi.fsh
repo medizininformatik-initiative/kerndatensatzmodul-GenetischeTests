@@ -230,7 +230,7 @@ RuleSet: CRMIMetaLicenseAndSource
 // zentralen Version-RuleSet; Lektion aus dem Onko-Modul, wo es beim Sprung auf
 // die Ballot-Linie vergessen wurde).
 * ^meta.extension[=].extension[+].url = "version"
-* ^meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* ^meta.extension[=].extension[=].valueString = "2027.0.0"
 * ^meta.extension[=].extension[+].url = "uri"
 * ^meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"
 
@@ -245,7 +245,7 @@ RuleSet: CRMIMetaLicenseAndSourceInstance
 // ('Extension.url must be an absolute URL'). Versionsliteral: beim
 // Release-Bump mitziehen.
 * meta.extension[=].extension[+].url = "version"
-* meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* meta.extension[=].extension[=].valueString = "2027.0.0"
 * meta.extension[=].extension[+].url = "uri"
 * meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"
 

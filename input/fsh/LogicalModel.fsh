@@ -8,7 +8,7 @@ Description: "LogicalModel des MII Moduls Molekulargenetischer Befundbericht"
 * ^status = #active
 * Probeninformation 1..1 BackboneElement "Probeninformation"
   * Patient 1..1 Reference(Patient) "Patient" "Abgebildet im KDS Modul Person"
-  * Probe 0..* Reference(Specimen) "Probe" "Abgebildet im KDS Modul Biobank"
+  * Probe 0..* Reference(Specimen) "Probe" "Abgebildet über das Kernprofil Specimen (SpecimenCore) des KDS Moduls Biobank, ausgeliefert mit dem KDS Basismodul"
 * Anforderung 0..* BackboneElement "Anforderung"
   * Indikation 0..* BackboneElement "Indikation"
     * Indikation 0..* CodeableConcept "Indikation" "Indikation; (mögliche) Erkrankung Terminologien: ICD-10, SNOMED, Orpha, HPO - Bsp.: Verdacht auf… / Ausschluss von… / Mögliche Therapie für ..."
