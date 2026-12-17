@@ -312,6 +312,17 @@ jobs:
             echo "::notice::No SU-TermServ client certificate configured — falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand (a QA note, not a failure)."
           fi
 
+      # FHIR packages that exist only on the BfArM ZTS (transitive dependencies of
+      # kerndatensatz.base 2027.0.0: kbv.all.terminology.allergyintolerance,
+      # bfarm.terminologien.icdo3) must be in the package cache before SUSHI, the
+      # IG Publisher or the validator need them. No-op without such dependencies.
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ vars.ZTS_PACKAGES }}
+          sushi-config: release-src/sushi-config.yaml
+
       - name: Build the released demo IG (SUSHI + the pinned IG Publisher)
         if: ${{ steps.tag.outputs.skip != 'true' }}
         shell: bash

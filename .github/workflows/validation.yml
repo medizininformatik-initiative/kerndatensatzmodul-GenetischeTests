@@ -101,6 +101,11 @@ jobs:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
+      # Packages that exist only on the BfArM ZTS (transitive dependencies of
+      # kerndatensatz.base 2027.0.0). The reusable workflow takes them as inputs;
+      # empty values are a no-op.
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
     secrets: inherit
 
   # The upstream Java-validation workflow has NO terminology fallback: it
@@ -139,6 +144,11 @@ jobs:
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
       PATH_TO_EXAMPLES: fsh-generated/resources
       JAVA_VALIDATION_ENABLED: true
+      # Packages that exist only on the BfArM ZTS (transitive dependencies of
+      # kerndatensatz.base 2027.0.0). The reusable workflow takes them as inputs;
+      # empty values are a no-op.
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
       # Pinned Java validator (fixed versions); mirrors the reusable workflow's
       # own default at the pinned SHA. Overridable via the repo variable.
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.5.7' }}
