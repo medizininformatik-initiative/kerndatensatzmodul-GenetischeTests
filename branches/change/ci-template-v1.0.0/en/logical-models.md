@@ -1,4 +1,4 @@
-# Logical Models - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Logical Models - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Logical Models
 
@@ -23,4 +23,12 @@ The thematic grouping **Other / Formal** holds additional remarks, information a
 [LogicalModelMolGen](StructureDefinition-LogicalModelMolGen.md)
 
 The complete list of dataset elements with their path and the corresponding explanation is available in the element dictionary on the artifact page of the logical model; the IG Publisher generates that view automatically from the StructureDefinition.
+
+#### Domain model
+
+The class diagram below shows the same model as an overview: which domain concepts exist, how they relate, and — in the notes along the edge — which FHIR artefacts of this module realise them. It is deliberately implementation-agnostic: data types and cardinalities here are orientation, not obligation. What binds is what the [profiles](profiles.md) state.
+
+![](MII_MolGen_LogicalModel_Domain_en.svg)
+
+The source is kept as PlantUML in the repository. It is split into a language-neutral structure (`input/images-source/logical-model-domain.iuml`) and one label file per language, so the German and English renderings cannot drift apart structurally.
 

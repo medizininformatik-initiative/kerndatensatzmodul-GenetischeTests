@@ -35,7 +35,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot.rc1"/>
+      <valueString value="2027.0.0-ballot.1"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"/>
@@ -121,12 +121,12 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen"/>
-  <version value="2027.0.0-ballot.rc1"/>
+  <version value="2027.0.0-ballot.1"/>
   <name value="MII_IG_MolGen"/>
   <title value="MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-02"/>
+  <date value="2026-09-16"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -158,7 +158,7 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_meta">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
-    <version value="2027.0.0-ballot.rc3"/>
+    <version value="2027.0.0-ballot"/>
   </dependsOn>
   <dependsOn id="de_basisprofil_r4">
     <uri value="http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4"/>
@@ -168,12 +168,12 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
-    <version value="2027.0.0-ballot.rc1"/>
+    <version value="2027.0.0-ballot"/>
   </dependsOn>
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_biobank">
-    <uri value="http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.biobank/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.biobank"/>
+    <uri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.biobank"/>
-    <version value="2027.0.0-ballot.rc2"/>
+    <version value="2027.0.0-ballot"/>
   </dependsOn>
   <dependsOn id="hl7_terminology_r4">
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
@@ -2249,6 +2249,11 @@
         <page>
           <nameUrl value="uml-diagrams.html"/>
           <title value="UML Diagrams"/>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="stu2-to-stu3.html"/>
+          <title value="Migration STU2 to STU3"/>
           <generation value="markdown"/>
         </page>
       </page>

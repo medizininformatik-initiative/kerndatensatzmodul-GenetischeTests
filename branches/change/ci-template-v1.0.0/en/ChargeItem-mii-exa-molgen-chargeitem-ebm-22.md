@@ -1,4 +1,4 @@
-# mii-exa-molgen-chargeitem-ebm-22 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# mii-exa-molgen-chargeitem-ebm-22 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example ChargeItem: mii-exa-molgen-chargeitem-ebm-22
 

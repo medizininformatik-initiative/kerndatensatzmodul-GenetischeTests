@@ -1,4 +1,4 @@
-# BRAF Variante Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# BRAF Variante Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Task: BRAF Variante Medikationsempfehlung
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profils: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md) version: 2027.0.0-ballot.rc1, [Medication Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-medication-recommendation.html) version: 3.0.0
+Profils: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md) version: 2027.0.0-ballot.1, [Medication Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-medication-recommendation.html) version: 3.0.0
 
 **basedOn**: [ServiceRequest BRAF: Exon 15 (Codon 600)](ServiceRequest-mii-exa-molgen-anforderung-1.md)
 
@@ -31,7 +31,7 @@ Profils: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen
   "resourceType" : "Task",
   "id" : "mii-exa-molgen-medikationsempfehlung-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/medication-recommendation|3.0.0"]
   },
   "basedOn" : [{

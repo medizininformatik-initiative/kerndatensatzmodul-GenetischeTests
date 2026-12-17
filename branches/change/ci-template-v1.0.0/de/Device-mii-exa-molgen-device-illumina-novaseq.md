@@ -1,4 +1,4 @@
-# Illumina NovaSeq 6000 Sequencer - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Illumina NovaSeq 6000 Sequencer - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel Device: Illumina NovaSeq 6000 Sequencer
 

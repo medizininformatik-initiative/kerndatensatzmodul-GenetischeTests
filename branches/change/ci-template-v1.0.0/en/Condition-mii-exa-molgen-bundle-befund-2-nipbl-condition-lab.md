@@ -1,4 +1,4 @@
-# mii-exa-molgen-bundle-befund-2-nipbl-condition-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# mii-exa-molgen-bundle-befund-2-nipbl-condition-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Condition: mii-exa-molgen-bundle-befund-2-nipbl-condition-lab
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot.rc1/StructureDefinition-mii-pr-diagnose-condition.html)
+Profile: [MII PR Diagnose Condition](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-diagnose-condition.html)
 
 **clinicalStatus**: Active
 

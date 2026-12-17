@@ -1,4 +1,4 @@
-# ValueSets - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# ValueSets - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## ValueSets
 
@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### ValueSets
 
-Diese Seite beschreibt die ValueSets des Moduls **Molekulargenetischer Befundbericht** (Namenskonvention `MII_VS_<Modul>_<Name>`). Allgemeine Hinweise zur Verwendung von Codes: siehe [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); die zugrunde liegenden CodeSystems werden im Terminologie-Abschnitt dieser Seite beschrieben — das Modul definiert kein eigenes CodeSystem. 
+Diese Seite beschreibt die ValueSets des Moduls **Molekulargenetischer Befundbericht** (Namenskonvention `MII_VS_<Modul>_<Name>`). Allgemeine Hinweise zur Verwendung von Codes: siehe [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); die zugrunde liegenden CodeSystems werden im Terminologie-Abschnitt dieser Seite beschrieben — das Modul definiert kein eigenes CodeSystem.
 
 **Expansionen:** ValueSet-Expansionen dieses Leitfadens werden über einen FHIR-Terminologieserver erzeugt — über SU-TermServ, sofern das Client-Zertifikat konfiguriert ist, sonst über den öffentlichen HL7-Server `tx.fhir.org` (dann expandieren einige KDS-spezifische ValueSets ggf. nicht vollständig).
 
@@ -68,7 +68,7 @@ Kodierung des Verwandtschaftsgrades für die Familienanamnese.
 
 Kodierung des Verwandtschaftsverhältnisses (biologisch, rechtlich, etc.).
 
-[mii-vs-molgen-verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.md) 
+[mii-vs-molgen-verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.md)
 
 -------
 
@@ -179,9 +179,9 @@ Beispielhafte Evidenzlevel-Codes für die Klassifikation von Varianten.
 
 Therapeutische Implikationen genetischer Varianten.
 
-**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/therapeutic-implication-vs`
+**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/genetic-therapeutic-implications-vs`
 
-[therapeutic-implication-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genetic-therapeutic-implications-vs.html) 
+[genetic-therapeutic-implications-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genetic-therapeutic-implications-vs.html)
 
 -------
 

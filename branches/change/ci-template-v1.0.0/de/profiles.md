@@ -1,4 +1,4 @@
-# Profile - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Profile - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Profile
 
@@ -365,7 +365,7 @@ Drei spezielle Extensions erweitern die Standardressource:
 * **Verwandtschaftsverhältnis**: Art der Beziehung (leiblich/adoptiert)
 * **Familiäre Linie**: Mütterliche oder väterliche Seite
 
-Details siehe [Extensions](extensions.md) 
+Details siehe [Extensions](extensions.md)
 
 #### Klinische Bedeutung der Familienanamnese
 

@@ -1,4 +1,4 @@
-# mii-exa-molgen-anforderung-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# mii-exa-molgen-anforderung-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Beispiel ServiceRequest: mii-exa-molgen-anforderung-srcc
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.rc1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/7B369EB0
 
@@ -39,7 +39,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-srcc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

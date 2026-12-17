@@ -1,4 +1,4 @@
-# Diagnostic Implication for KMT2A Variant - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Diagnostic Implication for KMT2A Variant - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Observation: Diagnostic Implication for KMT2A Variant
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -37,7 +37,7 @@ Profile: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-mo
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-diagnostische-implikation-comprehensive",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1"]
   },
   "status" : "final",
   "category" : [{

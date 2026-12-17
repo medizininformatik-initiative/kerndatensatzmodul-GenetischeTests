@@ -40,7 +40,7 @@
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot.rc1"
+      "valueString" : "2027.0.0-ballot.1"
     },
     {
       "url" : "uri",
@@ -140,12 +140,12 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
-  "version" : "2027.0.0-ballot.rc1",
+  "version" : "2027.0.0-ballot.1",
   "name" : "MII_IG_MolGen",
   "title" : "MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-02",
+  "date" : "2026-09-16",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -179,7 +179,7 @@
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot.rc3"
+    "version" : "2027.0.0-ballot"
   },
   {
     "id" : "de_basisprofil_r4",
@@ -191,13 +191,13 @@
     "id" : "de_medizininformatikinitiative_kerndatensatz_base",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
-    "version" : "2027.0.0-ballot.rc1"
+    "version" : "2027.0.0-ballot"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_biobank",
-    "uri" : "http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.biobank/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.biobank",
+    "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.biobank",
-    "version" : "2027.0.0-ballot.rc2"
+    "version" : "2027.0.0-ballot"
   },
   {
     "id" : "hl7_terminology_r4",
@@ -2619,6 +2619,11 @@
         {
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
+          "generation" : "markdown"
+        },
+        {
+          "nameUrl" : "stu2-to-stu3.html",
+          "title" : "Migration STU2 to STU3",
           "generation" : "markdown"
         }]
       },

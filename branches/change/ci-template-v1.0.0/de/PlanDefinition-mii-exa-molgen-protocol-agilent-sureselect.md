@@ -1,4 +1,4 @@
-# Agilent SureSelect Human All Exon V7 Protocol - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Agilent SureSelect Human All Exon V7 Protocol - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## PlanDefinition: Agilent SureSelect Human All Exon V7 Protocol 
 
@@ -11,7 +11,7 @@
 * Metadata: Title
   * ?: Agilent SureSelect Human All Exon V7 Kit Protocol
 * Metadata: Version
-  * ?: 2027.0.0-ballot.rc1
+  * ?: 2027.0.0-ballot.1
 * Metadata: Jurisdiction
   * ?: Germany
 * Metadata: Steward (Publisher)
@@ -58,7 +58,7 @@
   "resourceType" : "PlanDefinition",
   "id" : "mii-exa-molgen-protocol-agilent-sureselect",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/PlanDefinition/mii-exa-molgen-protocol-agilent-sureselect",
-  "version" : "2027.0.0-ballot.rc1",
+  "version" : "2027.0.0-ballot.1",
   "name" : "AgilentSureSelectV7",
   "title" : "Agilent SureSelect Human All Exon V7 Kit Protocol",
   "type" : {
@@ -69,7 +69,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-14T21:44:39+00:00",
+  "date" : "2026-12-17T09:32:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

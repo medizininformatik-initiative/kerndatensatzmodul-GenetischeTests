@@ -1,4 +1,4 @@
-# Home - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Home - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Home
 
@@ -8,8 +8,8 @@ This specification describes the FHIR representation of the Core Dataset (CDS) m
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-02 |
-| Version | 2027.0.0-ballot.rc1 (CalVer`YYYY.n.n`) |
+| Date | 2026-09-16 |
+| Version | 2027.0.0-ballot.1 |
 | Status | active |
 | Realm | DE |
 
@@ -37,7 +37,26 @@ Scientists using KDS data for medical research.
 
 This module is part of the MII Core Dataset; the other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/). How this module relates to the other MII modules is described in the [Guidance for Implementers](implementer-guidance.md).
 
+This guide builds on the following packages. The table is taken from `dependencies:` in `sushi-config.yaml`, so it cannot drift from what the build actually resolves:
+
+| | | |
+| :--- | :--- | :--- |
+| `hl7.fhir.uv.genomics-reporting` | `3.0.0` | HL7 Clinical Genomics Reporting STU3 — the international base every genetic profile here derives from |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0-ballot` | MII core dataset Meta module — provenance and the shared search parameters |
+| `de.basisprofil.r4` | `1.6.0` | German base profiles — identifiers, addresses, coverage |
+| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0-ballot` | MII core dataset Base module — Patient, Encounter and the cross-module foundations |
+| `de.medizininformatikinitiative.kerndatensatz.biobank` | `2027.0.0-ballot` | MII core dataset Biobank module — the Specimen profiles the genomic studies reference |
+| `hl7.terminology.r4` | `7.3.0` | HL7 Terminology — the code systems the FHIR core specification relies on |
+| `hl7.fhir.uv.crmi` | `2.0.0` | Canonical Resource Management Infrastructure — declares how this guide versions its artifacts |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | HL7 extension pack |
+
 More FHIR implementation guides can be found in the official **[FHIR IG Registry](https://fhir.org/guides/registry/)** (source: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
+
+### Acknowledgements
+
+Twelve of this module's twenty-one profiles derive directly from [HL7 Clinical Genomics Reporting STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/) — Variante, Genotyp, Molekulare Konsequenz, Molekularer Biomarker, both implication profiles, GenomicStudy and GenomicStudyAnalysis, and the report itself. The domain model behind them, the component structure, the terminology bindings and the naming are the work of the **HL7 Clinical Genomics Working Group**. This module constrains, names in German and adds the MII context; it does not reinvent the modelling.
+
+That bears on the author statement in the artifact metadata, too. The artifacts of this module carry [CRMI](https://hl7.org/fhir/uv/crmi/) metadata, `artifact-author` among it. That statement refers to the **MII-specific constraint**, not to the underlying model. Clinical Genomics Reporting carries no CRMI metadata of its own; the annotation here neither replaces nor claims authorship of it.
 
 ### Imprint
 

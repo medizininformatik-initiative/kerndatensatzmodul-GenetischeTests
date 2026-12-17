@@ -1,4 +1,4 @@
-# mii-exa-molgen-device-sequencer - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# mii-exa-molgen-device-sequencer - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Device: mii-exa-molgen-device-sequencer
 

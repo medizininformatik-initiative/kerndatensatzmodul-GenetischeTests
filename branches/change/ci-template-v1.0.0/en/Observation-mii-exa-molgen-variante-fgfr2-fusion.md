@@ -1,4 +1,4 @@
-# Variante FGFR2-DBP Fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Variante FGFR2-DBP Fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example Observation: Variante FGFR2-DBP Fusion
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.rc1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
 **basedOn**: [ServiceRequest Therapierelevante genetische Veränderungen bei Intrahepatischem Gallengangskarzinom](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md)
 
@@ -41,7 +41,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.rc1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "basedOn" : [{

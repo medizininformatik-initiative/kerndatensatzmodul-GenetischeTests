@@ -1,4 +1,4 @@
-# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.rc1
+# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
 
 ## Example RiskAssessment: Polygener Risiko Score BRCA1 Variante
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.0-ballot.rc1
+Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -34,7 +34,7 @@ Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molge
   "resourceType" : "RiskAssessment",
   "id" : "mii-exa-molgen-prs-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.0-ballot.rc1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.0-ballot.1"]
   },
   "status" : "final",
   "subject" : {
