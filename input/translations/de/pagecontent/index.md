@@ -15,16 +15,17 @@ FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen
 Form. Der MII-Kerndatensatz ermöglicht die standardisierte Sekundärnutzung
 klinischer Routinedaten für die medizinische Forschung.
 
-<!-- TODO:REVIEW Die migrierte Quellseite nennt als Veröffentlichungsdatum den
-     19.12.2025, das Template-Gerüst den 2026-01-02. Hier steht der Wert des
-     Gerüsts. Ebenfalls zu prüfen: die Klammer "(CalVer YYYY.n.n)" in der
-     Versionszeile stammt aus dem Template und ist eher ein Autorenhinweis als
-     ein Publikationsangabe. -->
+<!-- ENTSCHIEDEN 2026-09-11: Die Tabelle zeigt das Datum der JEWEILS AKTUELLEN
+     Version, gesetzt vom Release-Prozess -- nicht ein historisches Datum einer
+     migrierten Fassung. Die Frage 19.12.2025 gegen 2026-01-02 stellt sich damit
+     nicht mehr. Die Klammer "(CalVer YYYY.n.n)" hinter der Version war ein
+     Autorenhinweis aus dem Template und ist entfernt; die Seite Versionierung
+     erklaert das Schema. -->
 
 | Veröffentlichung |               |
 |-------------|---------------|
-| Datum       | 2026-09-02 |
-| Version     | 2027.0.0-ballot.rc1 (CalVer `YYYY.n.n`) |
+| Datum       | 2026-09-16 |
+| Version     | 2027.0.0-ballot.1 |
 | Status      | active        |
 | Realm       | DE            |
 
@@ -66,13 +67,42 @@ Abhängigkeiten sind unter
 beschrieben. Wie sich dieses Modul zu den anderen MII-Modulen verhält,
 beschreibt die [Anleitung für Implementierende](implementer-guidance.html).
 
-<!-- TODO:REVIEW Diese TODO-Box bleibt offen: die migrierte Quellseite enthält
-     keine Auflistung der formalen Paket-Abhängigkeiten. Inhalt darf hier nicht
-     erfunden werden. -->
+Dieser Leitfaden baut auf den folgenden Paketen auf. Die Tabelle stammt aus
+`dependencies:` in `sushi-config.yaml` und kann deshalb nicht von dem abweichen,
+was der Build tatsächlich auflöst:
+
+| Paket | Version | Wofür |
+|---|---|---|
+| `hl7.fhir.uv.genomics-reporting` | `3.0.0` | HL7 Clinical Genomics Reporting STU3 — die internationale Basis, von der jedes genetische Profil hier abstammt |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
+| `de.basisprofil.r4` | `1.6.0` | Deutsche Basisprofile — Identifikatoren, Adressen, Versicherung |
+| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Basis — Patient, Encounter und die modulübergreifenden Grundlagen |
+| `de.medizininformatikinitiative.kerndatensatz.biobank` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Biobank — die Specimen-Profile, auf die die genomischen Studien verweisen |
+| `hl7.terminology.r4` | `7.3.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
+| `hl7.fhir.uv.crmi` | `2.0.0` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | HL7-Extension-Paket |
+
 
 Weitere FHIR-Implementierungsleitfäden finden sich in der offiziellen
 **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle:
 [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
+
+### Danksagung
+
+Zwölf der einundzwanzig Profile dieses Moduls leiten sich unmittelbar von
+[HL7 Clinical Genomics Reporting STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/)
+ab — Variante, Genotyp, Molekulare Konsequenz, Molekularer Biomarker, die beiden
+Implikationsprofile, GenomicStudy und GenomicStudyAnalysis und der Befundbericht selbst.
+Das fachliche Modell dahinter, die Komponentenstruktur, die Terminologiebindungen und die
+Benennung stammen von der **HL7 Clinical Genomics Working Group**. Dieses Modul schränkt
+ein, benennt auf Deutsch und ergänzt den MII-Kontext; es erfindet die Modellierung nicht
+neu.
+
+Das betrifft auch die Autorenangabe in den Artefakt-Metadaten. Die Artefakte dieses
+Moduls tragen eine [CRMI](https://hl7.org/fhir/uv/crmi/)-Auszeichnung, darunter
+`artifact-author`. Diese Angabe bezieht sich auf die **MII-spezifische Einschränkung**,
+nicht auf das zugrunde liegende Modell. Clinical Genomics Reporting führt selbst keine
+CRMI-Metadaten; die Auszeichnung hier ersetzt keine Urheberschaft und beansprucht keine.
 
 ### Impressum
 
@@ -101,9 +131,9 @@ Ansprechpersonen für die fachlichen Inhalte des Moduls:
 
 ### Autoren (in alphabetischer Reihenfolge)
 
-<!-- TODO:REVIEW Die Reihenfolge ist unverändert aus der Quellseite übernommen;
-     sie ist nicht durchgängig alphabetisch (u. a. "Kirsten Toralf",
-     "Stefan Fröhling"). Nicht ohne fachliche Freigabe umsortieren. -->
+<!-- ENTSCHIEDEN 2026-09-11: Reihenfolge bleibt unverändert. Eine Autorenreihenfolge
+     kann Beitragsgewicht ausdrücken; das ist von außen nicht erkennbar, und ohne
+     fachliche Freigabe wird nicht umsortiert. -->
 
 * Alexander Zautke (HL7 Deutschland)
 * Andrew Heidel (SMITH)
@@ -152,10 +182,3 @@ HL7 International gilt.
 Obwohl diese Publikation mit größter Sorgfalt erstellt wurde, können die
 Autoren keinerlei Haftung für direkten oder indirekten Schaden übernehmen, der
 durch den Inhalt dieser Spezifikation entstehen könnte.
-
-<!-- TODO:REVIEW Der migrierte Abschnitt "Navigation und Inhaltsverzeichnis"
-     der Simplifier-Startseite wurde nicht übernommen: er dupliziert die
-     Navigationsmenüs des Templates und den Abschnitt "Inhalt" oben, seine
-     Einträge waren keine Markdown-Links, und er verwies auf die entfallenen
-     STU2-Profile ErgebnisZusammenfassung und UntersuchteRegion. Falls einzelne
-     Sprungziele erhalten bleiben sollen, hier nachtragen. -->

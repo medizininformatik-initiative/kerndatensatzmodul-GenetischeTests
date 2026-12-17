@@ -17,10 +17,6 @@ von Codes: siehe
 [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); die
 zugrunde liegenden CodeSystems werden im Terminologie-Abschnitt dieser Seite
 beschrieben — das Modul definiert kein eigenes CodeSystem.
-<!-- TODO:REVIEW Der Satz war im Vorlagen-Scaffold unvollständig ("beschreibt die Seite
-     im Terminologie-Abschnitt dieser Seite beschrieben") und wurde entlang der
-     englischen Quellseite repariert. -->
-
 {:.bg-info}
 **Expansionen:** ValueSet-Expansionen dieses Leitfadens werden über einen
 FHIR-Terminologieserver erzeugt — über SU-TermServ, sofern das
@@ -86,7 +82,7 @@ Kodierung des Verwandtschaftsgrades für die Familienanamnese.
 
 Kodierung des Verwandtschaftsverhältnisses (biologisch, rechtlich, etc.).
 
-[mii-vs-molgen-verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html) <!-- TODO:REVIEW Tippfehler in der Quelle korrigiert: "mii-vs-molgen-verwandtsverhaeltnis" -> "mii-vs-molgen-verwandtschaftsverhaeltnis" (genau ein Kandidat) -->
+[mii-vs-molgen-verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html)
 
 ---
 
@@ -197,10 +193,9 @@ Beispielhafte Evidenzlevel-Codes für die Klassifikation von Varianten.
 
 Therapeutische Implikationen genetischer Varianten.
 
-**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/therapeutic-implication-vs`
+**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/genetic-therapeutic-implications-vs`
 
-[therapeutic-implication-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genetic-therapeutic-implications-vs.html)
-<!-- TODO:REVIEW STU2 canonical .../ValueSet/therapeutic-implication-vs has no STU3 page; genetic-therapeutic-implications-vs is the nearest STU3 ValueSet but carries a DIFFERENT canonical, so the equivalence is UNCONFIRMED -->
+[genetic-therapeutic-implications-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genetic-therapeutic-implications-vs.html)
 
 ---
 
