@@ -191,6 +191,14 @@ STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz
 
 ##### Beispiele
 
+* Die RefSeq-Transkript-IDs in den Beispielen tragen die Version des aktuellen
+  MANE-Release (v1.5) — 31 IDs über 30 Gene, zum Beispiel BRCA1 `NM_007294.3` →
+  `NM_007294.4` und BRAF `NM_004333.4` → `NM_004333.6`. Die beiden HGVS-Ausdrücke auf
+  einem angehobenen Transkript, `NM_004333.6:c.1799T>A` und `NM_007294.4:c.5266dup`,
+  beschreiben dieselbe genomische Veränderung wie zuvor (mit VariantValidator geprüft);
+  letzterer verzichtet zudem auf die redundante Base des bisherigen `c.5266dupC`. Die
+  Beispiel-Transkript-ID im Definitionstext von
+  `Variante.component:representative-transcript-ref-seq` zieht mit.
 * Die beiden Specimen-Ressourcen im Transaktions-Bundle
   `mii-exa-molgen-bundle-comprehensive-wes` entsprechen jetzt `SpecimenCore` (bisher
   waren es einfache `Specimen`-Ressourcen) und tragen einen `status`. Ihre Probenarten
