@@ -1,4 +1,4 @@
-# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel DocumentReference: BED File for Target Regions
 

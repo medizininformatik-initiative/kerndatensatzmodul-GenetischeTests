@@ -1,4 +1,4 @@
-# Anforderung Whole Exome Sequencing - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Anforderung Whole Exome Sequencing - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Example ServiceRequest: Anforderung Whole Exome Sequencing
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -33,7 +33,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-wes",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"]
   },
   "status" : "completed",
   "intent" : "order",

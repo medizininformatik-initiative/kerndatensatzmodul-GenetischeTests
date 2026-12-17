@@ -1,4 +1,4 @@
-# mii-sp-molgen-genomic-study-analysis-regions-studied - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-sp-molgen-genomic-study-analysis-regions-studied - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## SearchParameter: mii-sp-molgen-genomic-study-analysis-regions-studied 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -124,7 +124,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-RegionsStudied",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied",
   "status" : "active",
   "experimental" : false,

@@ -1,4 +1,4 @@
-# WES Bioinformatics Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# WES Bioinformatics Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel Procedure: WES Bioinformatics Analysis
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profils: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md), [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1)
+Profils: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md), [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0)
 
 > **Genomic Study Analysis Input**
 * type: FASTQ files
@@ -34,7 +34,7 @@ Profils: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molge
   "id" : "mii-exa-molgen-genomic-study-analysis-wes-bioinformatics",
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"]
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"]
   },
   "extension" : [{
     "extension" : [{

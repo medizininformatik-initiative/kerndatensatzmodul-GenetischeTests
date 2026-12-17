@@ -35,7 +35,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot.1"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"/>
@@ -121,12 +121,12 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_MolGen"/>
   <title value="MII Implementierungsleitfaden Kerndatensatz-Modul Molekulargenetischer Befundbericht"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-16"/>
+  <date value="2026-12-17"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -168,12 +168,7 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
-    <version value="2027.0.0-ballot"/>
-  </dependsOn>
-  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_biobank">
-    <uri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank"/>
-    <packageId value="de.medizininformatikinitiative.kerndatensatz.biobank"/>
-    <version value="2027.0.0-ballot"/>
+    <version value="2027.0.0"/>
   </dependsOn>
   <dependsOn id="hl7_terminology_r4">
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>

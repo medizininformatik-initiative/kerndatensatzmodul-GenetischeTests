@@ -1,4 +1,4 @@
-# mii-exa-molgen-patient-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-exa-molgen-patient-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel Patient: mii-exa-molgen-patient-fgfr2-fusion
 

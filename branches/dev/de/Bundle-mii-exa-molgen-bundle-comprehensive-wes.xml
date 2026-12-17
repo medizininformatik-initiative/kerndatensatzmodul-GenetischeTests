@@ -102,6 +102,9 @@
     <resource>
       <Specimen>
         <id value="mii-exa-molgen-specimen-blood-edta-bundle"/>
+        <meta>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"/>
+        </meta>
         <language value="de"/>
         <text>
           <status value="generated"/>
@@ -110,11 +113,12 @@
           <system value="https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"/>
           <value value="EDTA-2024-001"/>
         </identifier>
+        <status value="available"/>
         <type>
           <coding>
             <system value="http://snomed.info/sct"/>
-            <code value="119361006"/>
-            <display value="Plasma specimen"/>
+            <code value="445295009"/>
+            <display value="Blood specimen with edetic acid (specimen)"/>
           </coding>
         </type>
         <subject>
@@ -156,6 +160,9 @@
     <resource>
       <Specimen>
         <id value="mii-exa-molgen-specimen-dna-library-bundle"/>
+        <meta>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"/>
+        </meta>
         <language value="de"/>
         <text>
           <status value="generated"/>
@@ -164,11 +171,12 @@
           <system value="https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"/>
           <value value="LIB-2024-001"/>
         </identifier>
+        <status value="available"/>
         <type>
           <coding>
             <system value="http://snomed.info/sct"/>
-            <code value="119342007"/>
-            <display value="Saliva specimen"/>
+            <code value="258566005"/>
+            <display value="Deoxyribonucleic acid specimen"/>
           </coding>
           <text value="DNA Library"/>
         </type>
@@ -178,8 +186,18 @@
         <parent>
           <reference value="Specimen/mii-exa-molgen-specimen-blood-edta"/>
         </parent>
+        <collection>
+          <collectedDateTime value="2024-01-15T09:30:00+01:00"/>
+        </collection>
         <processing>
           <description value="DNA extraction and library preparation using Agilent SureSelect"/>
+          <procedure>
+            <coding>
+              <system value="http://snomed.info/sct"/>
+              <code value="104166004"/>
+              <display value="Nucleic acid molecular isolation or extraction method"/>
+            </coding>
+          </procedure>
           <timeDateTime value="2024-01-16T14:00:00+01:00"/>
         </processing>
       </Specimen>
@@ -884,7 +902,7 @@
         <id value="mii-exa-molgen-genomic-study-comprehensive-wes-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -929,7 +947,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-library-prep-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -980,7 +998,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-sequencing-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1031,7 +1049,7 @@
         <id value="mii-exa-molgen-genomic-study-analysis-wes-bioinformatics-bundle"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1069,7 +1087,7 @@
       <ServiceRequest>
         <id value="mii-exa-molgen-anforderung-wes-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1111,7 +1129,7 @@
       <Observation>
         <id value="mii-exa-molgen-variante-comprehensive-pathogenic-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1210,7 +1228,7 @@
       <Observation>
         <id value="mii-exa-molgen-diagnostische-implikation-comprehensive-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1305,7 +1323,7 @@
       <DiagnosticReport>
         <id value="mii-exa-molgen-befundbericht-comprehensive-wes-bundle"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0"/>
           <profile value="http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"/>
         </meta>
         <language value="de"/>

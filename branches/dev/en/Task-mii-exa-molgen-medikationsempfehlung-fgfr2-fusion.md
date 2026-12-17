@@ -1,4 +1,4 @@
-# mii-exa-molgen-medikationsempfehlung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-exa-molgen-medikationsempfehlung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Example Task: mii-exa-molgen-medikationsempfehlung-fgfr2-fusion
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md) version: 2027.0.0-ballot.1, [Medication Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-medication-recommendation.html) version: 3.0.0
+Profiles: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md) version: 2027.0.0, [Medication Recommendation](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-medication-recommendation.html) version: 3.0.0
 
 **basedOn**: [ServiceRequest Therapierelevante genetische Veränderungen bei Intrahepatischem Gallengangskarzinom](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md)
 
@@ -31,7 +31,7 @@ Profiles: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molge
   "resourceType" : "Task",
   "id" : "mii-exa-molgen-medikationsempfehlung-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung|2027.0.0",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/medication-recommendation|3.0.0"]
   },
   "basedOn" : [{

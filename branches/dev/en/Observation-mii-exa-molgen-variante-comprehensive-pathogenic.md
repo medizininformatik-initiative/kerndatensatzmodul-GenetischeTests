@@ -1,4 +1,4 @@
-# KMT2A Pathogenic Variant from WES - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# KMT2A Pathogenic Variant from WES - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Example Observation: KMT2A Pathogenic Variant from WES
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-comprehensive-pathogenic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

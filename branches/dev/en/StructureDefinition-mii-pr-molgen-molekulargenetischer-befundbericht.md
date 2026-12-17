@@ -1,4 +1,4 @@
-# MII PR MolGen Molekulargenetischer Befundbericht - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII PR MolGen Molekulargenetischer Befundbericht - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Resource Profile: MII PR MolGen Molekulargenetischer Befundbericht 
 
@@ -141,7 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -258,12 +258,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MolGen_MolekulargenetischerBefundbericht",
   "title" : "MII PR MolGen Molekulargenetischer Befundbericht",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:07:23+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# MII PR MolGen Therapeutische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII PR MolGen Therapeutische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Resource Profile: MII PR MolGen Therapeutische Implikation 
 
@@ -77,7 +77,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-the
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -194,12 +194,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-the
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MolGen_TherapeutischeImplikation",
   "title" : "MII PR MolGen Therapeutische Implikation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:07:23+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

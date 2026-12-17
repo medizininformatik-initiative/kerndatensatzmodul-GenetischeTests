@@ -1,4 +1,4 @@
-# mii-exa-molgen-phenotypic-feature-3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-exa-molgen-phenotypic-feature-3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel Observation: mii-exa-molgen-phenotypic-feature-3
 

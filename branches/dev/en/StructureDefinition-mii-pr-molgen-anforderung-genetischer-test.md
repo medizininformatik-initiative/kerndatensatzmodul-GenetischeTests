@@ -1,4 +1,4 @@
-# MII PR MolGen Anforderung genetischer Test - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII PR MolGen Anforderung genetischer Test - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Resource Profile: MII PR MolGen Anforderung genetischer Test 
 
@@ -26,7 +26,7 @@ Request 1 - BRAF
 
 -------
 
-Example of the Specimen (sample) referenced in Request 1, based on the profile of the MII Biobank module.
+Example of the Specimen (sample) referenced in Request 1, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 
 -------
 
@@ -34,7 +34,7 @@ Request 2 - NIPBL
 
 -------
 
-Example of the Specimen (sample) referenced in Request 2, based on the profile of the MII Biobank module.
+Example of the Specimen (sample) referenced in Request 2, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 
 -------
 
@@ -45,9 +45,9 @@ Example of the request for the Risk-Panel
 > **Written by the migration, not carried from the source.** The Simplifier guide rendered these examples inline on this page; the IG Publisher renders each one on its own page instead, so they are listed here as links, in the order the source had them and with the captions it gave them. Nothing was added or dropped.
 
 * [`mii-exa-molgen-anforderung-1`](ServiceRequest-mii-exa-molgen-anforderung-1.md) — Request 1 - BRAF
-* [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.md) — Example des in der Request 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+* [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.md) — Example of the Specimen (sample) referenced in Request 1, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 * [`mii-exa-molgen-anforderung-2`](ServiceRequest-mii-exa-molgen-anforderung-2.md) — Request 2 - NIPBL
-* [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.md) — Example des in der Request 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+* [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.md) — Example of the Specimen (sample) referenced in Request 2, based on the core Specimen profile (`SpecimenCore`) of the MII Biobank module, which is delivered with the MII Base module package.
 
 **Usages:**
 
@@ -84,7 +84,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-anf
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -201,12 +201,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-anf
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MolGen_AnforderungGenetischerTest",
   "title" : "MII PR MolGen Anforderung genetischer Test",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:07:23+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

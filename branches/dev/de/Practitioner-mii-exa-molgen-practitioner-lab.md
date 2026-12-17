@@ -1,4 +1,4 @@
-# mii-exa-molgen-practitioner-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-exa-molgen-practitioner-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel Practitioner: mii-exa-molgen-practitioner-lab
 

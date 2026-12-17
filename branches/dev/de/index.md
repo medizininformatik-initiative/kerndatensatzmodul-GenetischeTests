@@ -1,4 +1,4 @@
-# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Startseite
 
@@ -10,8 +10,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des KDS-Moduls
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-16 |
-| Version | 2027.0.0-ballot.1 |
+| Datum | 2026-12-17 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 
@@ -44,13 +44,12 @@ Dieser Leitfaden baut auf den folgenden Paketen auf. Die Tabelle stammt aus `dep
 | | | |
 | :--- | :--- | :--- |
 | `hl7.fhir.uv.genomics-reporting` | `3.0.0` | HL7 Clinical Genomics Reporting STU3 — die internationale Basis, von der jedes genetische Profil hier abstammt |
-| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
 | `de.basisprofil.r4` | `1.6.0` | Deutsche Basisprofile — Identifikatoren, Adressen, Versicherung |
-| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Basis — Patient, Encounter und die modulübergreifenden Grundlagen |
-| `de.medizininformatikinitiative.kerndatensatz.biobank` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Biobank — die Specimen-Profile, auf die die genomischen Studien verweisen |
-| `hl7.terminology.r4` | `7.3.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
-| `hl7.fhir.uv.crmi` | `2.0.0` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
-| `hl7.fhir.uv.extensions.r4` | `5.3.0` | HL7-Extension-Paket |
+| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0` | MII-Kerndatensatz-Modul Basis — Patient, Encounter, die modulübergreifenden Grundlagen und das Kernprofil Specimen, auf das die genomischen Studien verweisen |
+| `hl7.terminology.r4` | `7.5.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
+| `hl7.fhir.uv.crmi` | `3.0.0-ballot` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
+| `hl7.fhir.uv.extensions.r4` | `5.4.1` | HL7-Extension-Paket |
 
 Weitere FHIR-Implementierungsleitfäden finden sich in der offiziellen **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 

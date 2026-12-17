@@ -1,4 +1,4 @@
-# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Logisches Modell: MII LM MolGen LogicalModel 
 
@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -182,12 +182,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/LogicalModelMolGen",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_LM_MolGen_LogicalModel",
   "title" : "MII LM MolGen LogicalModel",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:07:23+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -269,7 +269,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       "id" : "LogicalModelMolGen.Probeninformation.Probe",
       "path" : "LogicalModelMolGen.Probeninformation.Probe",
       "short" : "Probe",
-      "definition" : "Abgebildet im KDS Modul Biobank",
+      "definition" : "Abgebildet über das Kernprofil Specimen (SpecimenCore) des KDS Moduls Biobank, ausgeliefert mit dem KDS Basismodul",
       "min" : 0,
       "max" : "*",
       "type" : [{

@@ -1,4 +1,4 @@
-# MII EX MolGen Familiare Linie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII EX MolGen Familiare Linie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Extension: MII EX MolGen Familiare Linie 
 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-fam
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -158,12 +158,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-fam
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-familiare-linie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MolGen_FamiliareLinie",
   "title" : "MII EX MolGen Familiare Linie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:07:23+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

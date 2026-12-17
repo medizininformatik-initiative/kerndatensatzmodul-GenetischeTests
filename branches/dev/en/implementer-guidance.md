@@ -1,4 +1,4 @@
-# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Guidance for Implementers
 
@@ -12,7 +12,7 @@ The assignment of the results of the report to a patient specified in the order 
 
 #### Relation to the Biospecimen Module
 
-For capturing the characteristics of the specimen used for the analysis, the MOLEKULARGENETISCHER BEFUNDBERICHT module references the [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank) module.
+For capturing the characteristics of the specimen used for the analysis, the MOLEKULARGENETISCHER BEFUNDBERICHT module references the core Specimen profile of the [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank) module (`SpecimenCore`). From 2027.0.0 on, that profile is delivered with the package of the Base module (`de.medizininformatikinitiative.kerndatensatz.base`), so this module no longer depends on the Biobank package; the canonical URL of the profile is unchanged.
 
 #### Relation to the Encounter Module
 

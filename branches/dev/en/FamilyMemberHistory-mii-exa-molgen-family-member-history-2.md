@@ -1,4 +1,4 @@
-# mii-exa-molgen-family-member-history-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# mii-exa-molgen-family-member-history-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Example FamilyMemberHistory: mii-exa-molgen-family-member-history-2
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -31,7 +31,7 @@ Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-fami
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-molgen-family-member-history-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0"]
   },
   "status" : "completed",
   "patient" : {

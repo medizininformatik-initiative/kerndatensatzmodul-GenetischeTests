@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1</title>
+    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - Release
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -290,7 +290,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
@@ -415,23 +415,162 @@ werden können.</p>
 
 <hr />
 
-<h4 id="unveröffentlicht">Unveröffentlicht</h4>
+<h4 id="version-202700">Version 2027.0.0</h4>
 
-<h5 id="geändert">Geändert</h5>
+<p><strong>Datum:</strong> 2026-12-17 · <strong>Release</strong></p>
+
+<p>Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
+MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
+statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
+angeglichene Logical Model. <strong>Kein Profil, keine Extension, kein ValueSet und kein
+SearchParameter dieses Moduls ändert sich gegenüber 2027.0.0-ballot.1.</strong></p>
+
+<h5 id="keine-breaking-changes">Keine Breaking Changes</h5>
+
+<p>Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist inhaltlich identisch
+mit 2027.0.0-ballot.1; nur die Version, die jedes Artefakt trägt, wechselt auf
+<code class="language-plaintext highlighter-rouge">2027.0.0</code>. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
+dieses Modul <em>referenziert</em>, steht unten unter „Specimen“ und „Was die
+Upstream-Releases geändert haben“.</p>
+
+<h5 id="abhängigkeiten-auf-die-veröffentlichten-mii-module">Abhängigkeiten auf die veröffentlichten MII-Module</h5>
+
+<table>
+  <thead>
+    <tr>
+      <th>Paket</th>
+      <th>vorher</th>
+      <th>jetzt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.base</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.biobank</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td>— (entfernt)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code></td>
+      <td><code class="language-plaintext highlighter-rouge">7.3.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">7.5.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2.0.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">3.0.0-ballot</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code></td>
+      <td><code class="language-plaintext highlighter-rouge">5.3.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">5.4.1</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die drei HL7-Pakete folgen den Versionen, die Meta und Basis 2027.0.0 festlegen, damit
+die gesamte 2027er-Linie denselben Paketsatz auflöst. <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code>
+3.0.0 und <code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0 bleiben unverändert; beide sind die jeweils letzte
+veröffentlichte Version.</p>
+
+<h5 id="snomed-ct-auf-die-german-edition-gepinnt">SNOMED CT auf die German Edition gepinnt</h5>
+
+<p>Das Expansions-Manifest und der <code class="language-plaintext highlighter-rouge">$sct</code>-Alias pinnen SNOMED CT auf die German Edition
+2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf
+International 2026-10-01; vorher: International 2026-07-01), gemäß der MII Terminology
+Version Policy für v2027. Basis 2027.0.0 pinnt dieselbe Edition in seinen ValueSets.</p>
+
+<h5 id="datum-der-artefakte">Datum der Artefakte</h5>
+
+<p>Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt ein <code class="language-plaintext highlighter-rouge">date</code>.
+Die publishable-Profile von <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 3.0.0-ballot verlangen es; unter 2.0.0 war
+es optional.</p>
+
+<h5 id="specimen-das-kernprofil-kommt-jetzt-aus-dem-basis-paket">Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket</h5>
+
+<p>Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore</code>,
+das die Specimen-Beispiele instanziieren. Ab 2027.0.0 liefert das Basis-Paket
+(<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code>) dieses Profil mitsamt allen
+Extensions, ValueSets und dem Substance-Profil aus, auf die es verweist. Die Abhängigkeit
+von <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.biobank</code> entfällt deshalb.</p>
 
 <ul>
-  <li><strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2026-07-01) im Expansions-Manifest und im <code class="language-plaintext highlighter-rouge">$sct</code>-Alias, gemäß der MII Terminology Version Policy für v2027.</li>
-  <li><strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben</strong>: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1.
-    <h4 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h4>
-  </li>
+  <li><strong>Die kanonische URL des Profils ist unverändert.</strong> Angaben in <code class="language-plaintext highlighter-rouge">Specimen.meta.profile</code>
+und Referenzen auf Specimen-Ressourcen bleiben, wie sie sind.</li>
+  <li><strong>Das Profil selbst hat sich weiterentwickelt</strong> zwischen dem Biobank-Ballot-Paket und
+Basis 2027.0.0. Das ist eine Änderung des Upstream-Profils, nicht dieses Moduls, sie
+erreicht aber alle, die Specimen-Ressourcen zusammen mit molekulargenetischen Befunden
+validieren: Der Extension-Slice <code class="language-plaintext highlighter-rouge">infektiositaetsstatus</code> wurde durch <code class="language-plaintext highlighter-rouge">biosafety-level</code>
+ersetzt; der ICD-O-3-Slice von <code class="language-plaintext highlighter-rouge">collection.bodySite</code> bindet an das BfArM-ValueSet
+<code class="language-plaintext highlighter-rouge">https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography</code> statt an das ValueSet des
+Onkologie-Moduls; <code class="language-plaintext highlighter-rouge">collection.quantity</code>, <code class="language-plaintext highlighter-rouge">container.capacity</code> und
+<code class="language-plaintext highlighter-rouge">container.specimenQuantity</code> setzen jetzt die SimpleQuantity-Regel durch (kein
+Comparator); neue optionale Slices gibt es für <code class="language-plaintext highlighter-rouge">processing.time[x]</code> (dateTime),
+<code class="language-plaintext highlighter-rouge">collection.fastingStatus[x]</code> (Duration) und <code class="language-plaintext highlighter-rouge">container.additive[x]</code> (CodeableConcept).</li>
+  <li>Keines der Specimen-Beispiele dieses Moduls hat eines der betroffenen Elemente
+verwendet.</li>
 </ul>
+
+<h5 id="was-die-upstream-releases-für-dieses-modul-geändert-haben">Was die Upstream-Releases für dieses Modul geändert haben</h5>
+
+<p>Gemessen zwischen den Ballot-Paketen und den veröffentlichten, beschränkt auf das, was
+dieses Modul referenziert:</p>
+
+<ul>
+  <li><strong>Meta</strong> ist von 176 auf 178 Canonicals gewachsen und hat keines entfernt. Die sieben
+Meta-SearchParameter, die das CapabilityStatement dieses Moduls nennt, sind unverändert.</li>
+  <li><strong>Basis</strong> ist von 37 auf 52 Canonicals gewachsen und hat keines entfernt. <code class="language-plaintext highlighter-rouge">Diagnose</code>
+erlaubt zusätzlich <code class="language-plaintext highlighter-rouge">Range</code> für <code class="language-plaintext highlighter-rouge">onset[x]</code> und <code class="language-plaintext highlighter-rouge">abatement[x]</code> und hat die optionale
+Extension <code class="language-plaintext highlighter-rouge">Ursache</code> erhalten — beides lockert das Profil. <code class="language-plaintext highlighter-rouge">PatientPseudonymisiert</code> trägt
+auf dem Slice Strassenanschrift jetzt die Adress-Invarianten <code class="language-plaintext highlighter-rouge">add-1</code> bis <code class="language-plaintext highlighter-rouge">add-7</code>.</li>
+</ul>
+
+<h5 id="logical-model-und-uml-an-stu3-angeglichen">Logical Model und UML an STU3 angeglichen</h5>
+
+<p>Das Logical Model hat die Elemente erhalten, die die STU3-Migration in den Profilen
+eingeführt hatte: Art der Untersuchung, Durchführungszeitraum, untersuchte
+Variationstypen, Referenzgenom-Version und untersuchte Probe unter <em>Methoden</em>, die Gruppen
+<em>Molekulare Konsequenz</em> und <em>Molekularer Biomarker</em> unter <em>Ergebnisse</em> sowie
+<em>Bemerkungen</em>. Bestehende Elementpfade sind unverändert. Die Mappings zeigen auf die
+STU3-Elemente (die <code class="language-plaintext highlighter-rouge">representative-*</code>-Slices der Variante, Molekulare Konsequenz,
+<code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusionCode</code>, GenomicStudy und GenomicStudyAnalysis). Das
+<a href="uml-diagrams.html">UML-Diagramm</a> wurde entsprechend neu gezeichnet.</p>
+
+<h5 id="beispiele">Beispiele</h5>
+
+<ul>
+  <li>Die beiden Specimen-Ressourcen im Transaktions-Bundle
+<code class="language-plaintext highlighter-rouge">mii-exa-molgen-bundle-comprehensive-wes</code> entsprechen jetzt <code class="language-plaintext highlighter-rouge">SpecimenCore</code> (bisher
+waren es einfache <code class="language-plaintext highlighter-rouge">Specimen</code>-Ressourcen) und tragen einen <code class="language-plaintext highlighter-rouge">status</code>. Ihre Probenarten
+wurden korrigiert: Die EDTA-Blutprobe war als Plasma kodiert, die DNA-Library als
+Speichel.</li>
+</ul>
+
+<p><strong>Nachgemessen.</strong> Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
+die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
+der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
+ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle.</p>
+
+<h4 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h4>
 
 <p><strong>Datum:</strong> 2026-09-16 · <strong>Ballot</strong></p>
 
 <p>Korrektur an den Abhängigkeitsangaben. <strong>Kein Profil, keine Extension, kein ValueSet und
 kein Beispiel ändert sich.</strong></p>
 
-<h5 id="keine-breaking-changes">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-1">Keine Breaking Changes</h5>
 
 <h5 id="abhängigkeiten-auf-die-ballot-versionen-der-mii-module">Abhängigkeiten auf die Ballot-Versionen der MII-Module</h5>
 
@@ -484,7 +623,7 @@ base und <code class="language-plaintext highlighter-rouge">SpecimenCore</code> 
 2027.0.0-ballot.rc3</strong> — diese Publikation trägt die Ballot-Kennzeichnung, sie ändert
 nichts an Profilen, Extensions, ValueSets oder Beispielen.</p>
 
-<h5 id="keine-breaking-changes-1">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-2">Keine Breaking Changes</h5>
 
 <p>Gegenüber rc3 hat sich kein Artefakt geändert. Wer gegen rc3 implementiert hat,
 implementiert gegen diese Version.</p>
@@ -515,7 +654,7 @@ handhaben.</p>
 <p>Der dritte Kandidat schließt, was rc2 offengelassen hat: die Artefakt-Metadaten, die
 Sicherheitsanalyse und die offenen Redaktionsvermerke.</p>
 
-<h5 id="keine-breaking-changes-2">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-3">Keine Breaking Changes</h5>
 
 <p>Geprüft: keine kanonische URL, kein Profilname, kein Slice und keine Kardinalität hat sich
 geändert. Was hinzukommt, sind Metadaten an den Artefakten und Text im Leitfaden.
@@ -586,7 +725,7 @@ ist entfernt.</p>
 
 <p>Der erste Kandidat wurde formal publiziert; dieser räumt auf, was dabei sichtbar wurde.</p>
 
-<h5 id="keine-breaking-changes-3">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-4">Keine Breaking Changes</h5>
 
 <p>Geprüft statt angenommen — die CalVer-Nummer warnt von sich aus nicht.</p>
 
@@ -1402,9 +1541,9 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:07:00 +0000">
+  <span title="2026-12-17 10:32:00 +0000">
     2026-12-17
   </span>
 

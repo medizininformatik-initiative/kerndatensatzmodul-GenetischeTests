@@ -1,4 +1,4 @@
-# Family History - Father with Type 2 Diabetes - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Family History - Father with Type 2 Diabetes - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel FamilyMemberHistory: Family History - Father with Type 2 Diabetes
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -40,7 +40,7 @@ Profil: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-famil
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-molgen-family-member-history-diabetes",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0"]
   },
   "status" : "completed",
   "patient" : {

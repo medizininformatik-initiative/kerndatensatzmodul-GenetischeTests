@@ -1,4 +1,4 @@
-# Genotyp BRCA1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Genotyp BRCA1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
 ## Beispiel Observation: Genotyp BRCA1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profils: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.0-ballot.1, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
+Profils: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.0, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
 
 **status**: Final
 
@@ -43,7 +43,7 @@ Profils: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) v
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-genotyp-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.0",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"]
   },
   "status" : "final",
