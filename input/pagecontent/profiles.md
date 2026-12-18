@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/profiles.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Index.page.md, TechnischeImplementierung/Workflow/Index.page.md, TechnischeImplementierung/GenetischeBefunde/Index.page.md, TechnischeImplementierung/GenetischeImplikationen/Index.page.md, TechnischeImplementierung/MolekulareBiomarker/Index.page.md, TechnischeImplementierung/Therapieempfehlungen/Index.page.md, TechnischeImplementierung/Methodik/Index.page.md, TechnischeImplementierung/Familienanamnese/Index.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
@@ -385,9 +384,6 @@ Three dedicated extensions extend the standard resource:
 - **Familiäre Linie**: maternal or paternal side
 
 For details see [Extensions](extensions.html)
-<!-- TODO:REVIEW Link target rewritten: the Simplifier source pointed at
-     Extensions/Familienanamnese-Extensions.page.md; that content now lives on
-     extensions.html. -->
 
 #### Clinical significance of the family history
 

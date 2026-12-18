@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/uml-diagrams.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Migriert aus dem Simplifier-Leitfaden Anwendungsfaelle-Informationsmodell/UML.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).

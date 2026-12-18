@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_AnforderungGenetischerTest
 Parent: ServiceRequest
 Id: mii-pr-molgen-anforderung-genetischer-test
 Title: "MII PR MolGen Anforderung genetischer Test"
-Description: "Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst."
+Description: "The laboratory order or request that triggers the genetic test."
+* insert Translation(^description, de-DE, [[Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -107,8 +108,8 @@ Source: MII_PR_MolGen_AnforderungGenetischerTest
 Instance: mii-exa-molgen-anforderung-1
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
-Title: "Anforderung BRAF Genetische Testung"
-Description: "Beispiel für Anforderung für genetische Testung auf genetische Variante im BRAF Gen an Hand von NGS."
+Title: "Request for BRAF testing (BRAF case)"
+Description: "Request for genetic testing for a variant in the BRAF gene by NGS. The request that report 1 of the BRAF case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 //* meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/servicerequest"
 * status = #active
@@ -128,8 +129,8 @@ Description: "Beispiel für Anforderung für genetische Testung auf genetische V
 Instance: mii-exa-molgen-anforderung-2
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
-Title: "Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom"
-Description: "Beispiel für Anforderung für genetische Testung auf pathogene Variante im NIPBL Gen."
+Title: "Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)"
+Description: "Request for genetic testing for a pathogenic variant in the NIPBL gene. The request that report 2 of the NIPBL case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 * identifier.system = "https://www.charite.de/fhir/auftragsnummern"
 * identifier.value = "gen_test_02"
@@ -160,8 +161,8 @@ Description: "Beispiel für Anforderung für genetische Testung auf pathogene Va
 Instance: mii-exa-molgen-anforderung-trurisk-panel
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
-Title: "Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs"
-Description: "Beispiel für Anforderung für genetische Testung bei Familiärer Belastung für Brust- und Eierstockkrebs."
+Title: "Request for testing for hereditary breast and ovarian cancer (BRCA1 case)"
+Description: "Request for genetic testing because of a family history of breast and ovarian cancer. The request that the report of the BRCA1 case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 * identifier.system = "https://www.charite.de/fhir/auftragsnummern"
 * identifier.value = "gen_test_03"

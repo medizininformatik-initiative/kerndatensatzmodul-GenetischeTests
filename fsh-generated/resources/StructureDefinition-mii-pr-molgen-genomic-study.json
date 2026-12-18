@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Genomic Study ist ein Profil, dass die Durchführung von übergeorndenten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden dann als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profils aus dem Genomics Reporting IG abgeleitet .",
+  "description": "Genomic Study is a profile that describes the performance of an overarching molecular genetic investigation (study). The individual assays are represented as GenomicStudyAnalysis. It is derived from the GenomicStudy profile of the Genomics Reporting IG.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Genomic Study ist ein Profil, das die Durchführung von übergeordneten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profil aus dem Genomics Reporting IG abgeleitet."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

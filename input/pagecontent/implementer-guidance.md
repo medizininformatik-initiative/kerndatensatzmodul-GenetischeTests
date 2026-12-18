@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/implementer-guidance.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Source: kerndatensatz-basis input/pagecontent/implementer-guidance.md.
      German mirror: input/translations/de/pagecontent/implementer-guidance.md. -->
@@ -8,11 +7,6 @@
 
 Technical guidance for DIC implementers on implementing the profiles of the **Molekulargenetischer Befundbericht** module (ETL from primary systems, FHIR API, validation).
 
-<!-- TODO:REVIEW The template scaffold's TODO box ("Describe the technical
-     implementation steps for your module") was removed. The migrated source
-     pages describe the relations to other modules, the references and two
-     upstream profiles — but no ETL steps in the narrow sense. If an ETL
-     description is required, it is still missing. -->
 
 ### Context within the Overall Project and Relations to Other Modules
 

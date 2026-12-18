@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_Medikationsempfehlung
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/medication-recommendation
 Id: mii-pr-molgen-medikationsempfehlung
 Title: "MII PR MolGen Medikationsempfehlung"
-Description: "Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen."
+Description: "This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results."
+* insert Translation(^description, de-DE, [[Dieses Profil der Task-Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamentöse Maßnahmen vorzuschlagen.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -63,8 +64,8 @@ Source: MII_PR_MolGen_Medikationsempfehlung
 Instance: mii-exa-molgen-medikationsempfehlung-1
 InstanceOf: mii-pr-molgen-medikationsempfehlung
 Usage: #example
-Title: "BRAF Variante Medikationsempfehlung"
-Description: "Beispiel für Medikationsempfehlung abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS."
+Title: "Medication recommendation for the BRAF variant (BRAF case)"
+Description: "Medication recommendation derived from the BRAF variant. Report 1 of the BRAF case references it as a recommended action."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/medication-recommendation|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-1)

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-genomic-study-analysis-intro.md - reviewed at Gate C -->
 <!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudyAnalysis-Procedure.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
      Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
@@ -11,7 +10,6 @@ This profile describes a Genomic Study Analysis as a Procedure resource for the 
 
 GenomicStudyAnalysis records specific analysis parameters such as the genome regions investigated, the reference assemblies used and the analysis tools.
 
-<!-- TODO:REVIEW the column alias "Basis" in the following query block is still German; it is left unchanged because the rule is not to modify code blocks. Decide at Gate C whether query blocks should be localised. -->
 
 ---
 

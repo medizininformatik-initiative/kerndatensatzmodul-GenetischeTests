@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-12-17",
-  "description": "LogicalModel des MII Moduls Molekulargenetischer Befundbericht",
+  "description": "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "LogicalModel des MII-Moduls Molekulargenetischer Befundbericht."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -177,7 +194,7 @@
         "id": "LogicalModelMolGen",
         "path": "LogicalModelMolGen",
         "short": "MII LM MolGen LogicalModel",
-        "definition": "LogicalModel des MII Moduls Molekulargenetischer Befundbericht"
+        "definition": "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht)."
       },
       {
         "id": "LogicalModelMolGen.Probeninformation",

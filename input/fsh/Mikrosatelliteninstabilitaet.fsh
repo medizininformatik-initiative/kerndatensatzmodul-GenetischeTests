@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_Mikrosatelliteninstabilitaet
 Parent: MII_PR_MolGen_MolekularerBiomarker
 Id: mii-pr-molgen-mikrosatelliteninstabilitaet
 Title: "MII PR MolGen Mikrosatelliteninstabilität"
-Description: "Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem CG STU3 MolecularBiomarker-Profil"
+Description: "Microsatellite instability (MSI) is a condition of genetic hypermutability (a predisposition to mutation) that results from impaired DNA mismatch repair (MMR). The profile is based on the Molecular Biomarker profile of Clinical Genomics Reporting STU3."
+* insert Translation(^description, de-DE, [[Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem MolecularBiomarker-Profil von Clinical Genomics Reporting STU3.]])
 // Kind eines lokalen CRMI-Parents: partieller insert, siehe RuleSet-Kommentar
 * insert MolGenCRMIProfileChild
 * insert Publisher
@@ -57,8 +58,8 @@ Source: MII_PR_MolGen_Mikrosatelliteninstabilitaet
 Instance: mii-exa-molgen-mikrosatelliteninstabilitaet-1
 InstanceOf: mii-pr-molgen-mikrosatelliteninstabilitaet
 Usage: #example
-Title: "Mikrosatelliteninstabilität"
-Description: "Beispiel für Mikrosatelliteninstabilität in Tumorprobe."
+Title: "Microsatellite instability in a tumor specimen (BRAF case)"
+Description: "Microsatellite instability determined in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-biomarker|3.0.0"
 * status = #final

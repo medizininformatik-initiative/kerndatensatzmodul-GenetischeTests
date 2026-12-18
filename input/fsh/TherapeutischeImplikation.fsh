@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_TherapeutischeImplikation
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/therapeutic-implication
 Id: mii-pr-molgen-therapeutische-implikation
 Title: "MII PR MolGen Therapeutische Implikation"
-Description: "Dieses Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie."
+Description: "This profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -119,8 +120,8 @@ Source: MII_PR_MolGen_TherapeutischeImplikation
 Instance: mii-exa-molgen-therapeutische-implikation-1
 InstanceOf: mii-pr-molgen-therapeutische-implikation
 Usage: #example
-Title: "BRAF Variante Therapeutische Implikation"
-Description: "Beispiel für therapeutische Implikation abgeleitet von genetische Variante im BRAF Gen an Hand von NGS."
+Title: "Therapeutic implication of the BRAF variant (BRAF case)"
+Description: "Therapeutic implication derived from the BRAF variant of the BRAF case. A result of report 1 and the reason for the medication recommendation."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/therapeutic-implication|3.0.0"
 * status = #final
