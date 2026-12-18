@@ -4,6 +4,7 @@ Id: mii-pr-molgen-anforderung-genetischer-test
 Title: "MII PR MolGen Anforderung genetischer Test"
 Description: "The laboratory order or request that triggers the genetic test."
 * insert Translation(^description, de-DE, [[Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.]])
+* ^purpose = "Constrain the FHIR ServiceRequest resource for the request of a genetic test in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

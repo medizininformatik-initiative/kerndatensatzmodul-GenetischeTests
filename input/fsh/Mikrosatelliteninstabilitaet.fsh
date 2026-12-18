@@ -4,6 +4,7 @@ Id: mii-pr-molgen-mikrosatelliteninstabilitaet
 Title: "MII PR MolGen Mikrosatelliteninstabilität"
 Description: "Microsatellite instability (MSI) is a condition of genetic hypermutability (a predisposition to mutation) that results from impaired DNA mismatch repair (MMR). The profile is based on the Molecular Biomarker profile of Clinical Genomics Reporting STU3."
 * insert Translation(^description, de-DE, [[Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem MolecularBiomarker-Profil von Clinical Genomics Reporting STU3.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of microsatellite instability results in the MII Core Data Set."
 // Kind eines lokalen CRMI-Parents: partieller insert, siehe RuleSet-Kommentar
 * insert MolGenCRMIProfileChild
 * insert Publisher

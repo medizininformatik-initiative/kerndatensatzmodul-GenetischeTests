@@ -211,17 +211,18 @@ extension:
   # OPTIONAL (module-specific): literature reference(s) for the module.
   # For example, kerndatensatz-basis cites the MII core-data-set paper
   # (doi:10.1007/s00103-024-03888-4) with this exact structure — uncomment and
-  # fill in when your module has a citation:
-  # - url: http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact
-  #   valueRelatedArtifact:
-  #     type: citation
-  #     citation: "{{CITATION_TEXT}}"
-  #     url: "{{CITATION_URL}}"
-  #     extension:
-  #       - url: http://hl7.org/fhir/StructureDefinition/cqf-publicationDate
-  #         valueDate: "{{CITATION_PUBLICATION_DATE}}"
-  #       - url: http://hl7.org/fhir/StructureDefinition/cqf-publicationStatus
-  #         valueCode: active
+  # fill in when your module has a citation. This module cites its main
+  # publication, the one input/pagecontent/implementer-guidance.md names:
+  - url: http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact
+    valueRelatedArtifact:
+      type: citation
+      citation: "Stellmach, C., Sass, J., Auber, B. et al. Creation of a structured molecular genomics report for Germany as a local adaption of HL7's Genomic Reporting Implementation Guide. J Am Med Inform Assoc 30(6), 1179–1189 (2023). https://doi.org/10.1093/jamia/ocad061"
+      url: "https://doi.org/10.1093/jamia/ocad061"
+      extension:
+        - url: http://hl7.org/fhir/StructureDefinition/cqf-publicationDate
+          valueDate: "2023-05-19"
+        - url: http://hl7.org/fhir/StructureDefinition/cqf-publicationStatus
+          valueCode: active
   # The module's expansion-parameters manifest — the pinned code system versions
   # every ValueSet in this IG is expanded against (MII meta wiki, "Terminology
   # Version Policy"). Shipped at

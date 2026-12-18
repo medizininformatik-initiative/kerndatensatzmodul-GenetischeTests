@@ -4,6 +4,7 @@ Id: mii-pr-molgen-medikationsempfehlung
 Title: "MII PR MolGen Medikationsempfehlung"
 Description: "This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results."
 * insert Translation(^description, de-DE, [[Dieses Profil der Task-Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamentöse Maßnahmen vorzuschlagen.]])
+* ^purpose = "Constrain the FHIR Task resource for the exchange of medication recommendations derived from genetic findings in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

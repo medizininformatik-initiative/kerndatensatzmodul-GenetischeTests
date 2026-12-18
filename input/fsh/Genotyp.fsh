@@ -4,6 +4,7 @@ Id: mii-pr-molgen-genotyp
 Title: "MII PR MolGen Genotyp"
 Description: "This profile describes the determination of a specific genotype on the basis of one or more variants or haplotypes."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of genotypes in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

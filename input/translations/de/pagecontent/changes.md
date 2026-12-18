@@ -145,6 +145,22 @@ Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt 
 Die publishable-Profile von `hl7.fhir.uv.crmi` 3.0.0-ballot verlangen es; unter 2.0.0 war
 es optional.
 
+##### Artefakt-Metadaten wie im Basismodul
+
+Die Artefakte tragen dieselben Metadaten wie die von `kerndatensatz.base` 2027.0.0,
+gemessen an diesem Paket:
+
+* `jurisdiction` (Deutschland) und ein `purpose` an jedem Profil, jeder Extension, jedem
+  ValueSet und jedem SearchParameter, am Logical Model und am CapabilityStatement.
+* Der SNOMED-CT-Copyright-Hinweis an den vier ValueSets, die ausschließlich aus SNOMED CT schöpfen.
+* `publisher` und `contact` am Logical Model.
+* Lizenz, Paketquelle, Versionsalgorithmus und Gültigkeitszeitraum am CapabilityStatement.
+* Die ImplementationGuide-Ressource zitiert die Hauptpublikation des Moduls
+  ([doi:10.1093/jamia/ocad061](https://doi.org/10.1093/jamia/ocad061)) als Related Artifact.
+
+Die beanspruchten CRMI-Profile sind unverändert; es sind die aus `hl7.fhir.uv.crmi`
+3.0.0-ballot, der Version, von der Meta und Basis 2027.0.0 abhängen. Ein veröffentlichtes 3.0.0 gibt es noch nicht.
+
 ##### Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket
 
 Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen

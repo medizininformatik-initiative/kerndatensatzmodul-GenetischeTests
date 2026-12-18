@@ -4,7 +4,9 @@ Id: LogicalModelMolGen
 Title: "MII LM MolGen LogicalModel"
 Description: "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht)."
 * insert Translation(^description, de-DE, [[LogicalModel des MII-Moduls Molekulargenetischer Befundbericht.]])
+* ^purpose = "Define the information model for molecular genetic reports independently of a concrete FHIR resource representation."
 * insert MolGenCRMILogicalModel
+* insert Publisher
 * insert PR_CS_VS_Version
 * ^status = #active
 * Probeninformation 1..1 BackboneElement "Probeninformation"

@@ -4,6 +4,7 @@ Id: mii-pr-molgen-genomic-study
 Title: "MII PR MolGen Genomic Study"
 Description: "Genomic Study is a profile that describes the performance of an overarching molecular genetic investigation (study). The individual assays are represented as GenomicStudyAnalysis. It is derived from the GenomicStudy profile of the Genomics Reporting IG."
 * insert Translation(^description, de-DE, [[Genomic Study ist ein Profil, das die Durchführung von übergeordneten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profil aus dem Genomics Reporting IG abgeleitet.]])
+* ^purpose = "Constrain the FHIR Procedure resource for the documentation of a genomic study that groups the analyses behind a molecular genetic report in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -195,6 +196,7 @@ Id: mii-pr-molgen-genomic-study-analysis
 Title: "MII PR MolGen Genomic Study Analysis"
 Description: "Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings."
 * insert Translation(^description, de-DE, [[Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden.]])
+* ^purpose = "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

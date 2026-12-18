@@ -4,6 +4,7 @@ Id: mii-pr-molgen-mutationslast
 Title: "MII PR MolGen Mutationslast"
 Description: "This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden)."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of tumor mutational burden results in the MII Core Data Set."
 // Kind eines lokalen CRMI-Parents: partieller insert, siehe RuleSet-Kommentar
 * insert MolGenCRMIProfileChild
 * insert Publisher

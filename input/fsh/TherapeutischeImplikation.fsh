@@ -4,6 +4,7 @@ Id: mii-pr-molgen-therapeutische-implikation
 Title: "MII PR MolGen Therapeutische Implikation"
 Description: "This profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of the therapeutic implication of a genetic finding in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

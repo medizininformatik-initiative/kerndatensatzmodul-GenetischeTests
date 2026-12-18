@@ -4,6 +4,7 @@ Id: mii-pr-molgen-variante
 Title: "MII PR MolGen Variante"
 Description: "This profile allows a complete description of the variant found, using properties from a wide range of test methods."
 * insert Translation(^description, de-DE, [[Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.]])
+* ^purpose = "Constrain the FHIR Observation resource for the consistent exchange of genetic variants in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
