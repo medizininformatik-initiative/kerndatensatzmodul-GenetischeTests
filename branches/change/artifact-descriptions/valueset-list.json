@@ -1,0 +1,50 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-familiaere-linie",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_MolGen_FamiliaereLinie",
+    "title" : "MII VS MolGen Familiäre Linie",
+    "description" : "Value set for the family line between the patient and a family member.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-molgen-familiare-linie.html" : "MII EX MolGen Familiare Linie"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-family-member-snomed",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_MolGen_FamilyMember_SNOMED",
+    "title" : "MII VS MolGen Family Member SNOMED",
+    "description" : "Value set with the SNOMED CT codes for the types of related family members.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-molgen-familienanamnese.html" : "MII PR MolGen Familienanamnese"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsgrad",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_MolGen_Verwandtschaftsgrad",
+    "title" : "MII VS MolGen Verwandtschaftsgrad",
+    "description" : "Value set for the degree of relationship between the patient and a family member.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.html" : "MII EX MolGen Verwandtschaftsgrad"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_MolGen_Verwandtsverhaeltnis",
+    "title" : "MII VS MolGen Verwandtschaftsverhaeltnis",
+    "description" : "Value set for the type of relationship between the patient and a family member.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-molgen-verwandtschaftsverhaeltnis.html" : "MII EX MolGen Verwandtschaftsverhaeltnis"
+  }]
+}
