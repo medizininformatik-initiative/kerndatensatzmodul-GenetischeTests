@@ -96,7 +96,7 @@ werden können.</p>
 
 #### Version 2027.0.0
 
-**Datum:** 2026-12-17 · **Release**
+**Datum:** 2026-12-18 · **Release**
 
 Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
 MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
@@ -157,6 +157,10 @@ gemessen an diesem Paket:
 * Lizenz, Paketquelle, Versionsalgorithmus und Gültigkeitszeitraum am CapabilityStatement.
 * Die ImplementationGuide-Ressource zitiert die Hauptpublikation des Moduls
   ([doi:10.1093/jamia/ocad061](https://doi.org/10.1093/jamia/ocad061)) als Related Artifact.
+* Das Freigabedatum (`resource-approvalDate`) des Leitfadens und aller Artefakte ist
+  2026-12-18, der Tag der formalen Freigabe dieses Release. Das CapabilityStatement und
+  die sechs SearchParameter, die noch das Datum 2024-11-08 trugen, tragen jetzt wie alle
+  anderen Artefakte das Publikationsdatum.
 
 Die beanspruchten CRMI-Profile sind unverändert; es sind die aus `hl7.fhir.uv.crmi`
 3.0.0-ballot, der Version, von der Meta und Basis 2027.0.0 abhängen. Ein veröffentlichtes 3.0.0 gibt es noch nicht.
