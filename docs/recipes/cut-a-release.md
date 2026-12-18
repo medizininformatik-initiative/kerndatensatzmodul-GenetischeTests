@@ -34,19 +34,20 @@ for the step-by-step mapping to the MII wiki's Module Release Workflow.
 3. **Promote `dev → main`** with a merge commit.
 4. **Tag** the release on `main`: `git tag v2027.0.0 && git push origin v2027.0.0`
    (the tag pattern the `module-release.yml` workflow listens for).
-5. `module-release.yml` then **builds** and creates a **draft GitHub
-   Release** with the package attached. **A human reviews and publishes the
-   draft** — publishing is what fires the MII Zulip announcement (topic
-   *Releases*) — and then the gated `go-publish` takes over.
+5. `module-release.yml` then **builds**, **publishes the GitHub Release**
+   with the package attached and the changelog section as notes, and sends
+   the MII Zulip announcement (topic *Releases*). There is no draft and no
+   further confirmation: set `RELEASE_AS_DRAFT=true` and
+   `ENABLE_ZULIP_ANNOUNCE=false` before step 4 if you want one. Then the gated
+   `go-publish` takes over.
 6. **Production publication is a separate, human step:** run `go-publish.yml`
    manually via *workflow_dispatch*. It defaults to `publish:false` (a full dry run);
    only a human sets `publish:true` for the real publication.
 
 ## Expected result
 
-A `v2027.0.0` tag + a **draft** GitHub Release to publish by hand — the Zulip
-announcement (if the key is set) fires on publishing — and a dry-run
-publication ready for a human to promote. **No SemVer tag, no Release Please.**
+A `v2027.0.0` tag, a **published** GitHub Release, the Zulip announcement (if
+the key is set), and a dry-run publication ready for a human to promote. **No SemVer tag, no Release Please.**
 
 ## Common errors & fixes
 
