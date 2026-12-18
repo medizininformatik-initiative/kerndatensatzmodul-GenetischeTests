@@ -108,7 +108,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -194,7 +194,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
   "title" : "MII PR MolGen Medikationsempfehlung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

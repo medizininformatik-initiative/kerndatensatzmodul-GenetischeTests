@@ -10,7 +10,7 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des KDS-Moduls
 
 | | |
 | :--- | :--- |
-| Datum | 2026-12-17 |
+| Datum | 2026-12-18 |
 | Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |

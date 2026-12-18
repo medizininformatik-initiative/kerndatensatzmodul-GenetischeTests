@@ -43,7 +43,7 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 #### Version 2027.0.0
 
-**Date:** 2026-12-17 · **Release**
+**Date:** 2026-12-18 · **Release**
 
 The release of the 2027 line. It moves the module onto the released versions of the MII modules it builds on, takes the core Specimen profile from the Base package instead of the Biobank package, and carries the logical model that was brought in line with Clinical Genomics Reporting STU3. **No constraint or binding of a profile, extension, value set or search parameter of this module changes against 2027.0.0-ballot.1.** The descriptions of the artifacts are now English, with the German text as a translation.
 
@@ -81,6 +81,7 @@ The artifacts carry the same metadata as those of `kerndatensatz.base` 2027.0.0,
 * `publisher` and `contact` on the logical model.
 * License, package source, version algorithm and effective period on the CapabilityStatement.
 * The ImplementationGuide resource cites the module's main publication ([doi:10.1093/jamia/ocad061](https://doi.org/10.1093/jamia/ocad061)) as a related artifact.
+* The approval date (`resource-approvalDate`) of the guide and of all artifacts is 2026-12-18, the day this release was formally approved. The CapabilityStatement and the six search parameters, which still carried the date 2024-11-08, now carry the publication date like all other artifacts.
 
 The CRMI profiles claimed are unchanged; they are those of `hl7.fhir.uv.crmi` 3.0.0-ballot, the version Meta and Base 2027.0.0 depend on. A released 3.0.0 does not exist yet.
 

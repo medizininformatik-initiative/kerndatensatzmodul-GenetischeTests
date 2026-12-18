@@ -60,7 +60,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -146,7 +146,7 @@
   "title" : "MII CPS MolGen CapabilityStatement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
