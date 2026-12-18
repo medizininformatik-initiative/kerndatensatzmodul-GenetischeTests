@@ -60,14 +60,19 @@ prerelease, and the preview build labels itself `2027.0.0-draft.1` this way).
 | Reusable FHIR validation on the release PR (error gate) | Automated | `validation.yml` |
 | Push the CalVer tag | **Human** | `git push origin v2026.0.1` |
 | Build the IG from the tagged commit (buildability gate) | Automated | `module-release.yml` → `build` |
-| Create the **draft** GitHub Release with generated notes | Automated | `module-release.yml` → `release` |
-| Edit notes, attach the package, **publish** the draft | **Human** | GitHub Releases |
-| Announce the published release on the MII Zulip (topic `Releases`) | Automated | `module-release.yml` → `notify_zulip` |
+| Create and **publish** the GitHub Release, notes from the changelog page, package attached | Automated | `module-release.yml` → `release` |
+| Announce the release on the MII Zulip (topic `Releases`) | Automated | `module-release.yml` → `release` (same job) |
 | Formal FHIR publication (`-go-publish`) — dry run, then real | **Human** | `go-publish.yml` (manual) |
 
-> **Why a *draft* release, not a published one:** the automation cuts a draft so
-> a human always reviews the notes and attaches the package before anything goes
-> public. Publishing is the deliberate human act that fires the announcement.
+> **The tag is the point of no return.** In this module, pushing the tag
+> publishes the GitHub Release and sends the Zulip announcement without a
+> further human step (changed 2026-09-04; the module template still drafts).
+> The notes are the section of `input/pagecontent/changes.md` for the tagged
+> version, followed by GitHub's generated list of pull requests; they are
+> reviewed in the pull request that writes the changelog, not on the release.
+> To get a draft and no announcement, set the repository variables
+> `RELEASE_AS_DRAFT=true` and `ENABLE_ZULIP_ANNOUNCE=false` **before** pushing
+> the tag. A tag whose version has no changelog section is drafted instead.
 
 > **Why the build gate:** a tag that does not build never becomes a release, and
 > the build captures `package.tgz` as a workflow artifact. QA *counts* are
@@ -197,6 +202,33 @@ PR and is the authoritative error gate (the wiki's `DOTNET_FHIR_VALIDATION` /
 > **Why validate before tagging:** the tag is the point of no return — it drives
 > release creation. Catch FHIR errors on the PR, not after the tag is public.
 
+### 4a. Dry-run the formal publication before the tag — *human*
+
+The preview build and the validation do not run the IG Publisher's publication
+checks; only `go-publish.yml` does. Run its dry run on the release commit
+**before** the release tag exists, because the tag publishes and announces
+(see above) and cannot be taken back:
+
+```bash
+git tag dryrun-2027.0.1-a <release commit>     # must NOT match v[0-9]+.[0-9]+.[0-9]+*
+git push origin dryrun-2027.0.1-a
+gh workflow run go-publish.yml --ref main \
+  -f release_ref=dryrun-2027.0.1-a -f publication_date=<YYYY-MM-DD> -f publish=false
+git push origin :refs/tags/dryrun-2027.0.1-a   # after the run
+```
+
+`go-publish.yml` requires a tag but does not bind to its name, and a tag
+outside the release pattern triggers neither `module-release.yml` nor the
+announcement.
+
+> **What this caught:** 2027.0.0 was tagged, released and announced on
+> 2026-12-18 and then failed here. IG Publisher 3.0.11 rejects, in publication
+> mode only, files that are copied raw into the output and begin with `<`
+> ("This file starts with '<', and its extension doesn't give it a type"). The
+> intro notes under `input/intro-notes/` began with an HTML comment. They must
+> not start with `<`, and not with `---` either, which opens front matter; the
+> module moved to 2027.0.1.
+
 ### 5. Merge, then tag — *human triggers, automation reacts*
 
 After the release reaches `main`:
@@ -213,8 +245,10 @@ Pushing the tag triggers **`module-release.yml`** (automated):
 - the **`build`** job builds the IG (pinned SUSHI + IG Publisher, terminology
   auto-selected) and uploads `package.tgz` + the QA report as the
   `module-release-build` artifact;
-- the **`release`** job then creates a **draft** GitHub Release named for the tag,
-  with GitHub's auto-generated notes plus a body template to fill in.
+- the **`release`** job then creates the GitHub Release named for the tag,
+  **published, not drafted**, with the changelog section of that version as
+  notes, GitHub's generated notes below it and `package.tgz` attached, and
+  announces it on the MII Zulip in the same job.
 
 > **On the un-instantiated template repo this workflow does nothing:** a `guard`
 > job detects unreplaced `{{…}}` placeholders and every downstream job skips with
@@ -227,25 +261,28 @@ The wiki's Simplifier "bake pipeline" step has no counterpart here: the
 authoritative FHIR package is produced by the IG Publisher and published via the
 gated **`go-publish.yml`** in step 8.
 
-### 7. Finalize and publish the GitHub Release — *human*
+### 7. Review the published GitHub Release — *human*
 
-1. Open the **draft** release the automation created.
-2. Edit the notes; remove the `<!-- DELETE START/END -->` blocks.
-3. Attach the module's `package.tgz` (from the `module-release-build` artifact
-   the `build` job uploaded).
-4. Change the release from **draft** to **published**.
+The release is already public when the workflow finishes (step 5). What is left
+for a human:
 
-Publishing fires the **`notify_zulip`** job (automated): it posts to the MII
-Zulip organisation, stream `MII-Kerndatensatz`, **topic `Releases`**.
+1. Read the notes on the release. They are the full changelog section; shorten
+   them by hand if a summary with links reads better (the Base module does this).
+2. Check that `package.tgz` is attached.
+
+The announcement went to the MII Zulip organisation, stream `MII-Kerndatensatz`,
+**topic `Releases`**, from the `release` job. The separate **`notify_zulip`**
+job only serves the path where a human publishes a drafted release
+(`RELEASE_AS_DRAFT=true`, or a missing changelog section).
 
 > **Why topic `Releases` (not `Template Releases`):** `Releases` is the **module**
 > topic; the *template repos* announce their SemVer tooling releases under
 > `Template Releases`. Keeping the two topics apart keeps the CalVer/SemVer split
 > legible in chat too.
 
-> **The announcement key:** `notify_zulip` maps `secrets.ZULIP_API_KEY`
-> to an env var; when the key is absent the job **skips with a `::notice`, it
-> never fails the release**. A human adds the key once (MII bot
+> **The announcement key:** both announcement paths map `secrets.ZULIP_API_KEY`
+> to an env var; when the key is absent the announcement **is skipped with a
+> `::notice`, it never fails the release**. A human adds the key once (MII bot
 > `kds-github-bot@mii.zulipchat.com`).
 
 ### 8. Formal FHIR publication — *human*
@@ -285,7 +322,8 @@ shown; set the variable to flip it):
 | Variable | Default | Effect |
 | --- | --- | --- |
 | `ENABLE_MODULE_RELEASE` | ON | gates the `build` + `release` jobs; set to `false` to disable the automated release path |
-| `ENABLE_ZULIP_ANNOUNCE` | ON | gates the `notify_zulip` job; set to `false` to disable the MII announcement |
+| `ENABLE_ZULIP_ANNOUNCE` | ON | gates both announcement paths (the step in `release` and the `notify_zulip` job); set to `false` to disable the MII announcement |
+| `RELEASE_AS_DRAFT` | OFF | set to `true` to create the release as a draft instead of publishing it |
 
 > **Toggles never override the gates:** even with everything enabled, `go-publish`
 > stays manual and its `publish` input defaults to `false`. The full
