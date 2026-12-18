@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeImplikationen/DiagnostischeImplikation-Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Beschreibung
 
@@ -65,3 +61,7 @@ Beispiel 4: Diagnostische Implikation aus Risk-Panel Befund
 - [`mii-exa-molgen-diagnostische-implikation-2`](Observation-mii-exa-molgen-diagnostische-implikation-2.html) — Beispiel 2: Diagnostische Implikation NIPBL
 - [`mii-exa-molgen-diagnostische-implikation-cnv-4`](Observation-mii-exa-molgen-diagnostische-implikation-cnv-4.html) — Beispiel 3: Diagnostische Implikation CNV SMO
 - [`mii-exa-molgen-diagnostische-implikation-brca1`](Observation-mii-exa-molgen-diagnostische-implikation-brca1.html) — Beispiel 4: Diagnostische Implikation aus Risk-Panel Befund
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeImplikationen/DiagnostischeImplikation-Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

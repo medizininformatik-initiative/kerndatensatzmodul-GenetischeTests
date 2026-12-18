@@ -97,7 +97,7 @@ description: "FHIR profiles for molecular genetic findings - variants, molecular
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n (e.g. 2026.0.1) per the MII Module Release
 # Workflow — NOT SemVer. Only the template tooling repos use SemVer.
-version: "2027.0.0"
+version: "2027.0.1"
 # packageId pattern per the MII naming convention:
 # de.medizininformatikinitiative.kerndatensatz.<slug> (for example,
 # kerndatensatz-basis uses de.medizininformatikinitiative.kerndatensatz.base).
@@ -165,7 +165,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.molgen
       - url: version
-        valueString: "2027.0.0"
+        valueString: "2027.0.1"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen
   # Year this release sequence became effective

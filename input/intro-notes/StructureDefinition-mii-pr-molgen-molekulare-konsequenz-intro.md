@@ -1,8 +1,4 @@
-<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/MolekulareKonsequenz-Observation.page.md
-     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
-     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
-
----
+***
 
 ### Description
 
@@ -54,3 +50,7 @@ Example 2: MolekulareKonsequenz for the NIPBL variant
 
 - [`mii-exa-molgen-molekulare-konsequenz-1`](Observation-mii-exa-molgen-molekulare-konsequenz-1.html) — Example 1: MolekulareKonsequenz für BRAF-Variant
 - [`mii-exa-molgen-molekulare-konsequenz-2`](Observation-mii-exa-molgen-molekulare-konsequenz-2.html) — Example 2: MolekulareKonsequenz für NIPBL-Variant
+
+<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/MolekulareKonsequenz-Observation.page.md
+     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
+     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
