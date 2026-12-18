@@ -1,4 +1,4 @@
-# CTNNA1 variant c.1030del (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# CTNNA1 variant c.1030del (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel Observation: CTNNA1 variant c.1030del (SRCC case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
 **basedOn**: [ServiceRequest Molekulargenetische Untersuchung (Stufendiagnostik) der relevanten Gene](ServiceRequest-mii-exa-molgen-anforderung-srcc.md)
 
@@ -57,7 +57,7 @@ Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-srcc-ctnna1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "basedOn" : [{

@@ -1,4 +1,4 @@
-# KMT2A variant c.3463C>T (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# KMT2A variant c.3463C>T (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Observation: KMT2A variant c.3463C>T (WES case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0
+Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.1
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Profile: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-comprehensive-pathogenic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.1"]
   },
   "status" : "final",
   "category" : [{

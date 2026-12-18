@@ -1,4 +1,4 @@
-# Migration STU2 to STU3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Migration STU2 to STU3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Migration STU2 to STU3
 

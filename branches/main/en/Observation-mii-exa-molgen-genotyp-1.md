@@ -1,4 +1,4 @@
-# BRAF genotype (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# BRAF genotype (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Observation: BRAF genotype (BRAF case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.0, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
+Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) version: 2027.0.1, [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) version: 3.0.0
 
 **status**: Final
 
@@ -43,7 +43,7 @@ Profiles: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md) 
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-genotyp-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.0",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp|2027.0.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"]
   },
   "status" : "final",

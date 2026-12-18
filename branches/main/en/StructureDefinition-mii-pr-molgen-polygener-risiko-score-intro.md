@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Polygener-Risiko-Score---RiskAssessment.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Description
 
@@ -43,3 +39,7 @@ A polygenic risk score (PRS), sometimes also referred to as a polygenic score (P
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-prs-brca1`](RiskAssessment-mii-exa-molgen-prs-brca1.html) — **Examples**
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Polygener-Risiko-Score---RiskAssessment.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

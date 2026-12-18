@@ -1,4 +1,4 @@
-# Patient 5 (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Patient 5 (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel Patient: Patient 5 (FGFR2 fusion case)
 

@@ -1,4 +1,4 @@
-# Breast tissue specimen (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Breast tissue specimen (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel Specimen: Breast tissue specimen (BRCA1 case)
 

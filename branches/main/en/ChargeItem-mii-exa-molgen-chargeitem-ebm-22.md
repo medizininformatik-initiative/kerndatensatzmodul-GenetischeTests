@@ -1,4 +1,4 @@
-# Billing item EBM 11512: deletion and duplication analysis (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Billing item EBM 11512: deletion and duplication analysis (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example ChargeItem: Billing item EBM 11512: deletion and duplication analysis (NIPBL case)
 

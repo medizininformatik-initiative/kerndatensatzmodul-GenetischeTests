@@ -1,4 +1,4 @@
-# MII PR MolGen Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Resource Profile: MII PR MolGen Mikrosatelliteninstabilität 
 
@@ -69,7 +69,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mik
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -186,7 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mik
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_Mikrosatelliteninstabilitaet",
   "title" : "MII PR MolGen Mikrosatelliteninstabilität",
   "status" : "active",

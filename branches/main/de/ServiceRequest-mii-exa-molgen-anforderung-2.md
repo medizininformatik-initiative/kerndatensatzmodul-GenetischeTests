@@ -1,4 +1,4 @@
-# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel ServiceRequest: Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/gen_test_02
 
@@ -46,7 +46,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

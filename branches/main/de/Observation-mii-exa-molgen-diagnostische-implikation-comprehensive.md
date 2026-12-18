@@ -1,4 +1,4 @@
-# Diagnostic implication of the KMT2A variant (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the KMT2A variant (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel Observation: Diagnostic implication of the KMT2A variant (WES case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0
+Profil: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.1
 
 **status**: Final
 
@@ -37,7 +37,7 @@ Profil: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-mol
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-diagnostische-implikation-comprehensive",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.1"]
   },
   "status" : "final",
   "category" : [{

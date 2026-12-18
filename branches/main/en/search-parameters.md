@@ -1,4 +1,4 @@
-# Search Parameters - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Search Parameters - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Search Parameters
 

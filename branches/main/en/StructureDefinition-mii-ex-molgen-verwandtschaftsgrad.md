@@ -1,4 +1,4 @@
-# MII EX MolGen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII EX MolGen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Extension: MII EX MolGen Verwandtschaftsgrad 
 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-ver
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -158,7 +158,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-ver
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsgrad",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_EX_MolGen_Verwandtschaftsgrad",
   "title" : "MII EX MolGen Verwandtschaftsgrad",
   "status" : "active",

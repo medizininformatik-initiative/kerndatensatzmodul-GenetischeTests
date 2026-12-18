@@ -1,4 +1,4 @@
-# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Logisches Modell: MII LM MolGen LogicalModel 
 
@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -182,7 +182,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/LogicalModelMolGen",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_LM_MolGen_LogicalModel",
   "title" : "MII LM MolGen LogicalModel",
   "status" : "active",

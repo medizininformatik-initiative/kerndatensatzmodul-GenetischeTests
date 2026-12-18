@@ -1,4 +1,4 @@
-# TSO500 v2 kit lot 20240518 (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# TSO500 v2 kit lot 20240518 (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Device: TSO500 v2 kit lot 20240518 (TSO500 case)
 

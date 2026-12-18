@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Genotyp---Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Beschreibung
 
@@ -48,3 +44,7 @@ Beispiel 1: BRAF
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-genotyp-1`](Observation-mii-exa-molgen-genotyp-1.html) — Beispiel 1: BRAF
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Genotyp---Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

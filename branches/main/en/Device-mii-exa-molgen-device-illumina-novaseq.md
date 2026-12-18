@@ -1,4 +1,4 @@
-# Illumina NovaSeq 6000 sequencer (WES and TSO500 cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Illumina NovaSeq 6000 sequencer (WES and TSO500 cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Device: Illumina NovaSeq 6000 sequencer (WES and TSO500 cases)
 

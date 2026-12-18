@@ -1,4 +1,4 @@
-# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Guidance for Implementers
 

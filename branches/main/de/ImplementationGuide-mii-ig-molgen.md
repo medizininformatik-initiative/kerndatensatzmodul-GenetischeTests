@@ -1,4 +1,4 @@
-# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## MII ImplementationGuide Ressource
 
@@ -404,7 +404,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0"
+      "valueString" : "2027.0.1"
     },
     {
       "url" : "uri",
@@ -520,7 +520,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_IG_MolGen",
   "title" : "MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht",
   "_title" : {

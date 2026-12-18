@@ -1,8 +1,4 @@
-<!-- Migrated from the Simplifier guide TechnischeImplementierung/MolekulareBiomarker/Mutationslast-Observation.page.md
-     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
-     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
-
----
+***
 
 ### Description
 
@@ -41,3 +37,7 @@ The profile is derived from the profile [Tumor Mutation Burden](http://hl7.org/f
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-mutationslast-1`](Observation-mii-exa-molgen-mutationslast-1.html) — **Examples**
+
+<!-- Migrated from the Simplifier guide TechnischeImplementierung/MolekulareBiomarker/Mutationslast-Observation.page.md
+     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
+     Simplifier directives are resolved according to references/fql-crosswalk.md. -->

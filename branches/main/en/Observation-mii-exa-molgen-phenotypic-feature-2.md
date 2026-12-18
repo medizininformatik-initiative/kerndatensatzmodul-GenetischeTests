@@ -1,4 +1,4 @@
-# Phenotypic feature: small for gestational age (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Phenotypic feature: small for gestational age (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Observation: Phenotypic feature: small for gestational age (NIPBL case)
 

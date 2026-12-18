@@ -1,4 +1,4 @@
-# Request for whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel ServiceRequest: Request for whole exome sequencing (WES case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.1
 
 **status**: Completed
 
@@ -33,7 +33,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-wes",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.1"]
   },
   "status" : "completed",
   "intent" : "order",
