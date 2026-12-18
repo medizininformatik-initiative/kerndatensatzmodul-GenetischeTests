@@ -48,7 +48,7 @@ Datenschutz bekommen immer einen eigenen, so benannten Block — sie müssen auf
 sein, ohne dass man thematische Abschnitte danach durchsucht. Bisher gab es keine.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
+<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
 <p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
 er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>

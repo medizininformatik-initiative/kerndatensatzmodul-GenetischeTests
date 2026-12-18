@@ -1,12 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- German mirror of input/pagecontent/ImplementationGuide-mii-ig-molgen.md —
-     both files must say the same thing. ALL generated fragments (cross-version
-     analysis included) are language-selected via lang-fragment: the pinned
-     publisher writes _includes/<name>-<lang>.xhtml plus a bare default-language
-     alias, and no .html variant — kerndatensatz-basis' .html include names
-     belong to a different publisher version, do not copy them here.
-     FILE NAME CARRIES THE IG ID — rename together with the English page and
-     the IG-level .po catalogue (docs/recipes/create-a-new-module.md step 4). -->
 Diese ImplementationGuide-Ressource definiert die technischen Details dieser
 Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
 
@@ -63,3 +54,15 @@ CRMI-Manifest pinnt, verlinkt hier zusätzlich die generierte
 `Parameters`-Ressource (siehe die auskommentierten Manifest-Blöcke in
 `sushi-config.yaml` und die Seite Metadata Overview, sofern das Modul sie
 behält).
+
+{% lang-fragment expansion-params.xhtml %}
+
+<!-- markdownlint-disable MD041 -->
+<!-- German mirror of input/pagecontent/ImplementationGuide-mii-ig-molgen.md —
+     both files must say the same thing. ALL generated fragments (cross-version
+     analysis included) are language-selected via lang-fragment: the pinned
+     publisher writes _includes/<name>-<lang>.xhtml plus a bare default-language
+     alias, and no .html variant — kerndatensatz-basis' .html include names
+     belong to a different publisher version, do not copy them here.
+     FILE NAME CARRIES THE IG ID — rename together with the English page and
+     the IG-level .po catalogue (docs/recipes/create-a-new-module.md step 4). -->

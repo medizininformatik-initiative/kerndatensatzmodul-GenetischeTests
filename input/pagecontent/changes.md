@@ -45,7 +45,7 @@ get their own block under that name — they have to be findable without reading
 topical sections. There have been none so far.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking changes MUST be reported and explained</h5>
+<h4>Breaking changes MUST be reported and explained</h4>
 <p>A version section that contains a breaking change is not complete until it
 answers, explicitly and in this changelog:</p>
 <ul>
