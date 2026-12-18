@@ -1,0 +1,71 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL4049-4",
+  "url": "http://loinc.org/vs/LL4049-4",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL4049_4",
+  "title": "LOINC Answer List LL4049-4: Medication usage suggestion",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL4049-4 (Medication usage suggestion). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL4049-4"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:390da2da-fd90-4928-a2f7-0bf07d44c683",
+    "timestamp": "2026-12-18T11:52:00.441Z",
+    "total": 5,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA26421-0",
+        "display": "Consider alternative medication"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26422-8",
+        "display": "Decrease dose"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26423-6",
+        "display": "Increase dose"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26424-4",
+        "display": "Use caution"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26425-1",
+        "display": "Normal response expected"
+      }
+    ]
+  }
+}

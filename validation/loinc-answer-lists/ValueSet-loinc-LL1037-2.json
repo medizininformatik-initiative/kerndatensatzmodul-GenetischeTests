@@ -1,0 +1,61 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL1037-2",
+  "url": "http://loinc.org/vs/LL1037-2",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL1037_2",
+  "title": "LOINC Answer List LL1037-2: Genetic recommendation",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL1037-2 (Genetic recommendation). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL1037-2"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:aa3457ac-d693-4f41-a1a0-f56bb67ee72d",
+    "timestamp": "2026-12-18T11:51:56.079Z",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA14020-4",
+        "display": "Genetic counseling recommended"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14021-2",
+        "display": "Confirmatory testing recommended"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14022-0",
+        "display": "Additional testing recommended"
+      }
+    ]
+  }
+}

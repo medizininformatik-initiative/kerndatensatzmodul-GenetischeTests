@@ -1,0 +1,71 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL5489-1",
+  "url": "http://loinc.org/vs/LL5489-1",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL5489_1",
+  "title": "LOINC Answer List LL5489-1: Origin of Genetic Variance",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL5489-1 (Origin of Genetic Variance). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL5489-1"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:8061053b-3cbf-457f-832d-e5a20691be1e",
+    "timestamp": "2026-12-18T11:52:02.064Z",
+    "total": 5,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA26320-4",
+        "display": "Maternal"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26321-2",
+        "display": "Paternal"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26807-0",
+        "display": "De novo"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA4489-6",
+        "display": "Unknown"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA30680-5",
+        "display": "Parental"
+      }
+    ]
+  }
+}

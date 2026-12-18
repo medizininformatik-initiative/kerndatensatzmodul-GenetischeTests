@@ -1,0 +1,161 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL4048-6",
+  "url": "http://loinc.org/vs/LL4048-6",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL4048_6",
+  "title": "LOINC Answer List LL4048-6: Structural variant analysis method",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL4048-6 (Structural variant analysis method). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL4048-6"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:b7aa0e83-d55e-4254-8232-9afbdf73420b",
+    "timestamp": "2026-12-18T11:51:59.901Z",
+    "total": 23,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA26398-0",
+        "display": "Sequencing"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26399-8",
+        "display": "Oligo aCGH"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26400-4",
+        "display": "SNP array"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26401-2",
+        "display": "BAC aCGH"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26402-0",
+        "display": "Curated"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26403-8",
+        "display": "Digital array"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26404-6",
+        "display": "FISH"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26405-3",
+        "display": "Gene expression array"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26406-1",
+        "display": "Karyotyping"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26407-9",
+        "display": "MAPH"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26408-7",
+        "display": "MALDI-TOF"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26808-8",
+        "display": "Merging"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26414-5",
+        "display": "Multiple complete digestion"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26415-2",
+        "display": "MLPA"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26417-8",
+        "display": "Optical mapping"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26418-6",
+        "display": "PCR"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26419-4",
+        "display": "qPCR (real-time PCR)"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26420-2",
+        "display": "ROMA"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26809-6",
+        "display": "Denaturing high-pressure liquid chromatography (DHPLC)"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26810-4",
+        "display": "DNA hybridization"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26811-2",
+        "display": "Computational analysis"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26812-0",
+        "display": "Single-stranded conformational polymorphism (SSCP)"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26813-8",
+        "display": "Restriction fragment length polymorphism (RFLP)"
+      }
+    ]
+  }
+}

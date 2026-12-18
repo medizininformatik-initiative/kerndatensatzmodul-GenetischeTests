@@ -1,0 +1,71 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL1040-6",
+  "url": "http://loinc.org/vs/LL1040-6",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL1040_6",
+  "title": "LOINC Answer List LL1040-6: HumanRefSeqNCBIBuildId",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL1040-6 (HumanRefSeqNCBIBuildId). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL1040-6"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:8d2d38f0-d64a-47d4-b821-1c3c02289b8d",
+    "timestamp": "2026-12-18T11:51:56.610Z",
+    "total": 5,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA14032-9",
+        "display": "NCBI Build 34"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14029-5",
+        "display": "GRCh37"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14030-3",
+        "display": "NCBI Build 36.1"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14031-1",
+        "display": "NCBI Build 35"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA26806-2",
+        "display": "GRCh38"
+      }
+    ]
+  }
+}

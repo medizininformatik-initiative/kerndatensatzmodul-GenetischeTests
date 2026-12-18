@@ -157,7 +157,11 @@ jobs:
       # (verified at the pinned SHA); without this the advisor.json shipped at
       # the repo root would be read by NOTHING and the "suppressed via
       # advisor.json" contract in this file's header would be false.
-      JAVA_VALIDATION_OPTIONS: "-advisor-file advisor.json"
+      # -ig validation/loinc-answer-lists: the twelve LOINC answer lists the
+      # Clinical Genomics profiles bind to, as ValueSets that carry their
+      # expansion. The terminology server does not implement LOINC's LIST
+      # filter (known_errors.txt A1); see validation/loinc-answer-lists/README.md.
+      JAVA_VALIDATION_OPTIONS: "-advisor-file advisor.json -ig validation/loinc-answer-lists"
       VALIDATION_REPORT_FILTERS: |
         filename | messageId | detailsWildcard | location
     # Secret-name reconciliation: the MII reusable workflow declares

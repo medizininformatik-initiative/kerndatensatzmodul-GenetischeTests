@@ -1,0 +1,61 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL5323-2",
+  "url": "http://loinc.org/vs/LL5323-2",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL5323_2",
+  "title": "LOINC Answer List LL5323-2: Genomic coordinate system",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL5323-2 (Genomic coordinate system). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "filter": [
+          {
+            "property": "LIST",
+            "op": "=",
+            "value": "LL5323-2"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:08d7faf0-1e3b-4ab9-afaf-b7be36e94b85",
+    "timestamp": "2026-12-18T11:52:01.527Z",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA30100-4",
+        "display": "0-based interval counting"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA30101-2",
+        "display": "0-based character counting"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA30102-0",
+        "display": "1-based character counting"
+      }
+    ]
+  }
+}
