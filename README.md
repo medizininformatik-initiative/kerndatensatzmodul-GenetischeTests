@@ -9,7 +9,7 @@ implications, molecular biomarkers, and the genomic study that produced them.
 | --- | --- |
 | Package | `de.medizininformatikinitiative.kerndatensatz.molgen` |
 | Canonical | `https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen` |
-| Version | 2026.0.4 (MII CalVer `YYYY.n.n`) |
+| Version | 2027.0.1 (MII CalVer `YYYY.n.n`) |
 | FHIR | R4 (4.0.1) |
 
 ## Building the guide
@@ -21,9 +21,9 @@ and renders with the shared
 which `ig.ini` references by URL — the IG Publisher fetches it at build time.
 
 ```sh
-npx --yes fsh-sushi@3.20.0 .
+npx --yes fsh-sushi@3.21.1 .
 curl -L -o publisher.jar \
-  https://github.com/HL7/fhir-ig-publisher/releases/download/2.3.2/publisher.jar
+  https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.11/publisher.jar
 java -Xmx6g -jar publisher.jar -ig ig.ini
 ```
 
