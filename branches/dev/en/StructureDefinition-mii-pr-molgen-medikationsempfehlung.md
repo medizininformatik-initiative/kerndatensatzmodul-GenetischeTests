@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 The profile of this Task resource serves to propose medication-based measures on the basis of the genetic results.
 
@@ -14,7 +14,7 @@ The profile is derived from the profile [Medication Recommendation](http://hl7.o
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

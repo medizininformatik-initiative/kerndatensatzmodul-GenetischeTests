@@ -4,17 +4,17 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Ein polygener Risiko Score (PRS), manchmal auch als polygener Score (PGS) oder genetischer Risikoscore (GRS) bezeichnet, ist eine Schätzung des genetischen Risikos einer Person für ein bestimmtes Merkmal, die durch Aggregation und Quantifizierung der Auswirkungen vieler häufig vorkommender Varianten (in der Regel definiert als Minor-Allel-Häufigkeit ≥1%) im Genom gewonnen wird.
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Extension
+### Extension
 
 **Einflussfaktor**
 

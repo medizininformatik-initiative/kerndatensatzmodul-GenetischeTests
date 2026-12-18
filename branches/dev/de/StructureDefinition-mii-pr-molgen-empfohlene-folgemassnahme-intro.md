@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Followup Recommendation](http://hl7.org/fh
 
 ---
 
-#### Profil
+### Profil
 
 ---
 

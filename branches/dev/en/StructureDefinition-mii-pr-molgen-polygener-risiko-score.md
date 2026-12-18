@@ -4,17 +4,17 @@
 
 -------
 
-#### Description
+### Description
 
 A polygenic risk score (PRS), sometimes also referred to as a polygenic score (PGS) or genetic risk score (GRS), is an estimate of an individual's genetic risk for a particular trait, obtained by aggregating and quantifying the effects of many commonly occurring variants (usually defined as a minor allele frequency of ≥1%) across the genome.
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
-#### Extension
+### Extension
 
 **Einflussfaktor** (influencing factor)
 

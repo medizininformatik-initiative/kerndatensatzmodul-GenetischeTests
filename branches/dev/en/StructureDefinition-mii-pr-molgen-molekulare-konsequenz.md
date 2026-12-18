@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 This profile describes the molecular consequences of genetic variants. It is a new profile in STU3 that enables the downstream description of genetic changes and that was split out of the Variante profile.
 
@@ -16,7 +16,7 @@ The profile is derived from the profile [MolecularConsequence](http://hl7.org/fh
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

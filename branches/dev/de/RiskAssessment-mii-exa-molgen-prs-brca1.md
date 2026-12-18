@@ -12,7 +12,7 @@ Profil: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen
 
 **status**: Final
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 **occurrence**: 2022-11-01
 
@@ -38,7 +38,7 @@ Profil: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen
   },
   "status" : "final",
   "subject" : {
-    "reference" : "Patient/mii-exa-molgen-patient-2"
+    "reference" : "Patient/mii-exa-molgen-patient-brca1"
   },
   "occurrenceDateTime" : "2022-11-01",
   "basis" : [{

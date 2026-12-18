@@ -4,7 +4,7 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die molekularen Konsequenzen von genetischen Varianten. Es ist ein neues Profil in STU3, das die downstream-Beschreibung von genetischen Änderungen ermöglicht und aus dem Variante-Profil ausgegliedert wurde.
 
@@ -16,7 +16,7 @@ Das Profil ist abgeleitet vom Profil [MolecularConsequence](http://hl7.org/fhir/
 
 -------
 
-#### Profil
+### Profil
 
 -------
 

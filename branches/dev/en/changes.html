@@ -574,6 +574,11 @@ definition text of <code class="language-plaintext highlighter-rouge">Variante.c
 <code class="language-plaintext highlighter-rouge">mii-exa-molgen-bundle-comprehensive-wes</code> now conform to <code class="language-plaintext highlighter-rouge">SpecimenCore</code> (they were
 plain <code class="language-plaintext highlighter-rouge">Specimen</code> resources) and carry <code class="language-plaintext highlighter-rouge">status</code>. Their specimen types were corrected:
 the EDTA blood sample was coded as plasma, the DNA library as saliva.</li>
+  <li>The polygenic risk score <code class="language-plaintext highlighter-rouge">mii-exa-molgen-prs-brca1</code> named the patient of the NIPBL case
+as its subject; it now names the patient of the BRCA1 case, to which it belongs.</li>
+  <li>The tumor board report <code class="language-plaintext highlighter-rouge">mii-exa-molgen-befundbericht-tumorboard-3</code> carries the results
+of the BRAF case, but its conclusion named an FGFR2 fusion; the conclusion now states
+the BRAF variant.</li>
 </ul>
 
 <p><strong>Measured.</strong> A build before and a build after this change differ as follows across the
@@ -1565,7 +1570,7 @@ slice to CodeableConcept).</li>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 10:46:00 +0000">
+  <span title="2026-12-18 11:35:00 +0000">
     2026-12-18
   </span>
 

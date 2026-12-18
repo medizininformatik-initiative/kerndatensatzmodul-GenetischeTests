@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 The profile describes the possible influence of genetic characteristics on a drug-based or non-drug-based therapy.
 
@@ -14,7 +14,7 @@ The profile is derived from the profile [Therapeutic Implication](http://hl7.org
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

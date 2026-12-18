@@ -4,17 +4,17 @@
 
 -------
 
-#### Description
+### Description
 
 Details of the medical history of related family members.
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
-#### Extensions
+### Extensions
 
 This profile uses three specific extensions for detailed information about kinship:
 

@@ -3104,7 +3104,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "RiskAssessment/mii-exa-molgen-prs-brca1"
       },
       "name" : "Polygenic risk score with a BRCA1 variant (BRCA1 case)",
-      "description" : "Polygenic risk score calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle.",
+      "description" : "Polygenic risk score of patient 3, calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score"
     },
     {
@@ -3183,8 +3183,8 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3"
       },
-      "name" : "Report 3: tumor board report (resources of the BRAF case)",
-      "description" : "Molecular genetic report for a molecular tumor board. It reuses the request, the specimen, the variant, the implications and the recommended actions of the BRAF case and adds the family history of the mother as supporting information; its conclusion text names an FGFR2 fusion.",
+      "name" : "Report 3: tumor board report (BRAF case)",
+      "description" : "Molecular genetic report of the BRAF case for a molecular tumor board. It reuses the request, the specimen, the variant, the genotype, the implications and the recommended actions of the case and adds tumor mutational burden as a biomarker result and the family history of the mother as supporting information.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
     },
     {

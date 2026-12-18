@@ -1,6 +1,6 @@
-# Report 3: tumor board report (resources of the BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report 3: tumor board report (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example DiagnosticReport: Report 3: tumor board report (resources of the BRAF case)
+## Example DiagnosticReport: Report 3: tumor board report (BRAF case)
 
 -------
 
@@ -40,7 +40,7 @@ Profiles: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition
   * **Flags**: Final
   * **Relevant Time**: 
 
-Nachweis der bekannten treibenden FGFR2-Fusion
+Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)
 
 
 
@@ -120,7 +120,7 @@ Nachweis der bekannten treibenden FGFR2-Fusion
   {
     "reference" : "Observation/mii-exa-molgen-mutationslast-1"
   }],
-  "conclusion" : "Nachweis der bekannten treibenden FGFR2-Fusion"
+  "conclusion" : "Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)"
 }
 
 ```

@@ -4,7 +4,7 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt molekulargenetischen Befundbericht der Medizininformatik-Initiative.
 
@@ -18,11 +18,11 @@ Für den Use Case, dass die EBM Abrechnungsziffern in einem Befund angegeben wer
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
-#### Extensions
+### Extensions
 
 **Genomics Artifact**
 

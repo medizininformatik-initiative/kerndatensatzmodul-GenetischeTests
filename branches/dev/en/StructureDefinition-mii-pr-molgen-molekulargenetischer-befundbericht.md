@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 This profile describes the molecular genetic report (molekulargenetischer Befundbericht) of the Medical Informatics Initiative.
 
@@ -18,11 +18,11 @@ For the use case that the EBM billing codes are stated in a report,
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
-#### Extensions
+### Extensions
 
 **Genomics Artifact**
 

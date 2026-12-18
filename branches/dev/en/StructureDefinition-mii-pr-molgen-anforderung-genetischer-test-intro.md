@@ -4,14 +4,14 @@
 
 ---
 
-#### Description
+### Description
 
 The laboratory order or the request that triggers the performance of the genetic test.
 
 The request can also state one or more known symptoms via the reasonReference element as ['Phenotypic Features'](https://build.fhir.org/ig/HL7/phenomics-exchange-ig/branches/v0.1.0/StructureDefinition-PhenotypicFeature.html), which are profiled in GA4GH's Phenopackets IG.
 
 
-#### Profile
+### Profile
 
 ---
 

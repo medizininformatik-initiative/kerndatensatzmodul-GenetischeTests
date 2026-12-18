@@ -4,14 +4,14 @@
 
 -------
 
-#### Description
+### Description
 
 This profile allows a complete description of the variant found, using properties from a wide range of testing methods.
 
 * As the nomenclature for Observation.component:cytogenetic-location.valueCodeableConcept, the CodeSystem Cytogenetic (chromosome) location (NCBI/NLM) can be used, for which no canonical URL exists so far, but an OID `urn:oid:2.16.840.1.113883.6.335` from the HL7 Version 2.5.1 Implementation Guide: Laboratory Results Interface.
 * The description of complex variants, e.g. the representation of 'Compound Heterozygous', is done via two Variant instances, as described [here](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes)
 
-#### Recommendation on reference sequences
+### Recommendation on reference sequences
 
 For the unambiguous and interoperable representation of variants using HGVS nomenclature, the use of **MANE (Matched Annotation from NCBI and EMBL-EBI)** transcripts is recommended:
 
@@ -43,7 +43,7 @@ The profile is derived from the profile [Variant](http://hl7.org/fhir/uv/genomic
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

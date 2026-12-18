@@ -4,7 +4,7 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Tumor Mutation Burden](http://hl7.org/fhir
 
 -------
 
-#### Profil
+### Profil
 
 -------
 

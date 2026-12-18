@@ -4,7 +4,7 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Therapeutic Implication](http://hl7.org/fh
 
 -------
 
-#### Profil
+### Profil
 
 -------
 

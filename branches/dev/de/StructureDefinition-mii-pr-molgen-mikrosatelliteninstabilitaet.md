@@ -4,7 +4,7 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Microsatellite Instability](http://hl7.org
 
 -------
 
-#### Profil
+### Profil
 
 -------
 

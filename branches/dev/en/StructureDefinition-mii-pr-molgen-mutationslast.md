@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 This profile describes the total number of mutations found in the DNA of cancer cells.
 
@@ -14,7 +14,7 @@ The profile is derived from the profile [Tumor Mutation Burden](http://hl7.org/f
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

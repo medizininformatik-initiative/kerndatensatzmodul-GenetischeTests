@@ -4,7 +4,7 @@
 
 -------
 
-#### Description
+### Description
 
 The profile of this Task resource describes the recommended follow-up measures.
 
@@ -14,7 +14,7 @@ The profile is derived from the profile [Followup Recommendation](http://hl7.org
 
 -------
 
-#### Profile
+### Profile
 
 -------
 

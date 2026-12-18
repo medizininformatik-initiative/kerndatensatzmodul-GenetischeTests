@@ -4,17 +4,17 @@
 
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Details zur Krankengeschichte von verwandten Familienmitgliedern.
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
-#### Extensions
+### Extensions
 
 Dieses Profil verwendet drei spezifische Extensions für detaillierte Verwandtschaftsinformationen:
 

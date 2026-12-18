@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 This profile allows a complete description of the variant found, using properties from a wide range of testing methods.
 
@@ -13,7 +13,7 @@ This profile allows a complete description of the variant found, using propertie
 * The description of complex variants, e.g. the representation of 'Compound Heterozygous', is done via two Variant instances, as described 
 [here](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes)
 
-#### Recommendation on reference sequences
+### Recommendation on reference sequences
 
 For the unambiguous and interoperable representation of variants using HGVS nomenclature, the use of **MANE (Matched Annotation from NCBI and EMBL-EBI)** transcripts is recommended:
 
@@ -43,7 +43,7 @@ The profile is derived from the profile [Variant](http://hl7.org/fhir/uv/genomic
 
 ---
 
-#### Profile
+### Profile
 
 ---
 | FHIR element | Logical data set |
