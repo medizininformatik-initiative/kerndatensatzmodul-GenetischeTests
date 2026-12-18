@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_MolekulargenetischerBefundbericht
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report
 Id: mii-pr-molgen-molekulargenetischer-befundbericht
 Title: "MII PR MolGen Molekulargenetischer Befundbericht"
-Description: "Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden."
+Description: "The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis."
+* insert Translation(^description, de-DE, [[Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -193,8 +194,8 @@ Source: MII_PR_MolGen_MolekulargenetischerBefundbericht
 Instance: mii-exa-molgen-befundbericht-1
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom"
-Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorektalem Adenokarzniom."
+Title: "Report 1: BRAF-mutated colorectal adenocarcinoma (BRAF case)"
+Description: "Molecular genetic report on a BRAF-mutated colorectal adenocarcinoma. The central resource of the BRAF case: it references the request, the specimen, the variant, the genotype, the implications and the recommended actions."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -223,8 +224,8 @@ Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorek
 Instance: mii-exa-molgen-befundbericht-2
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang"
-Description: "Beispiel für molekulargenetischen Befund Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang."
+Title: "Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case)"
+Description: "Molecular genetic report with the diagnosis of a Cornelia de Lange syndrome with autosomal dominant inheritance. The central resource of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[workflow-relatedArtifact][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -280,8 +281,8 @@ Description: "Beispiel für molekulargenetischen Befund Molekulargenetische Diag
 Instance: mii-exa-molgen-befundbericht-tumorboard-3
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 3: Tumorboard Genfusion"
-Description: "Beispiel für molekulargenetischen Befund Tumorboard Genfusion."
+Title: "Report 3: tumor board report (resources of the BRAF case)"
+Description: "Molecular genetic report for a molecular tumor board. It reuses the request, the specimen, the variant, the implications and the recommended actions of the BRAF case and adds the family history of the mother as supporting information; its conclusion text names an FGFR2 fusion."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -309,8 +310,8 @@ Description: "Beispiel für molekulargenetischen Befund Tumorboard Genfusion."
 Instance: mii-exa-molgen-befundbericht-trurisk-panel
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund Familiäre Belastung für Brust- und Eierstockkrebs"
-Description: "Beispiel für molekulargenetischen Befund einer BRCA1 Variante bei Familiärer Belastung für Brust- und Eierstockkrebs."
+Title: "Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case)"
+Description: "Molecular genetic report on a BRCA1 variant in a patient with a family history of breast and ovarian cancer. The central resource of the BRCA1 case; it also references the recommended follow-up and the polygenic risk score."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[workflow-relatedArtifact][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"

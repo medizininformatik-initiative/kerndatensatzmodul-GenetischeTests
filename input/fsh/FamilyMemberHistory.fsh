@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_Familienanamnese
 Parent: FamilyMemberHistory
 Id: mii-pr-molgen-familienanamnese
 Title: "MII PR MolGen Familienanamnese"
-Description: "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen."
+Description: "This profile describes the family history of a patient in the context of genetic analyses."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -294,8 +295,9 @@ Description: "Dieses Profil beschreibt die Familienanamnese eines Patienten im K
 
 Extension: MII_EX_MolGen_Verwandtschaftsgrad
 Id: mii-ex-molgen-verwandtschaftsgrad
-Title: "MII EX Mol Gen Verwandtschaftsgrad"
-Description: "Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+Title: "MII EX MolGen Verwandtschaftsgrad"
+Description: "This extension states the degree of relationship between the patient and a family member."
+* insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -307,8 +309,9 @@ Description: "Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen 
 
 ValueSet: MII_VS_MolGen_Verwandtschaftsgrad
 Id: mii-vs-molgen-verwandtschaftsgrad
-Title: "MII VS Mol Gen Verwandtschaftsgrad"
-Description: "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+Title: "MII VS MolGen Verwandtschaftsgrad"
+Description: "Value set for the degree of relationship between the patient and a family member."
+* insert Translation(^description, de-DE, [[ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -319,7 +322,8 @@ Description: "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Pati
 Extension: MII_EX_MolGen_Verwandtschaftsverhaeltnis
 Id: mii-ex-molgen-verwandtschaftsverhaeltnis
 Title: "MII EX MolGen Verwandtschaftsverhaeltnis"
-Description: "Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen."
+Description: "This extension states the type of relationship between the patient and a family member."
+* insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -333,7 +337,8 @@ Description: "Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses z
 ValueSet: MII_VS_MolGen_Verwandtsverhaeltnis
 Id: mii-vs-molgen-verwandtschaftsverhaeltnis
 Title: "MII VS MolGen Verwandtschaftsverhaeltnis"
-Description: "ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen."
+Description: "Value set for the type of relationship between the patient and a family member."
+* insert Translation(^description, de-DE, [[ValueSet für die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -350,7 +355,8 @@ Description: "ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen
 Extension: MII_EX_MolGen_FamiliareLinie
 Id: mii-ex-molgen-familiare-linie
 Title: "MII EX MolGen Familiare Linie"
-Description: "Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen."
+Description: "This extension states the family line between the patient and a family member."
+* insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -364,7 +370,8 @@ Description: "Extension erlaubt die Angabe der familiären Linie zwischen Patien
 ValueSet: MII_VS_MolGen_FamiliaereLinie
 Id: mii-vs-molgen-familiaere-linie
 Title: "MII VS MolGen Familiäre Linie"
-Description: "ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen."
+Description: "Value set for the family line between the patient and a family member."
+* insert Translation(^description, de-DE, [[ValueSet für die Angabe der familiären Linie zwischen Patient und Familienangehörigen.]])
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -381,6 +388,8 @@ Source: MII_PR_MolGen_Familienanamnese
 Instance: mii-exa-molgen-family-member-history-1
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
+Title: "Family history: mother with BRAF-mutated melanoma (patient 1)"
+Description: "Family history of patient 1: the mother, who died of a malignant melanoma with a BRAF V600E mutation. Report 3 references it as supporting information."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient)
@@ -397,6 +406,8 @@ Usage: #example
 Instance: mii-exa-molgen-family-member-history-2
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
+Title: "Family history: paternal grandmother (patient 1)"
+Description: "Family history of patient 1: the deceased paternal grandmother. Shows the three relationship extensions of this module: degree of relationship, type of relationship and family line."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient)
@@ -413,8 +424,8 @@ Usage: #example
 Instance: mii-exa-molgen-family-member-history-diabetes
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
-Title: "Family History - Father with Type 2 Diabetes"
-Description: "Example of family member history documenting father's Type 2 diabetes mellitus (ICD-10: E11.9)"
+Title: "Family history: father with type 2 diabetes (patient 1)"
+Description: "Family history of patient 1: the father with type 2 diabetes mellitus (ICD-10-GM E11.9), with age at onset. Shows a non-oncological family history."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient)
@@ -444,8 +455,8 @@ Description: "Example of family member history documenting father's Type 2 diabe
 Instance: mii-exa-molgen-family-member-history-retinal
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
-Title: "Family History - Sister with Retinal Disorder"
-Description: "Example of family member history documenting sister's retinal disorder (ICD-10: H35.8)"
+Title: "Family history: sister with retinal disorder (patient 1)"
+Description: "Family history of patient 1: the sister with a retinal disorder (ICD-10-GM H35.8). Shows a non-oncological family history."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient)
@@ -475,8 +486,8 @@ Description: "Example of family member history documenting sister's retinal diso
 Instance: mii-exa-molgen-family-member-history-mi
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
-Title: "Family History - Mother with Myocardial Infarction"
-Description: "Example of family member history documenting mother's ST-elevation myocardial infarction (ICD-10: I21.2)"
+Title: "Family history: mother with myocardial infarction (patient 1)"
+Description: "Family history of patient 1: the mother with an ST-elevation myocardial infarction (ICD-10-GM I21.2). Shows a non-oncological family history."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient)

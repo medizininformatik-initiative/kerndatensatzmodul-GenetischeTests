@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_PolygenerRisikoScore
 Parent: RiskAssessment
 Id: mii-pr-molgen-polygener-risiko-score
 Title: "MII PR MolGen Polygener Risiko Score"
-Description: "Profil für Polygenen Risiko Score"
+Description: "This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt einen polygenen Risiko-Score, eine aus vielen genetischen Varianten berechnete Risikoschätzung für eine Erkrankung.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -104,7 +105,8 @@ Description: "Profil für Polygenen Risiko Score"
 Extension: MII_EX_MolGen_RiskAssessment_Einflussfaktor
 Id: mii-ex-molgen-risk-assessment-einflussfaktor
 Title: "MII EX MolGen RiskAssessment Einflussfaktor"
-Description: "Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben."
+Description: "This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation."
+* insert Translation(^description, de-DE, [[Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben.]])
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -117,8 +119,8 @@ Description: "Die Extension erweitert RiskAssessment.prediction um die Möglichk
 Instance: mii-exa-molgen-prs-brca1
 InstanceOf: mii-pr-molgen-polygener-risiko-score
 Usage: #example
-Title: "Polygener Risiko Score BRCA1 Variante"
-Description: "Beispiel für Polygenen Risiko Score bei Variante BRCA1"
+Title: "Polygenic risk score with a BRCA1 variant (BRCA1 case)"
+Description: "Polygenic risk score calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score)
 * status = #final
 * subject = Reference(mii-exa-molgen-patient-2)

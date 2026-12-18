@@ -307,6 +307,13 @@ dependencies:
   # Pinned directly against the IG Publisher's auto-injection; SUSHI resolved "latest"
   # to 5.3.0 at the source baseline, so this freezes the state that was measured.
   hl7.fhir.uv.extensions.r4: 5.4.1
+# Name and description of the one resource that is not written in FSH, so the
+# artifacts page does not list it by its bare id with an empty description.
+resources:
+  Parameters/mii-param-molgen-manifest:
+    name: MII MolGen Expansion Parameters Manifest
+    description: Manifest of the expansion parameters of this guide. It pins the code system versions the value sets are expanded against, and the ImplementationGuide resource points to it.
+
 pages:
   index.md:
     title: Home
@@ -341,6 +348,8 @@ pages:
     title: Logical Models
   value-sets.md: # OPTIONAL (0..1) — see docs/optional-pages.md
     title: Value Sets
+  code-systems.md: # OPTIONAL (0..1) — see docs/optional-pages.md
+    title: Code Systems
   examples.md:
     title: Examples
 

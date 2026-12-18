@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-molekulare-konsequenz-intro.md - reviewed at Gate C -->
 <!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/MolekulareKonsequenz-Observation.page.md
      (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
      Simplifier directives are resolved according to references/fql-crosswalk.md. -->
@@ -11,7 +10,6 @@ This profile describes the molecular consequences of genetic variants. It is a n
 
 The MolekulareKonsequenz profile focuses on the functional effects of variants, whereas the Variante profile concentrates on the description of the variant itself.
 
-<!-- TODO:REVIEW unresolved FQL metadata block below (url/status/version). references/fql-crosswalk.md says to drop such a block, because the publisher generates that header itself. Carried over verbatim because this task translates only; the same block stands in the German file. The select labels stay German ("Basis") since they sit inside a code block. -->
 
 ---
 

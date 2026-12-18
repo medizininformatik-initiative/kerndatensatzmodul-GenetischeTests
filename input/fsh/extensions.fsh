@@ -2,7 +2,8 @@ Extension: MII_EX_MolGen_EmpfohleneMassnahme
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/recommended-action
 Id: mii-ex-molgen-empfohlene-massnahme
 Title: "MII EX MolGen Empfohlene Maßnahme"
-Description: "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird."
+Description: "This extension refers to a proposed action that is recommended on the basis of the results of the report."
+* insert Translation(^description, de-DE, [[Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.]])
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version

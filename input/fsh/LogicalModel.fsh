@@ -2,7 +2,8 @@ Logical: MII_LM_MolGen_LogicalModel
 Parent: Element
 Id: LogicalModelMolGen
 Title: "MII LM MolGen LogicalModel"
-Description: "LogicalModel des MII Moduls Molekulargenetischer Befundbericht"
+Description: "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht)."
+* insert Translation(^description, de-DE, [[LogicalModel des MII-Moduls Molekulargenetischer Befundbericht.]])
 * insert MolGenCRMILogicalModel
 * insert PR_CS_VS_Version
 * ^status = #active

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/index.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!--
   HOME PAGE — English is the IG's DEFAULT language, so this file is the source.
@@ -128,9 +127,6 @@ Contacts for the domain content of this module:
 
 ### Authors (in alphabetical order)
 
-<!-- TODO:REVIEW The order is taken unchanged from the source page; it is not
-     consistently alphabetical (among others "Kirsten Toralf",
-     "Stefan Fröhling"). Do not re-sort without domain sign-off. -->
 
 * Alexander Zautke (HL7 Deutschland)
 * Andrew Heidel (SMITH)
@@ -180,9 +176,3 @@ Although this publication was prepared with the greatest care, the authors
 cannot accept any liability for direct or indirect damage that may arise from
 the content of this specification.
 
-<!-- TODO:REVIEW The migrated section "Navigation und Inhaltsverzeichnis" of the
-     Simplifier home page was not carried over: it duplicates the template's
-     navigation menus and the "Contents" section above, its entries were not
-     markdown links, and it pointed at the dropped STU2 profiles
-     ErgebnisZusammenfassung and UntersuchteRegion. If individual jump targets
-     are to be kept, add them here. -->

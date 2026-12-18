@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/changes.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Migriert aus dem Simplifier-Leitfaden ReleaseNotes.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
@@ -93,13 +92,16 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 The release of the 2027 line. It moves the module onto the released versions of the MII
 modules it builds on, takes the core Specimen profile from the Base package instead of the
 Biobank package, and carries the logical model that was brought in line with Clinical
-Genomics Reporting STU3. **No profile, extension, value set or search parameter of this
-module changes against 2027.0.0-ballot.1.**
+Genomics Reporting STU3. **No constraint or binding of a profile, extension, value set or search parameter of this
+module changes against 2027.0.0-ballot.1.** The descriptions of the artifacts are now
+English, with the German text as a translation.
 
 ##### No breaking changes
 
-Every profile, extension and value set of this module is content-identical to
-2027.0.0-ballot.1; only the version each artifact carries moves to `2027.0.0`. Data that
+Every profile, extension and value set of this module is identical to
+2027.0.0-ballot.1 in its constraints and bindings. What moves is the version each artifact
+carries (`2027.0.0`) and its descriptive text, see "Descriptions and the artifacts page"
+below. Data that
 validated against the ballot version validates against this one, as far as this module's
 own profiles are concerned. What changed in the profiles this module *references* is
 listed under "Specimen" and "What the upstream releases changed" below.
@@ -195,7 +197,34 @@ GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match
 140 generated resources: 37 are byte-identical, 100 differ only in the version string
 and the newly set date, and three differ in content — the ImplementationGuide resource (dependencies), the
 logical model (one definition text naming where Specimen is profiled) and the bundle
-named above.
+named above. These figures describe the changes listed up to here; the description change
+below additionally touches the `description` of all 33 conformance resources.
+
+##### Descriptions and the artifacts page
+
+The [Artifacts Summary](artifacts.html) shows one text per artifact in both languages of
+this guide, the one of the default language. Until now that text was German for most
+artifacts, missing for 47 examples and identical for two.
+
+* **Conformance resources** (16 profiles, 5 extensions, 4 value sets, 6 search
+  parameters, the logical model and the CapabilityStatement): `description` is English;
+  the German text is kept as a `de-DE` translation extension on the same element. Typing
+  errors in the German texts were corrected. The six search parameters and the expansion
+  parameters manifest are listed with a title instead of their bare id.
+* **Titles:** `MII EX Mol Gen Verwandtschaftsgrad` and `MII VS Mol Gen Verwandtschaftsgrad`
+  are now spelled `MolGen`, as everywhere else. Names, ids and canonical URLs are
+  unchanged.
+* **Examples:** all 106 examples have an English title and a description that names the
+  case the instance belongs to and its role in it. The cases are listed on the
+  [Examples](examples.html) page. The content of the example instances is unchanged.
+
+##### Terminology pages
+
+The terminology page is split into [Value Sets](value-sets.html) and
+[Code Systems](code-systems.html) (ballot comment HDB-749). The Value Sets page lists the
+four ValueSets of this module with the element each is bound to; the Code Systems page
+lists the code systems used and the versions this guide pins. Corrected on the way: the
+canonical URL of the Clinical Genomics value set `condition-inheritance-mode-vs`.
 
 #### Version 2027.0.0-ballot.1
 
@@ -622,10 +651,6 @@ a German translation.
 
 **Note**: the URL `familienanamnese` does not formally follow the current naming conventions (`mii-pr-molgen-familienanamnese` would be expected), but it is being kept in order to avoid breaking changes.
 
-<!-- TODO:REVIEW This section and the 2026.0.0 section describe breaking changes (canonical URL,
-     renamed and removed components/slices). Check at Gate C whether they need the "BREAKING:"
-     prefix and the information the template requires (impact on existing data, migration
-     recommendation). -->
 
 ---
 
@@ -694,10 +719,6 @@ The following CodeSystem must be imported on the terminology server:
 
 ##### Structural changes to the Implementation Guide navigation
 
-<!-- TODO:REVIEW The two navigation trees below describe the page structure of the Simplifier
-     guide before the move to the KDS module template. They are kept here as the historical
-     changelog entry for 2026.0.0. Decide at Gate C whether to add a pointer to the new
-     template structure. -->
 
 ###### IG structure version 2025.x (flat structure)
 

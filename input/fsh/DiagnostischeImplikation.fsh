@@ -2,7 +2,8 @@ Profile: MII_PR_MolGen_DiagnostischeImplikation
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication
 Id: mii-pr-molgen-diagnostische-implikation
 Title: "MII PR MolGen Diagnostische Implikation"
-Description: "Dieses Profil beschreibt den Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit."
+Description: "This profile describes the association between one or more genotypes, haplotypes or variants and the evidence for or against a particular disease."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Zusammenhang zwischen einem oder mehreren Genotypen, Haplotypen oder Varianten und Beweisen für oder gegen eine bestimmte Krankheit.]])
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -107,8 +108,8 @@ Source: MII_PR_MolGen_DiagnostischeImplikation
 Instance: mii-exa-molgen-diagnostische-implikation-1
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
-Title: "BRAF Variante Diagnostische Implikation"
-Description: "Beispiel für diagnostische Implikation abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS."
+Title: "Diagnostic implication of the BRAF variant (BRAF case)"
+Description: "Diagnostic implication derived from the BRAF variant of the BRAF case. A result of report 1."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 * status = #final
@@ -124,8 +125,8 @@ Description: "Beispiel für diagnostische Implikation abgeleitet von genetischer
 Instance: mii-exa-molgen-diagnostische-implikation-2
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
-Title: "NIPBL Variante Diagnostische Implikation"
-Description: "Beispiel für diagnostische Implikation abgeleitet von genetischer Variante im NIPBL Gen an Hand von WGS."
+Title: "Diagnostic implication of the NIPBL variant (NIPBL case)"
+Description: "Diagnostic implication derived from the NIPBL variant of the NIPBL case. A result of report 2."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -153,8 +154,8 @@ Description: "Beispiel für diagnostische Implikation abgeleitet von genetischer
 Instance: mii-exa-molgen-diagnostische-implikation-cnv-4
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
-Title: "CNV SMO Diagnostische Implikation"
-Description: "Beispiel für diagnostische Implikation abgeleitet von Copy Number Variante im SMO Gen."
+Title: "Diagnostic implication of the SMO copy number variant (standalone, patient 2)"
+Description: "Diagnostic implication derived from the SMO copy number variant. Belongs to the standalone CNV example."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 //* extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/workflow-relatedArtifact"
@@ -177,8 +178,8 @@ Description: "Beispiel für diagnostische Implikation abgeleitet von Copy Number
 Instance: mii-exa-molgen-diagnostische-implikation-brca1
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
-Title: "Diagnostische Implikation BRCA1 Variante"
-Description: "Beispiel für diagnostische Implikation abgeleitet von SNP im BRCA1."
+Title: "Diagnostic implication of the BRCA1 variant (BRCA1 case)"
+Description: "Diagnostic implication derived from the BRCA1 variant of the BRCA1 case. A result of the report of this case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 //* extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/workflow-relatedArtifact"

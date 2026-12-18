@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-genomic-study-intro.md - reviewed at Gate C -->
 <!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudy-Procedure.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
      Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
@@ -11,7 +10,6 @@ This profile describes a Genomic Study as a Procedure resource for documenting t
 
 GenomicStudy is used to record the metadata about the genomic analysis carried out, including the methods used, the regions investigated and the devices involved.
 
-<!-- TODO:REVIEW the column alias "Basis" in the following query block is still German; it is left unchanged because the rule is not to modify code blocks. Decide at Gate C whether query blocks should be localised. -->
 
 ---
 

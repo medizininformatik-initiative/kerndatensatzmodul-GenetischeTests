@@ -101,14 +101,17 @@ werden können.</p>
 Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
 MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
 statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
-angeglichene Logical Model. **Kein Profil, keine Extension, kein ValueSet und kein
-SearchParameter dieses Moduls ändert sich gegenüber 2027.0.0-ballot.1.**
+angeglichene Logical Model. **Kein Constraint und kein Binding eines Profils, einer Extension, eines
+ValueSets oder eines SearchParameters dieses Moduls ändert sich gegenüber
+2027.0.0-ballot.1.** Die Beschreibungen der Artefakte sind jetzt englisch, der deutsche
+Text bleibt als Übersetzung erhalten.
 
 ##### Keine Breaking Changes
 
-Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist inhaltlich identisch
-mit 2027.0.0-ballot.1; nur die Version, die jedes Artefakt trägt, wechselt auf
-`2027.0.0`. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist in Constraints und
+Bindings identisch mit 2027.0.0-ballot.1. Es ändern sich die Version, die jedes Artefakt
+trägt (`2027.0.0`), und der beschreibende Text, siehe unten „Beschreibungen und die
+Artefakt-Übersicht“. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
 es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
 dieses Modul *referenziert*, steht unten unter „Specimen“ und „Was die
 Upstream-Releases geändert haben“.
@@ -209,7 +212,37 @@ STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz
 die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
 der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
 ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
-der nennt, wo Specimen profiliert ist) und das oben genannte Bundle.
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle. Diese Zahlen
+beschreiben die bis hierher genannten Änderungen; die folgende Änderung der Beschreibungen
+berührt zusätzlich die `description` aller 33 Conformance-Ressourcen.
+
+##### Beschreibungen und die Artefakt-Übersicht
+
+Die [Artefakt-Übersicht](artifacts.html) zeigt in beiden Sprachen dieses Leitfadens je
+Artefakt einen Text, den der Standardsprache. Bisher war dieser Text bei den meisten
+Artefakten deutsch, fehlte bei 47 Beispielen und war bei zweien identisch.
+
+* **Conformance-Ressourcen** (16 Profile, 5 Extensions, 4 ValueSets, 6 SearchParameter,
+  das Logical Model und das CapabilityStatement): `description` ist englisch; der
+  deutsche Text bleibt als `de-DE`-Translation-Extension am selben Element erhalten.
+  Tippfehler in den deutschen Texten wurden korrigiert. Die sechs SearchParameter und
+  das Manifest der Expansionsparameter erscheinen mit einem Titel statt ihrer bloßen Id.
+* **Titel:** `MII EX Mol Gen Verwandtschaftsgrad` und `MII VS Mol Gen Verwandtschaftsgrad`
+  heißen jetzt wie überall sonst `MolGen`. Namen, Ids und Canonical-URLs sind
+  unverändert.
+* **Beispiele:** Alle 106 Beispiele haben einen englischen Titel und eine Beschreibung,
+  die den Fall nennt, zu dem die Instanz gehört, und ihre Rolle darin. Die Fälle stehen
+  auf der Seite [Beispiele](examples.html). Der Inhalt der Beispielinstanzen ist
+  unverändert.
+
+##### Terminologie-Seiten
+
+Die Terminologie-Seite ist in [ValueSets](value-sets.html) und
+[CodeSystems](code-systems.html) aufgeteilt (Ballot-Kommentar HDB-749). Die Seite
+ValueSets führt die vier ValueSets dieses Moduls mit dem Element auf, an das sie jeweils
+gebunden sind; die Seite CodeSystems führt die verwendeten CodeSystems und die in diesem
+Leitfaden festgelegten Versionen auf. Dabei korrigiert: die Canonical-URL des
+Clinical-Genomics-ValueSets `condition-inheritance-mode-vs`.
 
 #### Version 2027.0.0-ballot.1
 

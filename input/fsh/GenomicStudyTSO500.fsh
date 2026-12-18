@@ -12,8 +12,8 @@
 Instance: mii-exa-molgen-devicedef-tso500
 InstanceOf: DeviceDefinition
 Usage: #example
-Title: "TruSight Oncology 500 v2 Panel (DeviceDefinition)"
-Description: "Katalogeintrag des TSO500 v2 Capture Panels: 523 Gene für SNV/Indel, 59 Gene für CNV, 23 Gene für DNA-Rearrangements, 55 Gene für RNA-Fusionen und Splice-Varianten; integrierte Biomarker TMB, MSI und HRD; Panelgröße 1,94 Mb"
+Title: "TruSight Oncology 500 v2 panel, catalog entry (TSO500 case)"
+Description: "Catalog entry of the TSO500 v2 capture panel as a DeviceDefinition: 523 genes for SNVs and indels, 59 genes for CNVs, 23 genes for DNA rearrangements and 55 genes for RNA fusions and splice variants. The kit lot of the TSO500 case points to it."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/panel-catalog"
 * identifier.value = "TSO500-v2"
 * manufacturerString = "Illumina Inc."
@@ -31,8 +31,8 @@ Description: "Katalogeintrag des TSO500 v2 Capture Panels: 523 Gene für SNV/Ind
 Instance: mii-exa-molgen-device-tso500-lot
 InstanceOf: Device
 Usage: #example
-Title: "TSO500 v2 Kit Lot 20240518"
-Description: "Konkrete Kit-Charge des TSO500 v2 Panels im Labor, verweist auf den Katalog-Eintrag in der DeviceDefinition"
+Title: "TSO500 v2 kit lot 20240518 (TSO500 case)"
+Description: "The concrete kit lot of the TSO500 v2 panel used in the laboratory. It points to the catalog entry in the DeviceDefinition and is the device of the library preparation of the TSO500 case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/lab-devices"
 * identifier.value = "TSO500v2-LOT-20240518-A"
 * definition = Reference(mii-exa-molgen-devicedef-tso500)
@@ -54,8 +54,8 @@ Description: "Konkrete Kit-Charge des TSO500 v2 Panels im Labor, verweist auf de
 Instance: mii-exa-molgen-specimen-ffpe-tumor
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
-Title: "FFPE-Tumorgewebe (NSCLC) fuer TSO500"
-Description: "Formalinfixiertes, in Paraffin eingebettetes Tumorgewebe aus der Lunge, Ausgangsmaterial der TSO500-v2-Analyse bei nicht-kleinzelligem Lungenkarzinom"
+Title: "FFPE tumor tissue from the lung (TSO500 case)"
+Description: "Formalin-fixed, paraffin-embedded tumor tissue from the lung. The starting material of the TSO500 v2 analysis of a non-small cell lung carcinoma."
 * status = #available
 * type = $SCT#441652008 "Formalin-fixed paraffin-embedded tissue specimen"
 * subject = Reference(mii-exa-molgen-patient)
@@ -68,8 +68,8 @@ Description: "Formalinfixiertes, in Paraffin eingebettetes Tumorgewebe aus der L
 // === GenomicStudy: TSO500 NSCLC Profiling ===
 Instance: mii-exa-molgen-genomic-study-tso500
 InstanceOf: mii-pr-molgen-genomic-study
-Title: "Genomic Study TSO500 NSCLC"
-Description: "Komprehensives Tumor-Profiling mit TSO500 bei nicht-kleinzelligem Lungenkarzinom (NSCLC)"
+Title: "Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case)"
+Description: "Comprehensive tumor profiling with the TSO500 panel in a non-small cell lung carcinoma (NSCLC). It groups the library preparation and the sequencing of the TSO500 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -81,8 +81,8 @@ Description: "Komprehensives Tumor-Profiling mit TSO500 bei nicht-kleinzelligem 
 // === Analysis 1: Library Preparation / Target Enrichment mit TSO500 ===
 Instance: mii-exa-molgen-genomic-study-analysis-tso500-libprep
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "TSO500 Library Preparation"
-Description: "Library Preparation und Hybrid-Capture-Target-Enrichment mit dem TSO500 Panel"
+Title: "Genomic study analysis: TSO500 library preparation (TSO500 case)"
+Description: "Library preparation and hybrid capture target enrichment with the TSO500 panel. The first of the two analyses of the TSO500 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -128,8 +128,8 @@ Description: "Library Preparation und Hybrid-Capture-Target-Enrichment mit dem T
 // === Analysis 2: Sequenzierung auf NovaSeq 6000 ===
 Instance: mii-exa-molgen-genomic-study-analysis-tso500-sequencing
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "TSO500 Sequencing on NovaSeq 6000"
-Description: "Paired-end Sequenzierung der TSO500-Library auf Illumina NovaSeq 6000"
+Title: "Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case)"
+Description: "Paired-end sequencing of the TSO500 library on an Illumina NovaSeq 6000. The second of the two analyses of the TSO500 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)

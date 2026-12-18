@@ -5,8 +5,8 @@
 Instance: mii-exa-molgen-bundle-comprehensive-wes
 InstanceOf: Bundle
 Usage: #example
-Title: "Comprehensive WES Bundle with Full Technical Documentation"
-Description: "Transaktions-Bundle für eine vollständige Whole Exome Sequencing Analyse mit detaillierten technischen Angaben zu Geräten, Kits, Metriken und Bioinformatik-Pipeline. Dieses Beispiel zeigt die erweiterten Dokumentationsmöglichkeiten für Forschungsprojekte."
+Title: "Transaction bundle of the WES case"
+Description: "Transaction bundle for a complete whole exome sequencing analysis with detailed information on devices, kits, metrics and bioinformatics: the report of the WES case with all resources it depends on."
 * type = #transaction
 * timestamp = "2024-01-20T10:00:00+01:00"
 
