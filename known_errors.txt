@@ -14,60 +14,18 @@
 
 
 ## ────────────────────────────────────────────────────────────────────────────
-## A. TERMINOLOGIESERVER, NICHT UNSERE DATEN                      ANZAHL: 70
+## A. TERMINOLOGIESERVER, NICHT UNSERE DATEN                       ANZAHL: 0
 ## ────────────────────────────────────────────────────────────────────────────
 #
-# Diese Fehler entstehen in der Interaktion zwischen Validator und dem
-# vorgeschalteten Terminologieserver. Sie sagen nichts über die Codes in unseren
-# Instanzen aus — der Server konnte sie schlicht nicht prüfen. Sie verschwinden,
-# sobald die Validierung gegen einen Server läuft, der LOINC-Answer-Lists und
-# typgebundene $validate-code-Aufrufe beherrscht.
-
-A1  ANZAHL: 42
-    "Error from http://127.0.0.1:8090/fhir: Error: There is no declared filter
-     called LIST on code system http://loinc.org"
-    Die LOINC-Answer-List-ValueSets (loinc.org/vs/LL...) definieren sich über
-    einen LIST-Filter. Der Server kennt den nicht und bricht die Expansion ab.
-
-A2  ANZAHL: 19
-    "Could not confirm that the codings provided are in the value set
-     http://loinc.org/vs/LL1971-2 | LL2938-0 | LL4049-4 ... (class = SERVER_ERROR)"
-    Die Folge von A1: ohne Expansion kann der Validator die Bindung nicht prüfen.
-    Der Validator markiert das selbst als SERVER_ERROR, nicht als Datenfehler.
-
-A3  ANZAHL: 9
-    "The code '...' is not valid in the system http://snomed.info/sct
-     (error: Type-level request to $validate-code must specify either valueSet
-     or url parameter.)"
-    Betrifft mii-vs-molgen-verwandtschaftsverhaeltnis, -verwandtschaftsgrad und
-    -familiaere-linie. Der Aufruf ist fehlerhaft, nicht der Code: der Validator
-    fragt SNOMED typ-gebunden ab, ohne valueSet oder url mitzugeben.
-
-    NACHGEPRÜFT 2026-09-11, von Hand: alle neun Codes einzeln am
-    MII-Terminologieserver (Proxy auf localhost:3000) gegen die hier gepinnte
-    Version http://snomed.info/sct/900000000000207008/version/20260701
-    nachgeschlagen. Alle neun vorhanden, alle aktiv, alle mit dem erwarteten
-    Display:
-
-      66839005   Father                         aktiv
-      699110007  Second degree blood relative   aktiv
-      13646006   Natural parent                 aktiv
-      60614009   Natural brother                aktiv
-      73678001   Natural sister                 aktiv
-      45929001   Half-brother                   aktiv
-      2272004    Half-sister                    aktiv
-      62296006   Natural grandfather            aktiv
-      17945006   Natural grandmother            aktiv
-
-    Der Eintrag sagte vorher, die Codes seien "nie geprüft worden". Für den
-    Validierungslauf gilt das weiter, für diese Datei nicht mehr.
-
-    Eine Warnung an alle, die das nachstellen: das MCP-Terminologiewerkzeug und
-    der Proxy auf Port 3000 sprechen NICHT mit demselben Server. Das Werkzeug
-    fragt das lokale Snowstorm X auf 8090, das nur 20260501 führt und 20260701
-    als "not found" meldet. Nur der Proxy auf 3000 erreicht den MII-Server.
-    Diese Verwechslung hat hier schon zweimal zu der falschen Schlussfolgerung
-    geführt, die gepinnte SNOMED-Version existiere nicht.
+# Stand 2026-12-18: keine offenen Einträge. Die früheren Einträge A1 bis A3
+# stehen unter D, damit nachvollziehbar bleibt, warum die Zahl gesunken ist.
+#
+# AKTUELLE BASELINE (dev nach #110 und #111, 2026-12-18):
+#   HL7 Java Validator (CI, SU-TermServ):  2 Fehler  = B1
+#   IG Publisher qa.txt:                   10 Fehler = B1 (2) und 8 weitere, die
+#                                          diese Datei nicht führt (6x
+#                                          LogicalModelMolGen, 2x Link auf
+#                                          genomics-reporting/STU2).
 
 
 ## ────────────────────────────────────────────────────────────────────────────
@@ -144,3 +102,62 @@ C4  war 1x  TSO500-Genliste: HGNC:3943 mit Display "FGFR3". Existiert nicht.
 C5  war 1x  Bundle-ComprehensiveWES: requester zeigte auf
             Practitioner/mii-exa-molgen-practitioner, den es nicht gibt. Das
             Bundle bringt seinen eigenen mit. -> -practitioner-bundle.
+
+## ────────────────────────────────────────────────────────────────────────────
+## D. ERLEDIGT AM 2026-12-18 — frühere Kategorie A
+## ────────────────────────────────────────────────────────────────────────────
+
+A1  war 42x "Error from http://127.0.0.1:8090/fhir: Error: There is no declared
+            filter called LIST on code system http://loinc.org"
+            Die LOINC-Answer-List-ValueSets (loinc.org/vs/LL...) definieren sich
+            über einen LIST-Filter, den der Terminologieserver nicht kennt.
+            -> Die zwölf betroffenen Listen liegen unter
+            validation/loinc-answer-lists/ mit einzeln aufgezählten Codes
+            (LOINC 2.83) und werden dem Java Validator mit -ig übergeben (#110).
+            Die gebundenen Elemente werden damit tatsächlich geprüft. Ein
+            ValueSet mit Filter in compose und beigelegter Expansion hatte
+            nichts geändert: der Validator reicht den Filter trotzdem an den
+            Server weiter. Der Ordner liegt außerhalb von input/ und geht nicht
+            ins Package. Bei einem neuen LOINC-Pin: update.py im Ordner.
+
+A2  war 19x "Could not confirm that the codings provided are in the value set
+            http://loinc.org/vs/LL... (class = SERVER_ERROR)"
+            Folge von A1. Tritt am 2026-12-18 weder im Java Validator noch in
+            qa.txt auf.
+
+A3  war 9x
+    "The code '...' is not valid in the system http://snomed.info/sct
+     (error: Type-level request to $validate-code must specify either valueSet
+     or url parameter.)"
+    Betrifft mii-vs-molgen-verwandtschaftsverhaeltnis, -verwandtschaftsgrad und
+    -familiaere-linie. Der Aufruf ist fehlerhaft, nicht der Code: der Validator
+    fragt SNOMED typ-gebunden ab, ohne valueSet oder url mitzugeben.
+
+    NACHGEPRÜFT 2026-09-11, von Hand: alle neun Codes einzeln am
+    MII-Terminologieserver (Proxy auf localhost:3000) gegen die hier gepinnte
+    Version http://snomed.info/sct/900000000000207008/version/20260701
+    nachgeschlagen. Alle neun vorhanden, alle aktiv, alle mit dem erwarteten
+    Display:
+
+      66839005   Father                         aktiv
+      699110007  Second degree blood relative   aktiv
+      13646006   Natural parent                 aktiv
+      60614009   Natural brother                aktiv
+      73678001   Natural sister                 aktiv
+      45929001   Half-brother                   aktiv
+      2272004    Half-sister                    aktiv
+      62296006   Natural grandfather            aktiv
+      17945006   Natural grandmother            aktiv
+
+    Der Eintrag sagte vorher, die Codes seien "nie geprüft worden". Für den
+    Validierungslauf gilt das weiter, für diese Datei nicht mehr.
+
+    Eine Warnung an alle, die das nachstellen: das MCP-Terminologiewerkzeug und
+    der Proxy auf Port 3000 sprechen NICHT mit demselben Server. Das Werkzeug
+    fragt das lokale Snowstorm X auf 8090, das nur 20260501 führt und 20260701
+    als "not found" meldet. Nur der Proxy auf 3000 erreicht den MII-Server.
+    Diese Verwechslung hat hier schon zweimal zu der falschen Schlussfolgerung
+    geführt, die gepinnte SNOMED-Version existiere nicht.
+
+    Tritt am 2026-12-18 weder im Java Validator noch in qa.txt auf. Warum der
+    Aufruf inzwischen gelingt, wurde nicht untersucht.
