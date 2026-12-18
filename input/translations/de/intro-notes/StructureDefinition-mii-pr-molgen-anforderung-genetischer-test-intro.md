@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Workflow/Anforderung-ServiceRequest.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Beschreibung
 
@@ -68,3 +64,7 @@ Beispiel der Anforderung für das Risk-Panel
 - [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.html) — Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 - [`mii-exa-molgen-anforderung-2`](ServiceRequest-mii-exa-molgen-anforderung-2.html) — Anforderung 2 - NIPBL
 - [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.html) — Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Workflow/Anforderung-ServiceRequest.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

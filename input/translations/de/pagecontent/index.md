@@ -25,7 +25,7 @@ klinischer Routinedaten für die medizinische Forschung.
 | Veröffentlichung |               |
 |-------------|---------------|
 | Datum       | 2026-12-18 |
-| Version     | 2027.0.0 |
+| Version     | 2027.0.1 |
 | Status      | active        |
 | Realm       | DE            |
 
