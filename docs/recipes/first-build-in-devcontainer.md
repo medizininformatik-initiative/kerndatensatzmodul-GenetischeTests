@@ -102,7 +102,7 @@ access (the first build downloads the base image and tools):
    ```sh
    curl -L -o publisher.jar \
      https://github.com/HL7/fhir-ig-publisher/releases/download/2.3.2/publisher.jar
-   echo "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5  publisher.jar" | sha256sum --check
+   echo "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b  publisher.jar" | sha256sum --check
    java -Xmx6g -jar publisher.jar -ig ig.ini
    ```
 

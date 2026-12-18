@@ -19,7 +19,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -55,7 +55,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "valueContactDetail": {
@@ -135,6 +135,17 @@
       }
     }
   ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
   "contact": [
     {
       "telecom": [
@@ -149,12 +160,30 @@
     "Procedure"
   ],
   "publisher": "Medizininformatik-Initiative",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied",
   "status": "active",
   "experimental": false,
-  "date": "2024-11-08",
+  "date": "2026-12-18",
   "description": "Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Findet Analysen, die ein bestimmtes Gen oder eine bestimmte genomische Region tatsächlich untersucht haben. Das unterscheidet eine nicht gefundene Variante von einer nie untersuchten Region: Ohne diesen Parameter kann eine Abfrage beides nicht auseinanderhalten. Der Wert steht in der Sub-Extension studied von genomic-study-analysis-regions."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
+  "purpose": "Enable searching for genomic study analyses by the gene or genomic region they examined.",
   "code": "regions-studied",
   "type": "token",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-regions').extension.where(url='studied').value"

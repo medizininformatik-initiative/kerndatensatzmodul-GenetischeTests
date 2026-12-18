@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.
 
@@ -16,7 +16,7 @@ Das Profil ist abgeleitet vom Profil [Genotype](http://hl7.org/fhir/uv/genomics-
 
 ---
 
-#### Profil
+### Profil
 
 ---
 | FHIR-Element | Logischer Datensatz |

@@ -19,7 +19,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -55,7 +55,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "valueContactDetail": {
@@ -135,6 +135,17 @@
       }
     }
   ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
   "contact": [
     {
       "telecom": [
@@ -149,12 +160,30 @@
     "Procedure"
   ],
   "publisher": "Medizininformatik-Initiative",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "SP_MII_MolGen_GenomicStudyAnalysis_MethodType",
   "status": "active",
   "experimental": false,
-  "date": "2024-11-08",
+  "date": "2026-12-18",
   "description": "Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Findet Analysen nach der angewandten Sequenzier- oder Genotypisierungsmethode (zum Beispiel Panel, Exom, Genom). Die Methode steht in der Extension genomic-study-analysis-method-type, die kein Basis-Suchparameter von Procedure erreicht."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
+  "purpose": "Enable searching for genomic study analyses by the method type applied.",
   "code": "method-type",
   "type": "token",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-method-type').value"

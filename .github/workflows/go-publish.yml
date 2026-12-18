@@ -107,9 +107,9 @@ env:
   # Pinned toolchain (bumped by the scheduled dependency check, never floating).
   # Must stay identical to ig-publisher.yml and module-release.yml —
   # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
-  PUBLISHER_VERSION: "2.3.2"
-  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
-  SUSHI_VERSION: "3.20.1"
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
   JEKYLL_GEM_SHA256: "4c1144d857a5b2b80d45b8cf5138289579a9f8136aadfa6dd684b31fe2bc18c1"
 
@@ -403,7 +403,7 @@ jobs:
           } >> "${GITHUB_STEP_SUMMARY}"
 
       - name: Set up Java
-        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        uses: actions/setup-java@dd06d9cba3e5552c54d9f8ea23572deb30010f7c # v6.0.0
         with:
           distribution: temurin
           java-version: "17"
@@ -541,6 +541,17 @@ jobs:
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
             echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
           fi
+
+      # FHIR packages that exist only on the BfArM ZTS (transitive dependencies of
+      # kerndatensatz.base 2027.0.0: kbv.all.terminology.allergyintolerance,
+      # bfarm.terminologien.icdo3) must be in the package cache before SUSHI, the
+      # IG Publisher or the validator need them. No-op without such dependencies.
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@44cdb1bf6b48ce7d4098f6077091411a55a24700 # v1.0.2
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ vars.ZTS_PACKAGES }}
+          sushi-config: source/sushi-config.yaml
 
       - name: Seed the comparison cache (previous-version packages)
         # No-op unless the module's sushi-config.yaml activates
@@ -1161,7 +1172,7 @@ jobs:
     steps:
       - name: Deploy exact Pages artifact
         id: deployment
-        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
       - name: Verify Pages publication
         shell: bash

@@ -20,7 +20,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -58,7 +58,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -152,11 +152,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MolGen_Variante",
   "title": "MII PR MolGen Variante",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -168,7 +169,36 @@
       ]
     }
   ],
-  "description": "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.",
+  "description": "This profile allows a complete description of the variant found, using properties from a wide range of test methods.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden."
+          }
+        ]
+      }
+    ]
+  },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Constrain the FHIR Observation resource for the consistent exchange of genetic variants in the MII Core Data Set.",
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -968,7 +998,7 @@
             }
           ]
         },
-        "definition": "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4",
+        "definition": "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6",
         "_definition": {
           "extension": [
             {
@@ -980,7 +1010,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4"
+                  "valueString": "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6"
                 }
               ]
             }

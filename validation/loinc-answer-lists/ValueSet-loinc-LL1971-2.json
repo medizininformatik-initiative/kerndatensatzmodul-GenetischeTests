@@ -1,0 +1,83 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL1971-2",
+  "url": "http://loinc.org/vs/LL1971-2",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL1971_2",
+  "title": "LOINC Answer List LL1971-2: Variant Assess",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL1971-2 (Variant Assess). LOINC defines the list by the filter LIST = LL1971-2; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL1971-2, evaluated against LOINC 2.83."
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "concept": [
+          {
+            "code": "LA9633-4",
+            "display": "Present"
+          },
+          {
+            "code": "LA9634-2",
+            "display": "Absent"
+          },
+          {
+            "code": "LA18198-4",
+            "display": "No call"
+          },
+          {
+            "code": "LA11884-6",
+            "display": "Indeterminate"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:ef7632ee-1906-487a-a532-259a9dacc640",
+    "timestamp": "2026-12-18T12:00:05.378Z",
+    "total": 4,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA9633-4",
+        "display": "Present"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA9634-2",
+        "display": "Absent"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA18198-4",
+        "display": "No call"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA11884-6",
+        "display": "Indeterminate"
+      }
+    ]
+  }
+}

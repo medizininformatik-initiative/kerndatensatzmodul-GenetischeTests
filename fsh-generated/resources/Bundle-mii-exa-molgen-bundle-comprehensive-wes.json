@@ -104,6 +104,11 @@
       "resource": {
         "resourceType": "Specimen",
         "id": "mii-exa-molgen-specimen-blood-edta-bundle",
+        "meta": {
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"
+          ]
+        },
         "identifier": [
           {
             "system": "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids",
@@ -115,6 +120,18 @@
         },
         "container": [
           {
+            "capacity": {
+              "system": "http://unitsofmeasure.org",
+              "value": 10,
+              "code": "mL",
+              "unit": "milliliter"
+            },
+            "specimenQuantity": {
+              "system": "http://unitsofmeasure.org",
+              "value": 10,
+              "code": "mL",
+              "unit": "milliliter"
+            },
             "type": {
               "coding": [
                 {
@@ -123,30 +140,19 @@
                   "display": "Evacuated blood collection tube with clot activator"
                 }
               ]
-            },
-            "capacity": {
-              "value": 10,
-              "code": "mL",
-              "system": "http://unitsofmeasure.org",
-              "unit": "milliliter"
-            },
-            "specimenQuantity": {
-              "value": 10,
-              "code": "mL",
-              "system": "http://unitsofmeasure.org",
-              "unit": "milliliter"
             }
           }
         ],
         "type": {
           "coding": [
             {
-              "code": "119361006",
               "system": "http://snomed.info/sct",
-              "display": "Plasma specimen"
+              "code": "445295009",
+              "display": "Blood specimen with edetic acid (specimen)"
             }
           ]
         },
+        "status": "available",
         "subject": {
           "reference": "Patient/mii-exa-molgen-patient-wes"
         }
@@ -161,6 +167,11 @@
       "resource": {
         "resourceType": "Specimen",
         "id": "mii-exa-molgen-specimen-dna-library-bundle",
+        "meta": {
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"
+          ]
+        },
         "identifier": [
           {
             "system": "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids",
@@ -170,9 +181,9 @@
         "type": {
           "coding": [
             {
-              "code": "119342007",
               "system": "http://snomed.info/sct",
-              "display": "Saliva specimen"
+              "code": "258566005",
+              "display": "Deoxyribonucleic acid specimen"
             }
           ],
           "text": "DNA Library"
@@ -182,12 +193,25 @@
             "reference": "Specimen/mii-exa-molgen-specimen-blood-edta"
           }
         ],
+        "collection": {
+          "collectedDateTime": "2024-01-15T09:30:00+01:00"
+        },
         "processing": [
           {
+            "procedure": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "104166004",
+                  "display": "Nucleic acid molecular isolation or extraction method"
+                }
+              ]
+            },
             "description": "DNA extraction and library preparation using Agilent SureSelect",
             "timeDateTime": "2024-01-16T14:00:00+01:00"
           }
         ],
+        "status": "available",
         "subject": {
           "reference": "Patient/mii-exa-molgen-patient-wes"
         }
@@ -236,7 +260,7 @@
         },
         "name": "AgilentSureSelectV7",
         "title": "Agilent SureSelect Human All Exon V7 Kit Protocol",
-        "description": "Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome"
+        "description": "Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case."
       }
     },
     {
@@ -312,7 +336,7 @@
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study|2027.0.0"
           ]
         },
         "extension": [
@@ -361,7 +385,7 @@
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"
           ]
         },
         "extension": [
@@ -421,7 +445,7 @@
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"
           ]
         },
         "extension": [
@@ -481,7 +505,7 @@
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0"
           ]
         },
         "extension": [
@@ -523,7 +547,7 @@
         "id": "mii-exa-molgen-anforderung-wes-bundle",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"
           ]
         },
         "reasonCode": [
@@ -568,7 +592,7 @@
         "id": "mii-exa-molgen-variante-comprehensive-pathogenic-bundle",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0"
           ]
         },
         "category": [
@@ -688,7 +712,7 @@
         "id": "mii-exa-molgen-diagnostische-implikation-comprehensive-bundle",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0"
           ]
         },
         "category": [
@@ -793,7 +817,7 @@
         "id": "mii-exa-molgen-befundbericht-comprehensive-wes-bundle",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1",
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0",
             "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
           ]
         },

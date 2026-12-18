@@ -20,7 +20,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -142,7 +142,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -152,11 +152,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MolGen_Mikrosatelliteninstabilitaet",
   "title": "MII PR MolGen Mikrosatelliteninstabilität",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -168,7 +169,36 @@
       ]
     }
   ],
-  "description": "Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem CG STU3 MolecularBiomarker-Profil",
+  "description": "Microsatellite instability (MSI) is a condition of genetic hypermutability (a predisposition to mutation) that results from impaired DNA mismatch repair (MMR). The profile is based on the Molecular Biomarker profile of Clinical Genomics Reporting STU3.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem MolecularBiomarker-Profil von Clinical Genomics Reporting STU3."
+          }
+        ]
+      }
+    ]
+  },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Constrain the FHIR Observation resource for the exchange of microsatellite instability results in the MII Core Data Set.",
   "fhirVersion": "4.0.1",
   "mapping": [
     {

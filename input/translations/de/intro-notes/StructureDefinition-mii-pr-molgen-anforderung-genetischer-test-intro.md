@@ -4,13 +4,13 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.
 
 In der Anforderung können auch ein oder mehrere bekannte Symptome über das reasonReference Element als ['Phenotypic Features'](https://build.fhir.org/ig/HL7/phenomics-exchange-ig/branches/v0.1.0/StructureDefinition-PhenotypicFeature.html), die in GA4GH's Phenopackets IG profiliert sind, angegeben werden.
 
-#### Profil
+### Profil
 
 ---
 
@@ -39,7 +39,7 @@ Anforderung 1 - BRAF
  
 ---
 
-Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 
 ---
 
@@ -48,7 +48,7 @@ Anforderung 2 - NIPBL
  
 ---
 
-Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 
 ---
 
@@ -65,6 +65,6 @@ Beispiel der Anforderung für das Risk-Panel
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-anforderung-1`](ServiceRequest-mii-exa-molgen-anforderung-1.html) — Anforderung 1 - BRAF
-- [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.html) — Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+- [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.html) — Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 - [`mii-exa-molgen-anforderung-2`](ServiceRequest-mii-exa-molgen-anforderung-2.html) — Anforderung 2 - NIPBL
-- [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.html) — Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+- [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.html) — Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.

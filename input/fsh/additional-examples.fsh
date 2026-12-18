@@ -3,6 +3,8 @@
 Instance: mii-exa-molgen-patient
 InstanceOf: Patient
 Usage: #example
+Title: "Patient 1 (BRAF case)"
+Description: "Patient 1 (female, born 1968), the patient of the BRAF case: a colorectal adenocarcinoma with a BRAF variant. The WES and TSO500 examples, the biomarker examples and five family history examples also refer to this patient."
 * identifier[0].use = #usual
 * identifier[=].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].system = "https://www.medizininformatik-initiative.de/fhir/sid/patienten"
@@ -45,6 +47,8 @@ Usage: #example
 Instance: mii-exa-molgen-practitioner-lab
 InstanceOf: Practitioner
 Usage: #example
+Title: "Laboratory physician (shared by five cases)"
+Description: "Dr. Daniel Schmidt, the laboratory physician who performs the analyses and reports. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases."
 * active = true
 * name.use = #official
 * name.text = "Dr. Daniel Schmidt"
@@ -55,6 +59,8 @@ Usage: #example
 Instance: mii-exa-molgen-practitioner-physician
 InstanceOf: Practitioner
 Usage: #example
+Title: "Requesting physician (shared by five cases)"
+Description: "Dr. Linda Rubens, the treating physician who requests the genetic tests. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases."
 * active = true
 * name.use = #official
 * name.text = "Dr. Linda Rubens"
@@ -65,6 +71,8 @@ Usage: #example
 Instance: mii-exa-molgen-specimen-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
+Title: "Colon tissue specimen (BRAF case)"
+Description: "Tissue specimen from the colon of patient 1, collected on 2022-03-24. The material examined in the BRAF case."
 * type = $SCT#128159001 "Tissue specimen from colon (specimen)"
 * collection.collectedDateTime = "2022-03-24T12:44:00+01:00"
 * collection.bodySite = $SCT#71854001 "Colon structure (body structure)"
@@ -76,6 +84,8 @@ Usage: #example
 Instance: mii-exa-molgen-device-sequencer
 InstanceOf: Device
 Usage: #example
+Title: "Illumina MiSeq sequencer (BRAF and SRCC cases)"
+Description: "Sequencing device Illumina MiSeq. Part of the transaction bundles of the BRAF case and the SRCC case."
 * status = #active
 * manufacturer = "Illumina"
 * deviceName.name = "MiSeq"
@@ -84,6 +94,8 @@ Usage: #example
 Instance: mii-exa-molgen-specimen-2
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
+Title: "EDTA blood specimen (NIPBL case)"
+Description: "EDTA blood specimen of patient 2, collected on 2021-11-23. The material examined in the NIPBL case."
 * status = #available
 * type = $SCT#445295009 "Blood specimen with edetic acid (specimen)"
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -95,6 +107,8 @@ Usage: #example
 Instance: mii-exa-molgen-patient-2
 InstanceOf: Patient
 Usage: #example
+Title: "Patient 2 (NIPBL case)"
+Description: "Patient 2 (female, born 2021), the patient of the NIPBL case: molecular genetic diagnosis of a Cornelia de Lange syndrome. The SMO copy number variant examples also refer to this patient."
 * identifier[0].use = #usual
 * identifier[=].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].system = "https://www.charite.de/fhir/sid/patienten"
@@ -129,6 +143,8 @@ Usage: #example
 Instance: mii-exa-molgen-device-sequencer-2
 InstanceOf: Device
 Usage: #example
+Title: "Illumina NovaSeq 6000 sequencer (NIPBL case)"
+Description: "Sequencing device Illumina NovaSeq 6000. Part of the clinical transaction bundle of the NIPBL case."
 * status = #active
 * manufacturer = "Illumina"
 * deviceName.name = "NovaSeq 6000-Sequencer"
@@ -137,6 +153,8 @@ Usage: #example
 Instance: mii-exa-molgen-chargeitem-ebm-21
 InstanceOf: http://fhir.de/StructureDefinition/chargeitem-de-ebm
 Usage: #example
+Title: "Billing item EBM 11513: postnatal mutation search (NIPBL case)"
+Description: "Billing item of the NIPBL case under the German EBM fee schedule, code 11513: postnatal search for a constitutional genomic mutation."
 * status = #billable
 * code = $EBM#11513 "Postnatale Mutationssuche zum Nachweis oder Ausschluss einer krankheitsrelevanten oder krankheitsauslösenden konstitutionellen genomischen Mutation"
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -145,6 +163,8 @@ Usage: #example
 Instance: mii-exa-molgen-chargeitem-ebm-22
 InstanceOf: http://fhir.de/StructureDefinition/chargeitem-de-ebm
 Usage: #example
+Title: "Billing item EBM 11512: deletion and duplication analysis (NIPBL case)"
+Description: "Billing item of the NIPBL case under the German EBM fee schedule, code 11512: targeted detection or exclusion of large deletions and duplications."
 * status = #billable
 * code = $EBM#11512 "Gezielter Nachweis oder Ausschluss von krankheitsrelevanten oder krankheitsauslösenden großen Deletionen und/oder Duplikationen"
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -153,6 +173,8 @@ Usage: #example
 Instance: mii-exa-molgen-chargeitem-ebm-23
 InstanceOf: http://fhir.de/StructureDefinition/chargeitem-de-ebm
 Usage: #example
+Title: "Billing item EBM 11302: surcharge for complex genetic analyses (NIPBL case)"
+Description: "Billing item of the NIPBL case under the German EBM fee schedule, code 11302: surcharge for overheads and the scientific medical assessment of complex genetic analyses."
 * status = #billable
 * code = $EBM#11302 "Zuschlag für Gemeinkosten und die wissenschaftliche ärztliche Beurteilung und Befundung komplexer genetischer Analysen im individuellen klinischen Kontext bei seltenen Erkrankungen"
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -161,6 +183,8 @@ Usage: #example
 Instance: mii-exa-molgen-chargeitem-ebm-24
 InstanceOf: http://fhir.de/StructureDefinition/chargeitem-de-ebm
 Usage: #example
+Title: "Billing item EBM 11301: basic fee for in-vitro diagnostics (NIPBL case)"
+Description: "Billing item of the NIPBL case under the German EBM fee schedule, code 11301: basic fee for human genetic in-vitro diagnostics on a submitted specimen."
 * status = #billable
 * code = $EBM#11301 "Grundpauschale humangenetische in-vitro-Diagnostik bei Probeneinsendung"
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -169,6 +193,8 @@ Usage: #example
 Instance: mii-exa-befund-bundle-1-braf
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the BRAF case"
+Description: "Transaction bundle that submits the BRAF case in one request: report 1 with its request, patient 1, the colon tissue specimen, the BRAF variant, the genotype, the diagnostic and therapeutic implication, both recommended actions, the family history of the mother, tumor mutational burden, microsatellite instability, the sequencer and both practitioners."
 * type = #transaction
 * timestamp = "2022-07-14T12:11:00+01:00"
 * entry[0].fullUrl = "https://www.medizininformatik-initiative.de/fhir/mii-exa-molgen-befundbericht-1"
@@ -241,6 +267,8 @@ Usage: #example
 Instance: mii-exa-molgen-specimen-brca1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
+Title: "Breast tissue specimen (BRCA1 case)"
+Description: "Tissue specimen from the breast of patient 3, collected on 2022-11-01. The material examined in the BRCA1 case."
 * status = #available
 * type = $SCT#127457009 "Tissue specimen from breast (specimen)"
 * subject = Reference(mii-exa-molgen-patient-brca1)
@@ -252,6 +280,8 @@ Usage: #example
 Instance: mii-exa-molgen-patient-brca1
 InstanceOf: Patient
 Usage: #example
+Title: "Patient 3 (BRCA1 case)"
+Description: "Patient 3 (female, born 1973), the patient of the BRCA1 case: genetic testing because of a family history of breast and ovarian cancer."
 * identifier[0].use = #usual
 * identifier[=].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].system = "https://www.charite.de/fhir/sid/patienten"
@@ -284,6 +314,8 @@ Usage: #example
 Instance: mii-exa-molgen-device-sequencer-nextseq
 InstanceOf: Device
 Usage: #example
+Title: "Illumina NextSeq sequencer (BRCA1 case)"
+Description: "Sequencing device Illumina NextSeq. Part of the transaction bundle of the BRCA1 case."
 * status = #active
 * manufacturer = "Illumina"
 * deviceName.name = "NextSeq"
@@ -292,6 +324,8 @@ Usage: #example
 Instance: mii-exa-molgen-bundle-fam-his-breast-ovar-can
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the BRCA1 case"
+Description: "Transaction bundle that submits the BRCA1 case in one request: the report with its request, patient 3, the breast tissue specimen, the BRCA1 variant, the diagnostic implication, the recommended follow-up, the polygenic risk score, the sequencer and both practitioners."
 * type = #transaction
 * timestamp = "2022-11-04T13:47:00+01:00"
 * insert Bundle(mii-exa-molgen-patient-brca1, Patient)
@@ -327,6 +361,8 @@ Usage: #example
 Instance: mii-exa-molgen-bundle-befund-2-nipbl
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the NIPBL case, laboratory view"
+Description: "Transaction bundle that submits the NIPBL case as the laboratory holds it: report 2 with its request, patient 2, the blood specimen, the NIPBL variant, the diagnostic implication, the suspected diagnosis, four billing items and both practitioners."
 * type = #transaction
 * timestamp = "2022-11-21T14:44:00+01:00"
 * insert Bundle(mii-exa-molgen-patient-2, Patient)
@@ -352,6 +388,8 @@ Usage: #example
 Instance: mii-exa-molgen-bundle-befund-2-nipbl-condition-lab
 InstanceOf: Condition
 Usage: #example
+Title: "Suspected diagnosis Cornelia de Lange syndrome (NIPBL case, laboratory view)"
+Description: "Diagnosis of patient 2 in the laboratory view: ICD-10-GM Q87.1 with the diagnostic certainty suspected (V), and OMIM 122470. Referenced by report 2 and part of the laboratory transaction bundle of the NIPBL case."
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active
 * verificationStatus = http://terminology.hl7.org/CodeSystem/condition-ver-status#provisional
@@ -371,6 +409,8 @@ Usage: #example
 Instance: mii-exa-molgen-condition-nipbl-clinical
 InstanceOf: Condition
 Usage: #example
+Title: "Confirmed diagnosis Cornelia de Lange syndrome (NIPBL case, clinical view)"
+Description: "Diagnosis of patient 2 in the clinical view: ICD-10-GM Q87.1 with the diagnostic certainty confirmed (G), and OMIM 122470. Part of the clinical transaction bundle of the NIPBL case."
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active
 * verificationStatus = http://terminology.hl7.org/CodeSystem/condition-ver-status#confirmed
@@ -392,6 +432,8 @@ Usage: #example
 Instance: mii-exa-molgen-phenotypic-feature-1
 InstanceOf: Observation
 Usage: #example
+Title: "Phenotypic feature: long eyelashes (NIPBL case)"
+Description: "Clinical observation of patient 2 coded with the Human Phenotype Ontology: long eyelashes (HP:0000527), present. Part of the clinical transaction bundle of the NIPBL case."
 //* meta.profile = "https://github.com/phenopackets/core-ig/StructureDefinition/PhenotypicFeature"
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam
@@ -404,6 +446,8 @@ Usage: #example
 Instance: mii-exa-molgen-phenotypic-feature-2
 InstanceOf: Observation
 Usage: #example
+Title: "Phenotypic feature: small for gestational age (NIPBL case)"
+Description: "Clinical observation of patient 2 coded with the Human Phenotype Ontology: small for gestational age (HP:0001518), present. Part of the clinical transaction bundle of the NIPBL case."
 //* meta.profile = "https://github.com/phenopackets/core-ig/StructureDefinition/PhenotypicFeature"
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam
@@ -416,6 +460,8 @@ Usage: #example
 Instance: mii-exa-molgen-phenotypic-feature-3
 InstanceOf: Observation
 Usage: #example
+Title: "Phenotypic feature: microcephaly (NIPBL case)"
+Description: "Clinical observation of patient 2 coded with the Human Phenotype Ontology: microcephaly (HP:0000252), present. Part of the clinical transaction bundle of the NIPBL case."
 //* meta.profile = "https://github.com/phenopackets/core-ig/StructureDefinition/PhenotypicFeature"
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam
@@ -428,6 +474,8 @@ Usage: #example
 Instance: mii-exa-molgen-phenotypic-feature-4
 InstanceOf: Observation
 Usage: #example
+Title: "Phenotypic feature: muscular dystrophy (NIPBL case)"
+Description: "Clinical observation of patient 2 coded with the Human Phenotype Ontology: muscular dystrophy (HP:0003560), present. Part of the clinical transaction bundle of the NIPBL case."
 //* meta.profile = "https://github.com/phenopackets/core-ig/StructureDefinition/PhenotypicFeature"
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam
@@ -440,6 +488,8 @@ Usage: #example
 Instance: mii-exa-befund-bundle-befund-2-nipbl-clinical
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the NIPBL case, clinical view"
+Description: "Transaction bundle that submits the NIPBL case as the clinic holds it: the content of the laboratory view with the confirmed diagnosis instead of the suspected one, plus the four phenotypic features and the sequencer."
 * type = #transaction
 * timestamp = "2022-11-21T14:44:00+01:00"
 * insert Bundle(mii-exa-molgen-patient-2, Patient)
@@ -472,6 +522,8 @@ Usage: #example
 Instance: mii-exa-molgen-patient-srcc
 InstanceOf: Patient
 Usage: #example
+Title: "Patient 4 (SRCC case)"
+Description: "Patient 4 (male, born 1986), the patient of the SRCC case: a signet ring cell carcinoma of the stomach with a CTNNA1 variant."
 //* meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert"
 * identifier.use = #usual
 * identifier.type = http://terminology.hl7.org/CodeSystem/v3-ObservationValue#PSEUDED
@@ -488,6 +540,8 @@ Usage: #example
 Instance: mii-exa-molgen-specimen-srcc
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
+Title: "EDTA blood specimen 1 (SRCC case)"
+Description: "First EDTA blood specimen of patient 4 (identifier 00070024), collected on 2022-11-30. The specimen the request and the variant of the SRCC case refer to."
 * status = #available
 * type = $SCT#445295009 "Blood specimen with edetic acid (specimen)"
 * subject = Reference(mii-exa-molgen-patient-srcc)
@@ -499,6 +553,8 @@ Usage: #example
 Instance: mii-exa-molgen-specimen-srcc-2
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Usage: #example
+Title: "EDTA blood specimen 2 (SRCC case)"
+Description: "Second EDTA blood specimen of patient 4 (identifier 00070025), collected on 2022-11-30. Shows a report that is based on two specimens."
 * status = #available
 * type = $SCT#445295009 "Blood specimen with edetic acid (specimen)"
 * subject = Reference(mii-exa-molgen-patient-srcc)
@@ -510,6 +566,8 @@ Usage: #example
 Instance: mii-exa-molgen-anforderung-srcc
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
+Title: "Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case)"
+Description: "Request for a molecular genetic examination of the relevant genes because of a diffuse signet ring cell carcinoma of the stomach and a mother who died of breast cancer. The request that the report of the SRCC case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 * identifier.system = "https://www.charite.de/fhir/auftragsnummern"
 * identifier.value = "7B369EB0"
@@ -534,6 +592,8 @@ Usage: #example
 Instance: mii-exa-molgen-family-member-history-srcc
 InstanceOf: mii-pr-molgen-familienanamnese
 Usage: #example
+Title: "Family history: mother with breast cancer (SRCC case)"
+Description: "Family history of patient 4: the mother, who died of a malignant neoplasm of the breast. One of the reasons for the request of the SRCC case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)
 * status = #completed
 * patient = Reference(mii-exa-molgen-patient-srcc)
@@ -550,6 +610,8 @@ Usage: #example
 Instance: mii-exa-molgen-variante-srcc-ctnna1
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
+Title: "CTNNA1 variant c.1030del (SRCC case)"
+Description: "Variant NM_001903.5:c.1030del in the CTNNA1 gene, found in the blood of patient 4. The central finding of the SRCC case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-srcc)
@@ -576,6 +638,8 @@ Usage: #example
 Instance: mii-exa-molgen-diagnostische-implikation-srcc-ctnna1
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
+Title: "Diagnostic implication of the CTNNA1 variant (SRCC case)"
+Description: "Diagnostic implication derived from the CTNNA1 variant of the SRCC case. A result of the report of this case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -592,57 +656,57 @@ Usage: #example
 * component[conclusion-string].valueString = "Diese Variante wird nach den ACMG/AMP-Kriterien zusammenfasssend als pathogen bewertet entsprechend IARC Class 5."
 * component[clinical-significance].valueCodeableConcept = $LNC#LA6668-3 "Pathogenic"
 //* component[functional-effect].valueCodeableConcept = $SO#SO:0002054 "loss_of_function_variant"
-* component[predicted-phenotype].valueCodeableConcept.coding[0] = $SCT#716859000 "Hereditary diffuse carcinoma of stomach (disorder)"
+* component[predicted-phenotype].valueCodeableConcept.coding[0] = $SCT#716859000 "Hereditary diffuse carcinoma of stomach"
 /*
 Instance: mii-exa-molgen-untersuchte-region-srcc-apc
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:583, APC, NM_000038.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:583, APC, NM_000038.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-atm
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:795, ATM, NM_000051.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:795, ATM, NM_000051.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-brca1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1100, BRCA1, NM_007294.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1100, BRCA1, NM_007294.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-brca2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1101, BRCA2, NM_000059.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1101, BRCA2, NM_000059.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-cdh1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1748, CDH1, NM_004360.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:1748, CDH1, NM_004360.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-mlh1
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7127, MLH1, NM_000249.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7127, MLH1, NM_000249.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7325, MSH2, NM_000251.2)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7325, MSH2, NM_000251.3)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh3
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7326, MSH3, NM_002439.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7326, MSH3, NM_002439.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-msh6
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7329, MSH6, NM_000179.2)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7329, MSH6, NM_000179.3)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-mutyh
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7527, MUTYH, NM_001128425.1)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:7527, MUTYH, NM_001128425.2)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-nthl1
 InstanceOf: mii-pr-molgen-untersuchte-region
@@ -652,7 +716,7 @@ Usage: #example
 Instance: mii-exa-molgen-untersuchte-region-srcc-pms2
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9122, PMS2, NM_000535.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9122, PMS2, NM_000535.7)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-pold1
 InstanceOf: mii-pr-molgen-untersuchte-region
@@ -662,22 +726,22 @@ Usage: #example
 Instance: mii-exa-molgen-untersuchte-region-srcc-pole
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9177, POLE, NM_006231.3)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:9177, POLE, NM_006231.4)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-stk11
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11389, STK11, NM_000455.4)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11389, STK11, NM_000455.5)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-smad4
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:6770, SMAD4, NM_005359.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:6770, SMAD4, NM_005359.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-tp53
 InstanceOf: mii-pr-molgen-untersuchte-region
 Usage: #example
-* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11998, TP53, NM_000546.5)
+* insert Region(mii-exa-molgen-patient-srcc, mii-exa-molgen-specimen-srcc, mii-exa-molgen-device-sequencer, HGNC:11998, TP53, NM_000546.6)
 
 Instance: mii-exa-molgen-untersuchte-region-srcc-ctnna1
 InstanceOf: mii-pr-molgen-untersuchte-region
@@ -687,6 +751,8 @@ Usage: #example
 Instance: mii-exa-molgen-befundbericht-srcc
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
+Title: "Report: pathogenic CTNNA1 variant in gastric signet ring cell carcinoma (SRCC case)"
+Description: "Molecular genetic report on the detection of a pathogenic variant in the CTNNA1 gene. The central resource of the SRCC case; it is based on two blood specimens."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[supportingInfo].valueReference = Reference(mii-exa-molgen-family-member-history-srcc)
@@ -724,6 +790,8 @@ Usage: #example
 Instance: mii-exa-befund-bundle-befund-srcc
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the SRCC case"
+Description: "Transaction bundle that submits the SRCC case in one request: the report with its request, patient 4, both blood specimens, the CTNNA1 variant, the diagnostic implication, the sequencer and both practitioners."
 * type = #transaction
 * timestamp = "2022-12-16T10:09:00+01:00"
 * insert Bundle(mii-exa-molgen-patient-srcc, Patient)
@@ -759,6 +827,8 @@ Usage: #example
 Instance: mii-exa-molgen-patient-fgfr2-fusion
 InstanceOf: Patient
 Usage: #example
+Title: "Patient 5 (FGFR2 fusion case)"
+Description: "Patient 5 (female, born 1964), the patient of the FGFR2 fusion case: an intrahepatic bile duct carcinoma with an FGFR2 fusion."
 //* meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert"
 * identifier.use = #usual
 * identifier.type = http://terminology.hl7.org/CodeSystem/v3-ObservationValue#PSEUDED
@@ -774,6 +844,8 @@ Usage: #example
 Instance: mii-exa-molgen-anforderung-fgfr2-fusion
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
+Title: "Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case)"
+Description: "Request for testing for therapy-relevant genetic alterations in an intrahepatic bile duct carcinoma. The request that the report of the FGFR2 fusion case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 * identifier.system = "https://www.charite.de/fhir/auftragsnummern"
 * identifier.value = "PRK4QE59A"
@@ -794,8 +866,8 @@ Usage: #example
 Instance: mii-exa-molgen-variante-fgfr2-fusion
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "Variante FGFR2-DBP Fusion"
-Description: "Beispiel für genetische Variante FGFR2-DBP Fusion."
+Title: "FGFR2-DBP fusion (FGFR2 fusion case)"
+Description: "Gene fusion FGFR2-DBP, found in patient 5. The central finding of the FGFR2 fusion case and an example of a structural variant."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-fgfr2-fusion)
@@ -814,6 +886,8 @@ Description: "Beispiel für genetische Variante FGFR2-DBP Fusion."
 Instance: mii-exa-molgen-diagnostische-implikation-fgfr2-fusion
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
+Title: "Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case)"
+Description: "Diagnostic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"
 * status = #final
@@ -828,6 +902,8 @@ Usage: #example
 Instance: mii-exa-molgen-therapeutische-implikation-fgfr2-fusion
 InstanceOf: mii-pr-molgen-therapeutische-implikation
 Usage: #example
+Title: "Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)"
+Description: "Therapeutic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case and the reason for the medication recommendation."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/therapeutic-implication|3.0.0"
 * status = #final
@@ -851,6 +927,8 @@ Usage: #example
 Instance: mii-exa-molgen-medikationsempfehlung-fgfr2-fusion
 InstanceOf: mii-pr-molgen-medikationsempfehlung
 Usage: #example
+Title: "Medication recommendation: FGFR inhibitor (FGFR2 fusion case)"
+Description: "Medication recommendation of a highly selective FGFR inhibitor therapy, justified by the therapeutic implication of the FGFR2 fusion case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/medication-recommendation|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-fgfr2-fusion)
@@ -864,6 +942,8 @@ Usage: #example
 Instance: mii-exa-molgen-befundbericht-fgfr2-fusion
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
+Title: "Report: FGFR2 fusion in intrahepatic bile duct carcinoma (FGFR2 fusion case)"
+Description: "Molecular genetic report on the detection of an FGFR2 fusion, with the recommendation of an FGFR inhibitor therapy. The central resource of the FGFR2 fusion case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[recommended-action].valueReference = Reference(mii-exa-molgen-medikationsempfehlung-fgfr2-fusion)
@@ -881,6 +961,8 @@ Usage: #example
 Instance: mii-exa-befund-bundle-befund-fgfr2-fusion
 InstanceOf: Bundle
 Usage: #example
+Title: "Transaction bundle of the FGFR2 fusion case"
+Description: "Transaction bundle that submits the FGFR2 fusion case in one request: the report with its request, patient 5, the FGFR2-DBP fusion, the diagnostic and therapeutic implication, the medication recommendation and both practitioners."
 * type = #transaction
 * timestamp = "2022-12-16T13:47:00+01:00"
 * insert Bundle(mii-exa-molgen-patient-fgfr2-fusion, Patient)

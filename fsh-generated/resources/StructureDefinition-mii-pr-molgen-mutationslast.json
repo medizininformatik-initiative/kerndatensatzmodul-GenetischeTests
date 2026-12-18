@@ -20,7 +20,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -142,7 +142,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -152,11 +152,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MolGen_Mutationslast",
   "title": "MII PR MolGen Mutationslast",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -168,7 +169,36 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.",
+  "description": "This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen."
+          }
+        ]
+      }
+    ]
+  },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Constrain the FHIR Observation resource for the exchange of tumor mutational burden results in the MII Core Data Set.",
   "fhirVersion": "4.0.1",
   "mapping": [
     {

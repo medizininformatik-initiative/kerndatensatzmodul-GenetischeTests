@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_MolekulargenetischerBefundbericht
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report
 Id: mii-pr-molgen-molekulargenetischer-befundbericht
 Title: "MII PR MolGen Molekulargenetischer Befundbericht"
-Description: "Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden."
+Description: "The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis."
+* insert Translation(^description, de-DE, [[Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden.]])
+* ^purpose = "Constrain the FHIR DiagnosticReport resource for the consistent exchange of molecular genetic reports in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -193,8 +195,8 @@ Source: MII_PR_MolGen_MolekulargenetischerBefundbericht
 Instance: mii-exa-molgen-befundbericht-1
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom"
-Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorektalem Adenokarzniom."
+Title: "Report 1: BRAF-mutated colorectal adenocarcinoma (BRAF case)"
+Description: "Molecular genetic report on a BRAF-mutated colorectal adenocarcinoma. The central resource of the BRAF case: it references the request, the specimen, the variant, the genotype, the implications and the recommended actions."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -223,8 +225,8 @@ Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorek
 Instance: mii-exa-molgen-befundbericht-2
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang"
-Description: "Beispiel für molekulargenetischen Befund Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang."
+Title: "Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case)"
+Description: "Molecular genetic report with the diagnosis of a Cornelia de Lange syndrome with autosomal dominant inheritance. The central resource of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[workflow-relatedArtifact][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -246,7 +248,7 @@ Description: "Beispiel für molekulargenetischen Befund Molekulargenetische Diag
 * extension[coded-note][+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report-note"
 * extension[coded-note][=].valueAnnotation.extension[code].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/annotation-code"
 * extension[coded-note][=].valueAnnotation.extension[code].valueCodeableConcept = $SCT#116148004 "Molecular genetics procedure (procedure)"
-* extension[coded-note][=].valueAnnotation.text = "Gen-Panel zusammengestellt nach den aktuellen Empfehlungen des Deutschen Konsortiums für erblichen Brust- und Eierstockkrebs sowie der ClinGen Breast/Ovarian Cancer Working Group (Lee et al. 2019, PMID: 30504931). Nach DNA-Extraktion wurden alle kodierenden Exons der zu untersuchenden Gene einschließlich flankierender intronischer Regionen (mindestens von -3 bis +8) angereichert (Custom Panel V02, IDT) und auf einem Illumina NextSeq 500-, NextSeq 550- oder NovaSeq 6000-Sequencer sequenziert. Zur Verifizierung der DNA-Probe wurden 14 SNPs (Single Nucleotide Polymorphism) mittels kompetitiver allelspezifischer PCR unter Verwendung fluoreszenzmarkierter Primer amplifiziert (StepOnePlus System, ThermoFisher Scientific) und analysiert (StepOnePlus software für Genotyping Experiments) und die Ergebnisse mit den Daten der NGS-Analyse verglichen (megSAP). Der Abgleich der ermittelten DNA-Sequenz erfolgte mit den in den Gendatenbanken niedergelegten Sequenzen: BRCA1 - NCBI Reference Sequence NM_007294.2, BRCA2 - ensembl ENST00000380152, ATM - NCBI Reference Sequence NM_000051.3, BARD1 - ENST00000260947.4, BRIP1 - NCBI Reference Sequence NM_032043.2, CDH1 - ensembl ENST00000261769, CHEK2 - NCBI Reference Sequence NM_007194.3, PALB2 - ensembl ENST00000261584, PTEN -  NCBI Reference Sequence NM_000214.4, RAD51C - ensembl ENST00000337432, RAD51D - ensembl ENST00000345365,  STK11 -  ensembl ENST00000326873.7 und TP53 - ensembl ENST00000269305. Es wurden außerdem Varianten nachgewiesen, die nach heutigem Wissensstand als Normvarianten ohne pathologische Bedeutung zu werten sind."
+* extension[coded-note][=].valueAnnotation.text = "Gen-Panel zusammengestellt nach den aktuellen Empfehlungen des Deutschen Konsortiums für erblichen Brust- und Eierstockkrebs sowie der ClinGen Breast/Ovarian Cancer Working Group (Lee et al. 2019, PMID: 30504931). Nach DNA-Extraktion wurden alle kodierenden Exons der zu untersuchenden Gene einschließlich flankierender intronischer Regionen (mindestens von -3 bis +8) angereichert (Custom Panel V02, IDT) und auf einem Illumina NextSeq 500-, NextSeq 550- oder NovaSeq 6000-Sequencer sequenziert. Zur Verifizierung der DNA-Probe wurden 14 SNPs (Single Nucleotide Polymorphism) mittels kompetitiver allelspezifischer PCR unter Verwendung fluoreszenzmarkierter Primer amplifiziert (StepOnePlus System, ThermoFisher Scientific) und analysiert (StepOnePlus software für Genotyping Experiments) und die Ergebnisse mit den Daten der NGS-Analyse verglichen (megSAP). Der Abgleich der ermittelten DNA-Sequenz erfolgte mit den in den Gendatenbanken niedergelegten Sequenzen: BRCA1 - NCBI Reference Sequence NM_007294.4, BRCA2 - ensembl ENST00000380152, ATM - NCBI Reference Sequence NM_000051.4, BARD1 - ENST00000260947.4, BRIP1 - NCBI Reference Sequence NM_032043.3, CDH1 - ensembl ENST00000261769, CHEK2 - NCBI Reference Sequence NM_007194.4, PALB2 - ensembl ENST00000261584, PTEN -  NCBI Reference Sequence NM_000214.3, RAD51C - ensembl ENST00000337432, RAD51D - ensembl ENST00000345365,  STK11 -  ensembl ENST00000326873.7 und TP53 - ensembl ENST00000269305. Es wurden außerdem Varianten nachgewiesen, die nach heutigem Wissensstand als Normvarianten ohne pathologische Bedeutung zu werten sind."
 * extension[supporting-info][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo"
 * extension[supporting-info][=].valueReference = Reference(mii-exa-molgen-chargeitem-ebm-21)
 * extension[supporting-info][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo"
@@ -280,8 +282,8 @@ Description: "Beispiel für molekulargenetischen Befund Molekulargenetische Diag
 Instance: mii-exa-molgen-befundbericht-tumorboard-3
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund 3: Tumorboard Genfusion"
-Description: "Beispiel für molekulargenetischen Befund Tumorboard Genfusion."
+Title: "Report 3: tumor board report (BRAF case)"
+Description: "Molecular genetic report of the BRAF case for a molecular tumor board. It reuses the request, the specimen, the variant, the genotype, the implications and the recommended actions of the case and adds tumor mutational burden as a biomarker result and the family history of the mother as supporting information."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -303,14 +305,14 @@ Description: "Beispiel für molekulargenetischen Befund Tumorboard Genfusion."
 // result[region-studied] removed - use genomic-study extension instead
 * result[genotype] = Reference(mii-exa-molgen-genotyp-1)
 * result[biomarker] = Reference(mii-exa-molgen-mutationslast-1)
-* conclusion = "Nachweis der bekannten treibenden FGFR2-Fusion"
+* conclusion = "Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)"
 
 // 04 docx
 Instance: mii-exa-molgen-befundbericht-trurisk-panel
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Molekulargentischer Befund Familiäre Belastung für Brust- und Eierstockkrebs"
-Description: "Beispiel für molekulargenetischen Befund einer BRCA1 Variante bei Familiärer Belastung für Brust- und Eierstockkrebs."
+Title: "Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case)"
+Description: "Molecular genetic report on a BRCA1 variant in a patient with a family history of breast and ovarian cancer. The central resource of the BRCA1 case; it also references the recommended follow-up and the polygenic risk score."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[workflow-relatedArtifact][+].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"

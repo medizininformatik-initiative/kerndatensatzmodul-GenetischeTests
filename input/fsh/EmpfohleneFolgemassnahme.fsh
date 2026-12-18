@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_EmpfohleneFolgemassnahme
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/followup-recommendation
 Id: mii-pr-molgen-empfohlene-folgemassnahme
 Title: "MII PR MolGen Empfohlene Folgemaßnahme"
-Description: "Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen."
+Description: "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings."
+* insert Translation(^description, de-DE, [[Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen.]])
+* ^purpose = "Constrain the FHIR Task resource for the exchange of follow-up actions recommended in a molecular genetic report in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -64,8 +66,8 @@ Source: MII_PR_MolGen_EmpfohleneFolgemassnahme
 Instance: mii-exa-molgen-folgemassnahme-1
 InstanceOf: mii-pr-molgen-empfohlene-folgemassnahme
 Usage: #example
-Title: "BRAF Empfohlene Folgemaßnahme"
-Description: "Beispiel für empfohlene Folgemaßnahme abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS."
+Title: "Recommended follow-up for the BRAF variant (BRAF case)"
+Description: "Follow-up action recommended on the basis of the BRAF variant. Report 1 of the BRAF case references it as a recommended action."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/followup-recommendation|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-1)
@@ -79,8 +81,8 @@ Description: "Beispiel für empfohlene Folgemaßnahme abgeleitet von genetischer
 Instance: mii-exa-molgen-folgemassnahme-brca1
 InstanceOf: mii-pr-molgen-empfohlene-folgemassnahme
 Usage: #example
-Title: "Empfohlene Folgemaßnahme bei BRCA1 Variante"
-Description: "Beispiel für empfohlene Folgemaßnahme abgeleitet von genetischer Variante im BRCA1 Gen an Hand von NGS."
+Title: "Recommended follow-up for the BRCA1 variant (BRCA1 case)"
+Description: "Follow-up action recommended on the basis of the BRCA1 variant. Part of the transaction bundle of the BRCA1 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/followup-recommendation|3.0.0"
 * basedOn = Reference(mii-exa-molgen-anforderung-trurisk-panel)

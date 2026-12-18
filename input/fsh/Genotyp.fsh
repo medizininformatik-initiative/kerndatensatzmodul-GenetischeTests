@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_Genotyp
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype
 Id: mii-pr-molgen-genotyp
 Title: "MII PR MolGen Genotyp"
-Description: "Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen."
+Description: "This profile describes the determination of a specific genotype on the basis of one or more variants or haplotypes."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of genotypes in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -106,8 +108,8 @@ Source: MII_PR_MolGen_Genotyp
 Instance: mii-exa-molgen-genotyp-1
 InstanceOf: mii-pr-molgen-genotyp
 Usage: #example
-Title: "Genotyp BRAF"
-Description: "Beispiel für Genotyp BRAF Gen."
+Title: "BRAF genotype (BRAF case)"
+Description: "Genotype of the BRAF gene, derived from the BRAF variant of the BRAF case. A result of report 1."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"
 * status = #final
@@ -128,8 +130,8 @@ Description: "Beispiel für Genotyp BRAF Gen."
 Instance: mii-exa-molgen-genotyp-2
 InstanceOf: mii-pr-molgen-genotyp
 Usage: #example
-Title: "Genotyp NIPBL"
-Description: "Beispiel für Genotyp NIPBL Gen."
+Title: "NIPBL genotype (NIPBL case)"
+Description: "Genotype of the NIPBL gene, derived from the NIPBL variant of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"
 * status = #final
@@ -150,8 +152,8 @@ Description: "Beispiel für Genotyp NIPBL Gen."
 Instance: mii-exa-molgen-genotyp-brca1
 InstanceOf: mii-pr-molgen-genotyp
 Usage: #example
-Title: "Genotyp BRCA1"
-Description: "Beispiel für Genotyp BRCA1 Gen."
+Title: "BRCA1 genotype (BRCA1 case)"
+Description: "Genotype of the BRCA1 gene, derived from the BRCA1 variant of the BRCA1 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genotype|3.0.0"
 * status = #final

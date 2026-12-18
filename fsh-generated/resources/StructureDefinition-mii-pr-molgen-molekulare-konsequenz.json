@@ -20,7 +20,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -58,7 +58,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -152,11 +152,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MolGen_MolekulareKonsequenz",
   "title": "MII PR MolGen Molekulare Konsequenz",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -168,7 +169,36 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene.",
+  "description": "This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene."
+          }
+        ]
+      }
+    ]
+  },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Constrain the FHIR Observation resource for the exchange of the molecular consequence of a genetic variant in the MII Core Data Set.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

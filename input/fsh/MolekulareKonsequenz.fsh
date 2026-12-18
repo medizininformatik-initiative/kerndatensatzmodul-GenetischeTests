@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_MolekulareKonsequenz
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence
 Id: mii-pr-molgen-molekulare-konsequenz
 Title: "MII PR MolGen Molekulare Konsequenz"
-Description: "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene."
+Description: "This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of the molecular consequence of a genetic variant in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -103,8 +105,8 @@ Source: MII_PR_MolGen_MolekulareKonsequenz
 Instance: mii-exa-molgen-molekulare-konsequenz-1
 InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
-Title: "BRAF Variante Molekulare Konsequenz"
-Description: "Beispiel für molekulare Konsequenz abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS."
+Title: "Molecular consequence of the BRAF variant (BRAF case)"
+Description: "Molecular consequence derived from the BRAF variant of the BRAF case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * status = #final
@@ -120,8 +122,8 @@ Description: "Beispiel für molekulare Konsequenz abgeleitet von genetischer Var
 Instance: mii-exa-molgen-molekulare-konsequenz-2
 InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
-Title: "NIPBL Variante Molekulare Konsequenz"
-Description: "Beispiel für molekulare Konsequenz abgeleitet von genetischer Variante im NIPBL Gen an Hand von WGS."
+Title: "Molecular consequence of the NIPBL variant (NIPBL case)"
+Description: "Molecular consequence derived from the NIPBL variant of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -149,8 +151,8 @@ Description: "Beispiel für molekulare Konsequenz abgeleitet von genetischer Var
 Instance: mii-exa-molgen-molekulare-konsequenz-cnv-4
 InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
-Title: "CNV SMO Molekulare Konsequenz"
-Description: "Beispiel für molekulare Konsequenz abgeleitet von Copy Number Variante im SMO Gen."
+Title: "Molecular consequence of the SMO copy number variant (standalone, patient 2)"
+Description: "Molecular consequence derived from the SMO copy number variant. Belongs to the standalone CNV example."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
@@ -176,8 +178,8 @@ Description: "Beispiel für molekulare Konsequenz abgeleitet von Copy Number Var
 Instance: mii-exa-molgen-molekulare-konsequenz-brca1
 InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
-Title: "Molekulare Konsequenz BRCA1 Variante"
-Description: "Beispiel für molekulare Konsequenz abgeleitet von SNP im BRCA1."
+Title: "Molecular consequence of the BRCA1 variant (BRCA1 case)"
+Description: "Molecular consequence derived from the BRCA1 variant of the BRCA1 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"

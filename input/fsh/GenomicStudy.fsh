@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_GenomicStudy
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study
 Id: mii-pr-molgen-genomic-study
 Title: "MII PR MolGen Genomic Study"
-Description: "Genomic Study ist ein Profil, dass die Durchführung von übergeorndenten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden dann als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profils aus dem Genomics Reporting IG abgeleitet ."
+Description: "Genomic Study is a profile that describes the performance of an overarching molecular genetic investigation (study). The individual assays are represented as GenomicStudyAnalysis. It is derived from the GenomicStudy profile of the Genomics Reporting IG."
+* insert Translation(^description, de-DE, [[Genomic Study ist ein Profil, das die Durchführung von übergeordneten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profil aus dem Genomics Reporting IG abgeleitet.]])
+* ^purpose = "Constrain the FHIR Procedure resource for the documentation of a genomic study that groups the analyses behind a molecular genetic report in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -60,8 +62,8 @@ Source: MII_PR_MolGen_GenomicStudy
 
 Instance: mii-exa-molgen-genomic-study-1
 InstanceOf: mii-pr-molgen-genomic-study
-Title: "Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom"
-Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorektalem Adenokarzniom."
+Title: "Genomic study of the colorectal adenocarcinoma (BRAF case)"
+Description: "Genomic study behind report 1 of the BRAF case: the molecular genetic investigation of the colorectal adenocarcinoma of patient 1. Its analysis is the genomic study analysis of the BRAF region."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -70,8 +72,8 @@ Description: "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorek
 
 Instance: mii-exa-molgen-genomic-study-analysis-braf
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "Genomic Study Analysis BRAF"
-Description: "Analyse der BRAF Region mittels NGS"
+Title: "Genomic study analysis of the BRAF region (BRAF case)"
+Description: "NGS analysis of the BRAF region. The analysis that belongs to the genomic study of the BRAF case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -90,8 +92,8 @@ Description: "Analyse der BRAF Region mittels NGS"
 
 Instance: mii-exa-molgen-genomic-study-trurisk-panel
 InstanceOf: mii-pr-molgen-genomic-study
-Title: "Genomic Study TruRisk Panel v3"
-Description: "Genomische Studie für TruRisk Panel v3"
+Title: "Genomic study with the TruRisk panel v3 (BRCA1 case)"
+Description: "Genomic study with the TruRisk panel v3 for hereditary breast and ovarian cancer. The investigation behind the report of the BRCA1 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-brca1)
@@ -100,8 +102,8 @@ Description: "Genomische Studie für TruRisk Panel v3"
 
 Instance: mii-exa-molgen-genomic-study-analysis-trurisk-panel
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "Genomic Study Analysis TruRisk Panel v3"
-Description: "NGS-Analyse des TruRisk Panel v3 für erblichen Brust- und Eierstockkrebs"
+Title: "Genomic study analysis of the TruRisk panel v3 (BRCA1 case)"
+Description: "NGS analysis of the TruRisk panel v3 for hereditary breast and ovarian cancer. The analysis that belongs to the genomic study of the BRCA1 case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-brca1)
@@ -150,8 +152,8 @@ Description: "NGS-Analyse des TruRisk Panel v3 für erblichen Brust- und Eiersto
 
 Instance: mii-exa-molgen-genomic-study-cornelia-de-lange
 InstanceOf: mii-pr-molgen-genomic-study
-Title: "Genomic Study Cornelia de Lange Panel"
-Description: "Genomische Studie für Cornelia de Lange-Syndrom Panel"
+Title: "Genomic study with the Cornelia de Lange panel (NIPBL case)"
+Description: "Genomic study for the Cornelia de Lange syndrome panel of patient 2. The investigation behind report 2 of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -160,8 +162,8 @@ Description: "Genomische Studie für Cornelia de Lange-Syndrom Panel"
 
 Instance: mii-exa-molgen-genomic-study-analysis-cornelia-de-lange
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "Genomic Study Analysis Cornelia de Lange Panel"
-Description: "NGS-Analyse des Cornelia de Lange-Syndrom Panels"
+Title: "Genomic study analysis of the Cornelia de Lange panel (NIPBL case)"
+Description: "NGS analysis of the Cornelia de Lange syndrome panel. The analysis that belongs to the genomic study of the NIPBL case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-2)
@@ -192,7 +194,9 @@ Profile: MII_PR_MolGen_GenomicStudyAnalysis
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis
 Id: mii-pr-molgen-genomic-study-analysis
 Title: "MII PR MolGen Genomic Study Analysis"
-Description: "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden."
+Description: "Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings."
+* insert Translation(^description, de-DE, [[Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden.]])
+* ^purpose = "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

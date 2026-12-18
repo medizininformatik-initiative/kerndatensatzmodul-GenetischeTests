@@ -213,7 +213,7 @@ RuleSet: CRMIKnowledgeCapabilitiesValueSet
 // Nachportiert aus kerndatensatzmodul-onkologie (input/fsh/rulesets/crmi.fsh,
 // Stand 2027.0.0-ballot.1): vier Bausteine, die der basis-Port noch nicht
 // hatte, plus die MolGen-Komposite, die sie an den Callsites buendeln.
-// Callsite-Werte laut Port-Header dieser Datei: approvalDate 2026-09-15 (User 2026-09-09; der Port-Header nannte 2026-01-02),
+// Callsite-Werte laut Port-Header dieser Datei: approvalDate 2026-12-18 (formale Freigabe von 2027.0.0; zum Ballot stand hier 2026-09-15),
 // Topic C17457 (NCI Thesaurus).
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -230,7 +230,7 @@ RuleSet: CRMIMetaLicenseAndSource
 // zentralen Version-RuleSet; Lektion aus dem Onko-Modul, wo es beim Sprung auf
 // die Ballot-Linie vergessen wurde).
 * ^meta.extension[=].extension[+].url = "version"
-* ^meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* ^meta.extension[=].extension[=].valueString = "2027.0.0"
 * ^meta.extension[=].extension[+].url = "uri"
 * ^meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"
 
@@ -245,7 +245,7 @@ RuleSet: CRMIMetaLicenseAndSourceInstance
 // ('Extension.url must be an absolute URL'). Versionsliteral: beim
 // Release-Bump mitziehen.
 * meta.extension[=].extension[+].url = "version"
-* meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* meta.extension[=].extension[=].valueString = "2027.0.0"
 * meta.extension[=].extension[+].url = "uri"
 * meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"
 
@@ -269,13 +269,14 @@ RuleSet: MolGenCRMIProfile
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageProfile
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C17457)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
 * insert CRMIVersionAlgorithm
 * insert CRMIEffectivePeriod(2027)
 * ^experimental = false
+* ^jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 
 RuleSet: MolGenCRMIExtension
 * insert CRMIShareableStructureDefinition
@@ -283,13 +284,14 @@ RuleSet: MolGenCRMIExtension
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageExtension
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C17457)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
 * insert CRMIVersionAlgorithm
 * insert CRMIEffectivePeriod(2027)
 * ^experimental = false
+* ^jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 
 RuleSet: MolGenCRMILogicalModel
 * insert CRMIShareableStructureDefinition
@@ -297,27 +299,30 @@ RuleSet: MolGenCRMILogicalModel
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageLogicalModel
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C17457)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
 * insert CRMIVersionAlgorithm
 * insert CRMIEffectivePeriod(2027)
 * ^experimental = false
+* ^jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 
 RuleSet: MolGenCRMIValueSet
 * insert CRMIShareableValueSet
 * insert CRMIPublishableValueSet
 * insert CRMIComputableValueSet
 * insert CRMIKnowledgeCapabilitiesValueSet
+* insert MolGenSnomedCopyright
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C17457)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
 * insert CRMIVersionAlgorithm
 * insert CRMIEffectivePeriod(2027)
 * ^experimental = false
+* ^jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 
 RuleSet: MolGenCRMICapabilityStatement
 * insert CRMIShareableCapabilityStatement
@@ -325,9 +330,14 @@ RuleSet: MolGenCRMICapabilityStatement
 * insert CRMIKnowledgeCapabilitiesCapabilityStatement
 * insert CRMIArtifactUsageCapabilityStatement
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-15)
+* insert CRMIApprovalDateInstance(2026-12-18)
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C17457)
 * insert CRMIArtifactContributorsInstance
+* insert CRMIMetaLicenseAndSourceInstance
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm"
+* extension[=].valueCoding = http://hl7.org/fhir/version-algorithm#semver "SemVer"
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
+* extension[=].valuePeriod.start = "2027"
 
 // SearchParameter: Konformitaetsressource als FSH-Instanz, daher Instance-
 // Pfade. crmi-publishablesearchparameter verlangt die artifact-title-
@@ -342,12 +352,13 @@ RuleSet: MolGenCRMISearchParameter(title)
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
 * extension[=].valueCode = #publishable
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-15)
+* insert CRMIApprovalDateInstance(2026-12-18)
 * insert CRMIArtifactContributorsInstance
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-title"
 * extension[=].valueString = "{title}"
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm"
 * extension[=].valueCoding = http://hl7.org/fhir/version-algorithm#semver "SemVer"
+* jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 
 // ── Kind-Variante fuer Profile mit LOKALEM CRMI-tragendem Parent ─────────────
 // (Mikrosatelliteninstabilitaet, Mutationslast — Parent MolekularerBiomarker).
@@ -363,6 +374,15 @@ RuleSet: MolGenCRMIProfileChild
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIMetaLicenseAndSource
-* ^extension[http://hl7.org/fhir/StructureDefinition/resource-approvalDate].valueDate = "2026-09-15"
+* ^extension[http://hl7.org/fhir/StructureDefinition/resource-approvalDate].valueDate = "2026-12-18"
 * ^extension[http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod].valuePeriod.start = "2027"
 * ^experimental = false
+* ^jurisdiction = urn:iso:std:iso:3166#DE "Germany"
+
+// ── Wie kerndatensatz-basis 2027.0.0: jurisdiction, purpose, copyright ───────
+// Basis traegt an jedem Artefakt jurisdiction (DE) und einen purpose, an
+// SNOMED-CT-ValueSets zusaetzlich den SNOMED-Copyright-Text. jurisdiction
+// steckt in den Kompositen oben, der purpose ist je Artefakt verschieden und
+// steht an der Callsite, der Copyright-Text hier.
+RuleSet: MolGenSnomedCopyright
+* ^copyright = "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license."

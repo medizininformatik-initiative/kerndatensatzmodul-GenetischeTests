@@ -3,8 +3,8 @@
 Instance: mii-exa-molgen-device-illumina-novaseq
 InstanceOf: Device
 Usage: #example
-Title: "Illumina NovaSeq 6000 Sequencer"
-Description: "Beispiel für Sequenziergerät"
+Title: "Illumina NovaSeq 6000 sequencer (WES and TSO500 cases)"
+Description: "Sequencing device Illumina NovaSeq 6000 with its technical details. Used by the sequencing analyses of the WES case and the TSO500 case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/lab-devices"
 * identifier.value = "NOVASEQ-6000-SN12345"
 * manufacturer = "Illumina Inc."
@@ -18,8 +18,8 @@ Description: "Beispiel für Sequenziergerät"
 Instance: mii-exa-molgen-device-thermofisher-ionchef
 InstanceOf: Device
 Usage: #example
-Title: "Ion Chef System"
-Description: "Library Preparation System"
+Title: "Ion Chef library preparation system (WES case)"
+Description: "Library preparation system Ion Chef. The device of the library preparation analysis of the WES case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/lab-devices"
 * identifier.value = "IONCHEF-IC12345"
 * manufacturer = "Thermo Fisher Scientific"
@@ -32,8 +32,8 @@ Description: "Library Preparation System"
 
 Instance: mii-exa-molgen-genomic-study-comprehensive-wes
 InstanceOf: mii-pr-molgen-genomic-study
-Title: "Comprehensive Whole Exome Sequencing Study"
-Description: "Vollständiges Exom-Sequenzierung Beispiel mit detaillierten technischen Angaben"
+Title: "Genomic study: whole exome sequencing (WES case)"
+Description: "Genomic study of the WES case with full technical documentation. It groups three analyses: library preparation, sequencing and bioinformatics."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -46,8 +46,8 @@ Description: "Vollständiges Exom-Sequenzierung Beispiel mit detaillierten techn
 
 Instance: mii-exa-molgen-genomic-study-analysis-wes-library-prep
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "WES Library Preparation Analysis"
-Description: "Library Preparation für Whole Exome Sequencing"
+Title: "Genomic study analysis: library preparation (WES case)"
+Description: "Library preparation for whole exome sequencing. The first of the three analyses of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -62,8 +62,8 @@ Description: "Library Preparation für Whole Exome Sequencing"
 
 Instance: mii-exa-molgen-genomic-study-analysis-wes-sequencing
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "WES Sequencing Analysis"
-Description: "Sequenzierung für Whole Exome Sequencing mit detaillierten Metriken"
+Title: "Genomic study analysis: sequencing (WES case)"
+Description: "Sequencing for whole exome sequencing, with detailed run metrics. The second of the three analyses of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -88,8 +88,8 @@ Description: "Sequenzierung für Whole Exome Sequencing mit detaillierten Metrik
 
 Instance: mii-exa-molgen-genomic-study-analysis-wes-bioinformatics
 InstanceOf: mii-pr-molgen-genomic-study-analysis
-Title: "WES Bioinformatics Analysis"
-Description: "Bioinformatische Auswertung für Whole Exome Sequencing"
+Title: "Genomic study analysis: bioinformatics (WES case)"
+Description: "Bioinformatic evaluation of the whole exome sequencing data. The third of the three analyses of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
@@ -110,8 +110,8 @@ Description: "Bioinformatische Auswertung für Whole Exome Sequencing"
 Instance: mii-exa-molgen-specimen-blood-edta
 InstanceOf: Specimen
 Usage: #example
-Title: "EDTA Blood Sample"
-Description: "EDTA-Blutprobe für DNA-Extraktion"
+Title: "EDTA blood specimen (WES case)"
+Description: "EDTA blood specimen for DNA extraction. The starting material of the WES case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"
 * identifier.value = "EDTA-2024-001"
 * type = $SCT#119361006 "Plasma specimen"
@@ -124,8 +124,8 @@ Description: "EDTA-Blutprobe für DNA-Extraktion"
 Instance: mii-exa-molgen-specimen-dna-library
 InstanceOf: Specimen
 Usage: #example
-Title: "DNA Library"
-Description: "Prepared DNA library for sequencing"
+Title: "DNA library (WES case)"
+Description: "DNA library prepared for sequencing from the blood specimen of the WES case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids"
 * identifier.value = "LIB-2024-001"
 * type = $SCT#119342007 "Saliva specimen"
@@ -138,13 +138,13 @@ Description: "Prepared DNA library for sequencing"
 Instance: mii-exa-molgen-protocol-agilent-sureselect
 InstanceOf: PlanDefinition
 Usage: #example
-Title: "Agilent SureSelect Human All Exon V7 Protocol"
-Description: "Protokoll für Exom-Anreicherung"
+Title: "Agilent SureSelect Human All Exon V7 protocol (WES case)"
+Description: "Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case."
 * status = #active
 * type = http://terminology.hl7.org/CodeSystem/plan-definition-type#protocol "Protocol"
 * name = "AgilentSureSelectV7"
 * title = "Agilent SureSelect Human All Exon V7 Kit Protocol"
-* description = "Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome"
+* description = "Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case."
 * action[+].title = "DNA Fragmentation"
 * action[=].description = "Fragment genomic DNA to 150-200bp using Covaris"
 * action[+].title = "Library Preparation"
@@ -159,8 +159,8 @@ Description: "Protokoll für Exom-Anreicherung"
 Instance: mii-exa-molgen-documentreference-bed-file
 InstanceOf: DocumentReference
 Usage: #example
-Title: "BED File for Target Regions"
-Description: "BED-Datei mit den Zielregionen des Exom-Kits"
+Title: "BED file with the target regions (WES case)"
+Description: "BED file with the target regions of the exome kit used in the WES case."
 * status = #current
 * type.text = "BED file - Agilent SureSelect V7 target regions"
 * subject = Reference(mii-exa-molgen-patient)
@@ -172,8 +172,8 @@ Description: "BED-Datei mit den Zielregionen des Exom-Kits"
 Instance: mii-exa-molgen-practitioner-ordering
 InstanceOf: Practitioner
 Usage: #example
-Title: "Ordering Practitioner"
-Description: "Anfordernder Arzt"
+Title: "Ordering physician (WES case)"
+Description: "The physician who orders the whole exome sequencing of the WES case."
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids"
 * identifier.value = "54321"
 * name.family = "Müller"
@@ -183,8 +183,8 @@ Description: "Anfordernder Arzt"
 Instance: mii-exa-molgen-documentreference-fastq
 InstanceOf: DocumentReference
 Usage: #example
-Title: "FASTQ Sequencing Files"
-Description: "Raw sequencing data files"
+Title: "FASTQ sequencing files (WES case)"
+Description: "Raw sequencing data files of the WES case in FASTQ format."
 * status = #current
 * type.text = "FASTQ files - paired-end sequencing data"
 * subject = Reference(mii-exa-molgen-patient)
@@ -198,8 +198,8 @@ Description: "Raw sequencing data files"
 Instance: mii-exa-molgen-befundbericht-comprehensive-wes
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Comprehensive WES Report with Full Technical Documentation"
-Description: "Beispiel für einen vollständigen WES-Bericht mit detaillierten technischen Angaben"
+Title: "Report: whole exome sequencing with full technical documentation (WES case)"
+Description: "Molecular genetic report of the WES case with detailed technical information. The central resource of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -229,7 +229,8 @@ Description: "Beispiel für einen vollständigen WES-Bericht mit detaillierten t
 Instance: mii-exa-molgen-anforderung-wes
 InstanceOf: mii-pr-molgen-anforderung-genetischer-test
 Usage: #example
-Title: "Anforderung Whole Exome Sequencing"
+Title: "Request for whole exome sequencing (WES case)"
+Description: "Request for whole exome sequencing because of an unexplained developmental delay with dysmorphic features. The request that the report of the WES case answers."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test)
 * status = #completed
 * intent = #order
@@ -243,7 +244,8 @@ Title: "Anforderung Whole Exome Sequencing"
 Instance: mii-exa-molgen-variante-comprehensive-pathogenic
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "KMT2A Pathogenic Variant from WES"
+Title: "KMT2A variant c.3463C>T (WES case)"
+Description: "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * status = #final
 * category[labCategory] = $ObsCat#laboratory "Laboratory"
@@ -265,7 +267,8 @@ Title: "KMT2A Pathogenic Variant from WES"
 Instance: mii-exa-molgen-diagnostische-implikation-comprehensive
 InstanceOf: mii-pr-molgen-diagnostische-implikation
 Usage: #example
-Title: "Diagnostic Implication for KMT2A Variant"
+Title: "Diagnostic implication of the KMT2A variant (WES case)"
+Description: "Diagnostic implication derived from the KMT2A variant of the WES case: clinical significance pathogenic, with the level of evidence."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)
 * status = #final
 * category[labCategory] = $ObsCat#laboratory "Laboratory"
@@ -283,8 +286,8 @@ Title: "Diagnostic Implication for KMT2A Variant"
 Instance: mii-exa-molgen-media-coverage-plot
 InstanceOf: Media
 Usage: #example
-Title: "Coverage Plot"
-Description: "Graphical representation of sequencing coverage"
+Title: "Coverage plot (WES case)"
+Description: "Graphical representation of the sequencing coverage achieved in the WES case."
 * status = #completed
 * type = http://terminology.hl7.org/CodeSystem/media-type#image "Image"
 * subject = Reference(mii-exa-molgen-patient)

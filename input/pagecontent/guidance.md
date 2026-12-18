@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/guidance.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Source: kerndatensatz-basis input/pagecontent/guidance.md (MII module page set).
      "Guidance" overview page. The sub-page structure follows kerndatensatz-basis.
@@ -56,10 +55,6 @@ of:
 * DNA fusions, in a limited form
 * processing steps (bioinformatics pipeline including the databases and software used) — previously out of scope, but made possible by the update to STU3 via GenomicStudy / GenomicStudyAnalysis
 
-<!-- TODO:REVIEW In the source page the following conceptual paragraphs follow
-     directly after the in-scope list, without a heading of their own. The
-     source order has been kept; they may belong in a separate section before
-     "Scope". -->
 
 A **genetic finding** comprises the presentation of information about the
 genetic characteristics of a human specimen. In humans, the specimen may come
@@ -275,7 +270,7 @@ use cases of the module:
 
 - **Question**: Predictive testing for BRCA1/2 mutations
 - **Method**: TruRisk panel (BRCA1, BRCA2, further genes)
-- **Result**: Pathogenic BRCA1 variant c.5266dupC
+- **Result**: Pathogenic BRCA1 variant c.5266dup
 - **Implication**: Increased cancer risk, intensified surveillance, prophylactic options, cascade screening
 - **Example**: `mii-exa-molgen-befundbericht-trurisk-panel`
 

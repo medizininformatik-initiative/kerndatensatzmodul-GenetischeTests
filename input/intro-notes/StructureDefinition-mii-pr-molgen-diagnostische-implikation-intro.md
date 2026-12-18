@@ -1,15 +1,13 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-diagnostische-implikation-intro.md - reviewed at Gate C -->
 <!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/DiagnostischeImplikation-Observation.page.md
      (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
      Simplifier directives are resolved according to references/fql-crosswalk.md. -->
 
 ---
 
-#### Description
+### Description
 
 Observation profile that states a relationship between one or more genotypes/haplotypes/variants and evidence for or against a particular disease, condition or tumour diagnosis.
 
-<!-- TODO:REVIEW unresolved FQL metadata block below (url/status/version). references/fql-crosswalk.md says to drop such a block, because the publisher generates that header itself. Carried over verbatim because this task translates only; the same block stands in the German file. The select labels stay German ("Basis") since they sit inside a code block. -->
 
 ---
 
@@ -17,7 +15,7 @@ The profile is derived from the profile [Diagnostic Implication](http://hl7.org/
 
 ---
 
-#### Profile
+### Profile
 
 ---
 

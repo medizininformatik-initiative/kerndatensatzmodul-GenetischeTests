@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/implementer-guidance.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
 <!-- Source: kerndatensatz-basis input/pagecontent/implementer-guidance.md.
      German mirror: input/translations/de/pagecontent/implementer-guidance.md. -->
@@ -8,11 +7,6 @@
 
 Technical guidance for DIC implementers on implementing the profiles of the **Molekulargenetischer Befundbericht** module (ETL from primary systems, FHIR API, validation).
 
-<!-- TODO:REVIEW The template scaffold's TODO box ("Describe the technical
-     implementation steps for your module") was removed. The migrated source
-     pages describe the relations to other modules, the references and two
-     upstream profiles — but no ETL steps in the narrow sense. If an ETL
-     description is required, it is still missing. -->
 
 ### Context within the Overall Project and Relations to Other Modules
 
@@ -27,9 +21,12 @@ via references from the MOLEKULARGENETISCHER BEFUNDBERICHT module to the
 #### Relation to the Biospecimen Module
 
 For capturing the characteristics of the specimen used for the analysis, the
-MOLEKULARGENETISCHER BEFUNDBERICHT module references the
-[BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank)
-module.
+MOLEKULARGENETISCHER BEFUNDBERICHT module references the core Specimen profile
+of the [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank)
+module (`SpecimenCore`). From 2027.0.0 on, that profile is delivered with the
+package of the Base module (`de.medizininformatikinitiative.kerndatensatz.base`),
+so this module no longer depends on the Biobank package; the canonical URL of the
+profile is unchanged.
 
 #### Relation to the Encounter Module
 

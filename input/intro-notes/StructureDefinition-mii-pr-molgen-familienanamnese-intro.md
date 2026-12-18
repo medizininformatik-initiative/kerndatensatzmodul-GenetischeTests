@@ -1,23 +1,21 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-familienanamnese-intro.md - reviewed at Gate C -->
 <!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Familienanamnese/Familienanamnese---FamilyMemberHistory.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
      Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
 
 ---
 
-#### Description
+### Description
 
 Details of the medical history of related family members.
 
-<!-- TODO:REVIEW the column alias "Basis" in the following query block is still German; it is left unchanged because the rule is not to modify code blocks. Decide at Gate C whether query blocks should be localised. -->
 
 ---
 
-#### Profile
+### Profile
 
 ---
 
-#### Extensions
+### Extensions
 
 This profile uses three specific extensions for detailed information about kinship:
 
@@ -25,7 +23,6 @@ This profile uses three specific extensions for detailed information about kinsh
 - **Verwandtschaftsverhältnis** (relationship type): specific relationship (natural child, adopted)
 - **Familiäre Linie** (family line): maternal or paternal line
 
-<!-- TODO:REVIEW the German page names the target extensions.html#extensions-der-familienanamnese as bare text rather than as a markdown link; reproduced unchanged. -->
 Detailed documentation and profiles of the extensions can be found on the extensions.html#extensions-der-familienanamnese page.
 
 ---

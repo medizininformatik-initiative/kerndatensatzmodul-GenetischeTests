@@ -2,7 +2,9 @@ Profile: MII_PR_MolGen_Mutationslast
 Parent: MII_PR_MolGen_MolekularerBiomarker
 Id: mii-pr-molgen-mutationslast
 Title: "MII PR MolGen Mutationslast"
-Description: "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen."
+Description: "This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden)."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of tumor mutational burden results in the MII Core Data Set."
 // Kind eines lokalen CRMI-Parents: partieller insert, siehe RuleSet-Kommentar
 * insert MolGenCRMIProfileChild
 * insert Publisher
@@ -70,8 +72,8 @@ Source: MII_PR_MolGen_Mutationslast
 Instance: mii-exa-molgen-mutationslast-1
 InstanceOf: mii-pr-molgen-mutationslast
 Usage: #example
-Title: "Beispiel Mutationslast in Tumorprobe"
-Description: "Beispiel für Mutationslast in Tumorprobe."
+Title: "Tumor mutational burden in a tumor specimen (BRAF case)"
+Description: "Tumor mutational burden measured in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case and a biomarker result of report 3."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-biomarker|3.0.0"
 * status = #final

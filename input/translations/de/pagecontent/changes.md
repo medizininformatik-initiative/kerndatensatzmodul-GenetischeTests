@@ -48,7 +48,7 @@ Datenschutz bekommen immer einen eigenen, so benannten Block — sie müssen auf
 sein, ohne dass man thematische Abschnitte danach durchsucht. Bisher gab es keine.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
+<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
 <p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
 er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>
@@ -93,6 +93,184 @@ werden können.</p>
 </div>
 
 ---
+
+#### Version 2027.0.0
+
+**Datum:** 2026-12-18 · **Release**
+
+Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
+MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
+statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
+angeglichene Logical Model. **Kein Constraint und kein Binding eines Profils, einer Extension, eines
+ValueSets oder eines SearchParameters dieses Moduls ändert sich gegenüber
+2027.0.0-ballot.1.** Die Beschreibungen der Artefakte sind jetzt englisch, der deutsche
+Text bleibt als Übersetzung erhalten.
+
+##### Keine Breaking Changes
+
+Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist in Constraints und
+Bindings identisch mit 2027.0.0-ballot.1. Es ändern sich die Version, die jedes Artefakt
+trägt (`2027.0.0`), und der beschreibende Text, siehe unten „Beschreibungen und die
+Artefakt-Übersicht“. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
+dieses Modul *referenziert*, steht unten unter „Specimen“ und „Was die
+Upstream-Releases geändert haben“.
+
+##### Abhängigkeiten auf die veröffentlichten MII-Module
+
+| Paket | vorher | jetzt |
+|---|---|---|
+| `kerndatensatz.meta` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.base` | `2027.0.0-ballot` | `2027.0.0` |
+| `kerndatensatz.biobank` | `2027.0.0-ballot` | — (entfernt) |
+| `hl7.terminology.r4` | `7.3.0` | `7.5.0` |
+| `hl7.fhir.uv.crmi` | `2.0.0` | `3.0.0-ballot` |
+| `hl7.fhir.uv.extensions.r4` | `5.3.0` | `5.4.1` |
+
+Die drei HL7-Pakete folgen den Versionen, die Meta und Basis 2027.0.0 festlegen, damit
+die gesamte 2027er-Linie denselben Paketsatz auflöst. `hl7.fhir.uv.genomics-reporting`
+3.0.0 und `de.basisprofil.r4` 1.6.0 bleiben unverändert; beide sind die jeweils letzte
+veröffentlichte Version.
+
+##### SNOMED CT auf die German Edition gepinnt
+
+Das Expansions-Manifest und der `$sct`-Alias pinnen SNOMED CT auf die German Edition
+2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf
+International 2026-10-01; vorher: International 2026-07-01), gemäß der MII Terminology
+Version Policy für v2027. Basis 2027.0.0 pinnt dieselbe Edition in seinen ValueSets.
+
+##### Datum der Artefakte
+
+Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt ein `date`.
+Die publishable-Profile von `hl7.fhir.uv.crmi` 3.0.0-ballot verlangen es; unter 2.0.0 war
+es optional.
+
+##### Artefakt-Metadaten wie im Basismodul
+
+Die Artefakte tragen dieselben Metadaten wie die von `kerndatensatz.base` 2027.0.0,
+gemessen an diesem Paket:
+
+* `jurisdiction` (Deutschland) und ein `purpose` an jedem Profil, jeder Extension, jedem
+  ValueSet und jedem SearchParameter, am Logical Model und am CapabilityStatement.
+* Der SNOMED-CT-Copyright-Hinweis an den vier ValueSets, die ausschließlich aus SNOMED CT schöpfen.
+* `publisher` und `contact` am Logical Model.
+* Lizenz, Paketquelle, Versionsalgorithmus und Gültigkeitszeitraum am CapabilityStatement.
+* Die ImplementationGuide-Ressource zitiert die Hauptpublikation des Moduls
+  ([doi:10.1093/jamia/ocad061](https://doi.org/10.1093/jamia/ocad061)) als Related Artifact.
+* Das Freigabedatum (`resource-approvalDate`) des Leitfadens und aller Artefakte ist
+  2026-12-18, der Tag der formalen Freigabe dieses Release. Das CapabilityStatement und
+  die sechs SearchParameter, die noch das Datum 2024-11-08 trugen, tragen jetzt wie alle
+  anderen Artefakte das Publikationsdatum.
+
+Die beanspruchten CRMI-Profile sind unverändert; es sind die aus `hl7.fhir.uv.crmi`
+3.0.0-ballot, der Version, von der Meta und Basis 2027.0.0 abhängen. Ein veröffentlichtes 3.0.0 gibt es noch nicht.
+
+##### Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket
+
+Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen
+`https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore`,
+das die Specimen-Beispiele instanziieren. Ab 2027.0.0 liefert das Basis-Paket
+(`de.medizininformatikinitiative.kerndatensatz.base`) dieses Profil mitsamt allen
+Extensions, ValueSets und dem Substance-Profil aus, auf die es verweist. Die Abhängigkeit
+von `de.medizininformatikinitiative.kerndatensatz.biobank` entfällt deshalb.
+
+* **Die kanonische URL des Profils ist unverändert.** Angaben in `Specimen.meta.profile`
+  und Referenzen auf Specimen-Ressourcen bleiben, wie sie sind.
+* **Das Profil selbst hat sich weiterentwickelt** zwischen dem Biobank-Ballot-Paket und
+  Basis 2027.0.0. Das ist eine Änderung des Upstream-Profils, nicht dieses Moduls, sie
+  erreicht aber alle, die Specimen-Ressourcen zusammen mit molekulargenetischen Befunden
+  validieren: Der Extension-Slice `infektiositaetsstatus` wurde durch `biosafety-level`
+  ersetzt; der ICD-O-3-Slice von `collection.bodySite` bindet an das BfArM-ValueSet
+  `https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography` statt an das ValueSet des
+  Onkologie-Moduls; `collection.quantity`, `container.capacity` und
+  `container.specimenQuantity` setzen jetzt die SimpleQuantity-Regel durch (kein
+  Comparator); neue optionale Slices gibt es für `processing.time[x]` (dateTime),
+  `collection.fastingStatus[x]` (Duration) und `container.additive[x]` (CodeableConcept).
+* Keines der Specimen-Beispiele dieses Moduls hat eines der betroffenen Elemente
+  verwendet.
+
+##### Was die Upstream-Releases für dieses Modul geändert haben
+
+Gemessen zwischen den Ballot-Paketen und den veröffentlichten, beschränkt auf das, was
+dieses Modul referenziert:
+
+* **Meta** ist von 176 auf 178 Canonicals gewachsen und hat keines entfernt. Die sieben
+  Meta-SearchParameter, die das CapabilityStatement dieses Moduls nennt, sind unverändert.
+* **Basis** ist von 37 auf 52 Canonicals gewachsen und hat keines entfernt. `Diagnose`
+  erlaubt zusätzlich `Range` für `onset[x]` und `abatement[x]` und hat die optionale
+  Extension `Ursache` erhalten — beides lockert das Profil. `PatientPseudonymisiert` trägt
+  auf dem Slice Strassenanschrift jetzt die Adress-Invarianten `add-1` bis `add-7`.
+
+##### Logical Model und UML an STU3 angeglichen
+
+Das Logical Model hat die Elemente erhalten, die die STU3-Migration in den Profilen
+eingeführt hatte: Art der Untersuchung, Durchführungszeitraum, untersuchte
+Variationstypen, Referenzgenom-Version und untersuchte Probe unter *Methoden*, die Gruppen
+*Molekulare Konsequenz* und *Molekularer Biomarker* unter *Ergebnisse* sowie
+*Bemerkungen*. Bestehende Elementpfade sind unverändert. Die Mappings zeigen auf die
+STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz,
+`DiagnosticReport.conclusionCode`, GenomicStudy und GenomicStudyAnalysis). Das
+[UML-Diagramm](uml-diagrams.html) wurde entsprechend neu gezeichnet.
+
+##### Beispiele
+
+* Die RefSeq-Transkript-IDs in den Beispielen tragen die Version des aktuellen
+  MANE-Release (v1.5) — 31 IDs über 30 Gene, zum Beispiel BRCA1 `NM_007294.3` →
+  `NM_007294.4` und BRAF `NM_004333.4` → `NM_004333.6`. Die beiden HGVS-Ausdrücke auf
+  einem angehobenen Transkript, `NM_004333.6:c.1799T>A` und `NM_007294.4:c.5266dup`,
+  beschreiben dieselbe genomische Veränderung wie zuvor (mit VariantValidator geprüft);
+  letzterer verzichtet zudem auf die redundante Base des bisherigen `c.5266dupC`. Die
+  Beispiel-Transkript-ID im Definitionstext von
+  `Variante.component:representative-transcript-ref-seq` zieht mit.
+* Die beiden Specimen-Ressourcen im Transaktions-Bundle
+  `mii-exa-molgen-bundle-comprehensive-wes` entsprechen jetzt `SpecimenCore` (bisher
+  waren es einfache `Specimen`-Ressourcen) und tragen einen `status`. Ihre Probenarten
+  wurden korrigiert: Die EDTA-Blutprobe war als Plasma kodiert, die DNA-Library als
+  Speichel.
+* Der polygene Risiko-Score `mii-exa-molgen-prs-brca1` nannte als Subjekt die Patientin
+  des NIPBL-Falls; er nennt jetzt die Patientin des BRCA1-Falls, zu dem er gehört.
+* Der Tumorboard-Befund `mii-exa-molgen-befundbericht-tumorboard-3` enthält die
+  Ergebnisse des BRAF-Falls, seine Conclusion nannte aber eine FGFR2-Fusion; sie nennt
+  jetzt die BRAF-Variante.
+* Die diagnostische Implikation `mii-exa-molgen-diagnostische-implikation-srcc-ctnna1`
+  trug den SNOMED-CT-Code 716859000 mit dem Fully Specified Name als Display; sie trägt
+  jetzt den bevorzugten Term „Hereditary diffuse carcinoma of stomach“.
+
+**Nachgemessen.** Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
+die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
+der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
+ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle. Diese Zahlen
+beschreiben die bis hierher genannten Änderungen; die folgende Änderung der Beschreibungen
+berührt zusätzlich die `description` aller 33 Conformance-Ressourcen.
+
+##### Beschreibungen und die Artefakt-Übersicht
+
+Die [Artefakt-Übersicht](artifacts.html) zeigt in beiden Sprachen dieses Leitfadens je
+Artefakt einen Text, den der Standardsprache. Bisher war dieser Text bei den meisten
+Artefakten deutsch, fehlte bei 47 Beispielen und war bei zweien identisch.
+
+* **Conformance-Ressourcen** (16 Profile, 5 Extensions, 4 ValueSets, 6 SearchParameter,
+  das Logical Model und das CapabilityStatement): `description` ist englisch; der
+  deutsche Text bleibt als `de-DE`-Translation-Extension am selben Element erhalten.
+  Tippfehler in den deutschen Texten wurden korrigiert. Die sechs SearchParameter und
+  das Manifest der Expansionsparameter erscheinen mit einem Titel statt ihrer bloßen Id.
+* **Titel:** `MII EX Mol Gen Verwandtschaftsgrad` und `MII VS Mol Gen Verwandtschaftsgrad`
+  heißen jetzt wie überall sonst `MolGen`. Namen, Ids und Canonical-URLs sind
+  unverändert.
+* **Beispiele:** Alle 106 Beispiele haben einen englischen Titel und eine Beschreibung,
+  die den Fall nennt, zu dem die Instanz gehört, und ihre Rolle darin. Die Fälle stehen
+  auf der Seite [Beispiele](examples.html). Der Inhalt der Beispielinstanzen ist
+  unverändert.
+
+##### Terminologie-Seiten
+
+Die Terminologie-Seite ist in [ValueSets](value-sets.html) und
+[CodeSystems](code-systems.html) aufgeteilt (Ballot-Kommentar HDB-749). Die Seite
+ValueSets führt die vier ValueSets dieses Moduls mit dem Element auf, an das sie jeweils
+gebunden sind; die Seite CodeSystems führt die verwendeten CodeSystems und die in diesem
+Leitfaden festgelegten Versionen auf. Dabei korrigiert: die Canonical-URL des
+Clinical-Genomics-ValueSets `condition-inheritance-mode-vs`.
 
 #### Version 2027.0.0-ballot.1
 

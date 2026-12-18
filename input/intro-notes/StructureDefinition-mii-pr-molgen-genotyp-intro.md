@@ -1,17 +1,15 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-genotyp-intro.md - reviewed at Gate C -->
 <!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Genotyp---Observation.page.md
      (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
      Simplifier directives are resolved according to references/fql-crosswalk.md. -->
 
 ---
 
-#### Description
+### Description
 
 This profile describes the determination of a particular genotype on the basis of one or more variants or haplotypes.
 
 As the nomenclature for Observation.component:cytogenetic-location.valueCodeableConcept, the CodeSystem Cytogenetic (chromosome) location (NCBI/NLM) can be used, for which no canonical URL exists so far, but an OID `urn:oid:2.16.840.1.113883.6.335` from the HL7 Version 2.5.1 Implementation Guide: Laboratory Results Interface.
 
-<!-- TODO:REVIEW unresolved FQL metadata block below (url/status/version). references/fql-crosswalk.md says to drop such a block, because the publisher generates that header itself. Carried over verbatim because this task translates only; the same block stands in the German file. The select labels stay German ("Basis") since they sit inside a code block. -->
 
 ---
 
@@ -19,7 +17,7 @@ The profile is derived from the profile [Genotype](http://hl7.org/fhir/uv/genomi
 
 ---
 
-#### Profile
+### Profile
 
 ---
 | FHIR element | Logical data set |

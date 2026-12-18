@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt molekulargenetischen Befundbericht der Medizininformatik-Initiative.
 
@@ -19,11 +19,11 @@ Ein passendes [Profil für ChargeItem](http://fhir.de/StructureDefinition/charge
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Extensions
+### Extensions
 
 **Genomics Artifact**
 
