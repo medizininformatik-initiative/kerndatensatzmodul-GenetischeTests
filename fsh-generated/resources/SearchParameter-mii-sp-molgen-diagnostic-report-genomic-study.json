@@ -135,6 +135,17 @@
       }
     }
   ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
   "contact": [
     {
       "telecom": [
@@ -175,6 +186,7 @@
       }
     ]
   },
+  "purpose": "Enable searching for molecular genetic reports by the genomic study they result from.",
   "code": "genomic-study",
   "type": "reference",
   "expression": "DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference').value"

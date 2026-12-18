@@ -135,6 +135,17 @@
       }
     }
   ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
   "contact": [
     {
       "telecom": [
@@ -175,6 +186,7 @@
       }
     ]
   },
+  "purpose": "Enable searching for genomic study analyses by the device they were run on.",
   "code": "device",
   "type": "reference",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-device').value"
