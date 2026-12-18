@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudy-Procedure.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Description
 
@@ -52,3 +48,7 @@ Example 1: GenomicStudy for panel sequencing
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-genomic-study-1`](Procedure-mii-exa-molgen-genomic-study-1.html) — Example 1: GenomicStudy für Panel-Sequenzierung
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudy-Procedure.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

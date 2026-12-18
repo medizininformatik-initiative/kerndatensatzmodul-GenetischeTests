@@ -1,8 +1,4 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Workflow/Befundbericht-DiagnosticReport.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-
----
+***
 
 ### Beschreibung
 
@@ -112,3 +108,7 @@ Befundbericht-3 Risk-Panel
 
  
 ---
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Workflow/Befundbericht-DiagnosticReport.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

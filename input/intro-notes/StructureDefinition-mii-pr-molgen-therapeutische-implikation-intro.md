@@ -1,8 +1,4 @@
-<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/TherapeutischeImplikation-Observation.page.md
-     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
-     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
-
----
+***
 
 ### Description
 
@@ -49,3 +45,7 @@ Example 1: Therapeutic implication BRAF variant
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-therapeutische-implikation-1`](Observation-mii-exa-molgen-therapeutische-implikation-1.html) — Example 1: Therapeutische Implikation BRAF Variant
+
+<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeImplikationen/TherapeutischeImplikation-Observation.page.md
+     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
+     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
