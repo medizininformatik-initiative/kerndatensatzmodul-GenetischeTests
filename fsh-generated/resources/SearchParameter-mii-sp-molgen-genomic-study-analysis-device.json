@@ -158,6 +158,23 @@
   "experimental": false,
   "date": "2024-11-08",
   "description": "Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Findet Analysen, die auf einem bestimmten Sequenzierer oder Analysegerät gelaufen sind, um Ergebnisse auf das erzeugende Gerät zurückzuführen. Das Gerät steht in der Extension genomic-study-analysis-device, nicht in Procedure."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
   "code": "device",
   "type": "reference",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-device').value"

@@ -4,7 +4,24 @@
   "name": "MII_VS_MolGen_Verwandtsverhaeltnis",
   "id": "mii-vs-molgen-verwandtschaftsverhaeltnis",
   "title": "MII VS MolGen Verwandtschaftsverhaeltnis",
-  "description": "ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen.",
+  "description": "Value set for the type of relationship between the patient and a family member.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet für die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis",
   "meta": {
     "profile": [

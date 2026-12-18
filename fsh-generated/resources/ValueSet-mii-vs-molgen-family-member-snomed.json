@@ -4,7 +4,24 @@
   "name": "MII_VS_MolGen_FamilyMember_SNOMED",
   "id": "mii-vs-molgen-family-member-snomed",
   "title": "MII VS MolGen Family Member SNOMED",
-  "description": "The ValueSet contains codes for related family member types from SNOMED CT.",
+  "description": "Value set with the SNOMED CT codes for the types of related family members.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet mit den SNOMED-CT-Codes für die Arten verwandter Familienangehöriger."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-family-member-snomed",
   "meta": {
     "profile": [

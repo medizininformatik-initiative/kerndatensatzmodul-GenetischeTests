@@ -158,6 +158,23 @@
   "experimental": false,
   "date": "2024-11-08",
   "description": "Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Findet die Befundberichte, die eine bestimmte Folgemaßnahme empfehlen, etwa einen Bestätigungstest oder eine Therapieempfehlung. Die Referenz steht in der Extension recommended-action und ist über DiagnosticReport.result nicht erreichbar."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
   "code": "recommended-action",
   "type": "reference",
   "expression": "DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/recommended-action').value"

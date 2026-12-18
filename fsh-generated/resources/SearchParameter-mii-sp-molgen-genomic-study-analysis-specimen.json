@@ -158,6 +158,23 @@
   "experimental": false,
   "date": "2024-11-08",
   "description": "Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Findet Analysen, die an einer bestimmten Probe durchgeführt wurden. Die Probe steht in der Extension genomic-study-analysis-specimen, der Basis-Suchparameter Procedure.specimen erreicht sie daher nicht."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
   "code": "specimen",
   "type": "reference",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen').value"

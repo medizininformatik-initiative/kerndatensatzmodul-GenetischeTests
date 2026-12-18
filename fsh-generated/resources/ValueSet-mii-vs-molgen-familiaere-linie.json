@@ -4,7 +4,24 @@
   "name": "MII_VS_MolGen_FamiliaereLinie",
   "id": "mii-vs-molgen-familiaere-linie",
   "title": "MII VS MolGen Familiäre Linie",
-  "description": "ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen.",
+  "description": "Value set for the family line between the patient and a family member.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet für die Angabe der familiären Linie zwischen Patient und Familienangehörigen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-familiaere-linie",
   "meta": {
     "profile": [

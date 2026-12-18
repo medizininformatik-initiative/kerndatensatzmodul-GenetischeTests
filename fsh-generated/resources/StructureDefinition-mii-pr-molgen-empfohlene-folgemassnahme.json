@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.",
+  "description": "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
