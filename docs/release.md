@@ -202,6 +202,33 @@ PR and is the authoritative error gate (the wiki's `DOTNET_FHIR_VALIDATION` /
 > **Why validate before tagging:** the tag is the point of no return — it drives
 > release creation. Catch FHIR errors on the PR, not after the tag is public.
 
+### 4a. Dry-run the formal publication before the tag — *human*
+
+The preview build and the validation do not run the IG Publisher's publication
+checks; only `go-publish.yml` does. Run its dry run on the release commit
+**before** the release tag exists, because the tag publishes and announces
+(see above) and cannot be taken back:
+
+```bash
+git tag dryrun-2027.0.1-a <release commit>     # must NOT match v[0-9]+.[0-9]+.[0-9]+*
+git push origin dryrun-2027.0.1-a
+gh workflow run go-publish.yml --ref main \
+  -f release_ref=dryrun-2027.0.1-a -f publication_date=<YYYY-MM-DD> -f publish=false
+git push origin :refs/tags/dryrun-2027.0.1-a   # after the run
+```
+
+`go-publish.yml` requires a tag but does not bind to its name, and a tag
+outside the release pattern triggers neither `module-release.yml` nor the
+announcement.
+
+> **What this caught:** 2027.0.0 was tagged, released and announced on
+> 2026-12-18 and then failed here. IG Publisher 3.0.11 rejects, in publication
+> mode only, files that are copied raw into the output and begin with `<`
+> ("This file starts with '<', and its extension doesn't give it a type"). The
+> intro notes under `input/intro-notes/` began with an HTML comment. They must
+> not start with `<`, and not with `---` either, which opens front matter; the
+> module moved to 2027.0.1.
+
 ### 5. Merge, then tag — *human triggers, automation reacts*
 
 After the release reaches `main`:

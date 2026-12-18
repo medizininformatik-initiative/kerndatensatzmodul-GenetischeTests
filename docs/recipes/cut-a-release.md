@@ -31,16 +31,20 @@ for the step-by-step mapping to the MII wiki's Module Release Workflow.
    authoring prompts — `grep -rn '\[TODO' input/pagecontent input/translations`
    must come back empty; the German pages render at `/de/` and ship whatever
    is left in them.
-3. **Promote `dev → main`** with a merge commit.
-4. **Tag** the release on `main`: `git tag v2027.0.0 && git push origin v2027.0.0`
+3. **Dry-run `go-publish` on the release commit** with a throwaway tag that
+   does not match the release pattern (`docs/release.md`, step 4a). Only this
+   run applies the IG Publisher's publication checks.
+4. **Promote `dev → main`** with a merge commit. `dev` and `main` are
+   protected against deletion; after the release, merge `main` back into `dev`.
+5. **Tag** the release on `main`: `git tag v2027.0.0 && git push origin v2027.0.0`
    (the tag pattern the `module-release.yml` workflow listens for).
-5. `module-release.yml` then **builds**, **publishes the GitHub Release**
+6. `module-release.yml` then **builds**, **publishes the GitHub Release**
    with the package attached and the changelog section as notes, and sends
    the MII Zulip announcement (topic *Releases*). There is no draft and no
    further confirmation: set `RELEASE_AS_DRAFT=true` and
-   `ENABLE_ZULIP_ANNOUNCE=false` before step 4 if you want one. Then the gated
+   `ENABLE_ZULIP_ANNOUNCE=false` before step 5 if you want one. Then the gated
    `go-publish` takes over.
-6. **Production publication is a separate, human step:** run `go-publish.yml`
+7. **Production publication is a separate, human step:** run `go-publish.yml`
    manually via *workflow_dispatch*. It defaults to `publish:false` (a full dry run);
    only a human sets `publish:true` for the real publication.
 
