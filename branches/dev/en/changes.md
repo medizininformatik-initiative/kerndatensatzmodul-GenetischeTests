@@ -109,6 +109,7 @@ The logical model gained the elements the STU3 migration had introduced in the p
 * The two Specimen resources inside the transaction bundle `mii-exa-molgen-bundle-comprehensive-wes` now conform to `SpecimenCore` (they were plain `Specimen` resources) and carry `status`. Their specimen types were corrected: the EDTA blood sample was coded as plasma, the DNA library as saliva.
 * The polygenic risk score `mii-exa-molgen-prs-brca1` named the patient of the NIPBL case as its subject; it now names the patient of the BRCA1 case, to which it belongs.
 * The tumor board report `mii-exa-molgen-befundbericht-tumorboard-3` carries the results of the BRAF case, but its conclusion named an FGFR2 fusion; the conclusion now states the BRAF variant.
+* The diagnostic implication `mii-exa-molgen-diagnostische-implikation-srcc-ctnna1` carried the SNOMED CT code 716859000 with its fully specified name as display; it now carries the preferred term "Hereditary diffuse carcinoma of stomach".
 
 **Measured.** A build before and a build after this change differ as follows across the 140 generated resources: 37 are byte-identical, 100 differ only in the version string and the newly set date, and three differ in content — the ImplementationGuide resource (dependencies), the logical model (one definition text naming where Specimen is profiled) and the bundle named above. These figures describe the changes listed up to here; the description change below additionally touches the `description` of all 33 conformance resources.
 

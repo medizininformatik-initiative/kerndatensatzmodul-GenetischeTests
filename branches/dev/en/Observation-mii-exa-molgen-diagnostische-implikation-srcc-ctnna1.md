@@ -30,7 +30,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
 
 > **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
 
-> **component****code**: Associated phenotype**value**: Hereditary diffuse carcinoma of stomach (disorder)
+> **component****code**: Associated phenotype**value**: Hereditary diffuse carcinoma of stomach
 
 
 
@@ -118,7 +118,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
       "coding" : [{
         "system" : "http://snomed.info/sct",
         "code" : "716859000",
-        "display" : "Hereditary diffuse carcinoma of stomach (disorder)"
+        "display" : "Hereditary diffuse carcinoma of stomach"
       }]
     }
   }]
