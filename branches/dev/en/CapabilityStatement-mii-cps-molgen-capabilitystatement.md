@@ -139,7 +139,20 @@
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MolGen der Medizininformatik-Initiative zu implementieren.",
+  "description" : "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Molecular Genetics Report (MolGen) module of the Medical Informatics Initiative.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul MolGen der Medizininformatik-Initiative zu implementieren."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

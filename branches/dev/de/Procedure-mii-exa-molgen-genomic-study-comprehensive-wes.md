@@ -1,6 +1,6 @@
-# Comprehensive Whole Exome Sequencing Study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study: whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Procedure: Comprehensive Whole Exome Sequencing Study
+## Beispiel Procedure: Genomic study: whole exome sequencing (WES case)
 
 -------
 

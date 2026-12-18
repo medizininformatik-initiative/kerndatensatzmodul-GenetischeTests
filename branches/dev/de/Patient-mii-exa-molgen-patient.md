@@ -1,6 +1,6 @@
-# mii-exa-molgen-patient - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Patient 1 (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Patient: mii-exa-molgen-patient
+## Beispiel Patient: Patient 1 (BRAF case)
 
 -------
 

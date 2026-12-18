@@ -1,6 +1,6 @@
-# Ordering Practitioner - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Ordering physician (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Practitioner: Ordering Practitioner
+## Beispiel Practitioner: Ordering physician (WES case)
 
 -------
 

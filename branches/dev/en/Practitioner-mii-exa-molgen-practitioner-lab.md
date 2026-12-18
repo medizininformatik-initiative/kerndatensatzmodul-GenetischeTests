@@ -1,6 +1,6 @@
-# mii-exa-molgen-practitioner-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Laboratory physician (shared by five cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Practitioner: mii-exa-molgen-practitioner-lab
+## Example Practitioner: Laboratory physician (shared by five cases)
 
 -------
 

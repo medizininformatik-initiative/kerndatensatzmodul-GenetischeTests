@@ -1,6 +1,6 @@
-# Comprehensive WES Report with Full Technical Documentation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report: whole exome sequencing with full technical documentation (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel DiagnosticReport: Comprehensive WES Report with Full Technical Documentation
+## Beispiel DiagnosticReport: Report: whole exome sequencing with full technical documentation (WES case)
 
 -------
 

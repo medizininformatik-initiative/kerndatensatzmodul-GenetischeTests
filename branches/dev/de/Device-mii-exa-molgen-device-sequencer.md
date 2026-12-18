@@ -1,6 +1,6 @@
-# mii-exa-molgen-device-sequencer - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Illumina MiSeq sequencer (BRAF and SRCC cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Device: mii-exa-molgen-device-sequencer
+## Beispiel Device: Illumina MiSeq sequencer (BRAF and SRCC cases)
 
 -------
 

@@ -6,21 +6,11 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### ValueSets
 
-Diese Seite beschreibt die ValueSets des Moduls **Molekulargenetischer Befundbericht** (Namenskonvention `MII_VS_<Modul>_<Name>`). Allgemeine Hinweise zur Verwendung von Codes: siehe [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); die zugrunde liegenden CodeSystems werden im Terminologie-Abschnitt dieser Seite beschrieben — das Modul definiert kein eigenes CodeSystem.
+Diese Seite beschreibt die ValueSets des Moduls **Molekulargenetischer Befundbericht** (Namenskonvention `MII_VS_<Modul>_<Name>`) und die ValueSets, die es aus HL7 Clinical Genomics Reporting übernimmt. Die zugrunde liegenden CodeSystems sind auf der Seite [CodeSystems](code-systems.md) beschrieben. Allgemeine Hinweise zur Verwendung von Codes: siehe [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html).
 
-**Expansionen:** ValueSet-Expansionen dieses Leitfadens werden über einen FHIR-Terminologieserver erzeugt — über SU-TermServ, sofern das Client-Zertifikat konfiguriert ist, sonst über den öffentlichen HL7-Server `tx.fhir.org` (dann expandieren einige KDS-spezifische ValueSets ggf. nicht vollständig).
+**Expansionen:** ValueSet-Expansionen dieses Leitfadens werden über einen FHIR-Terminologieserver erzeugt — über SU-TermServ, sofern das Client-Zertifikat konfiguriert ist, sonst über den öffentlichen HL7-Server `tx.fhir.org` (dann expandieren einige KDS-spezifische ValueSets ggf. nicht vollständig). Die verwendeten CodeSystem-Versionen sind im [Manifest der Expansionsparameter](Parameters-mii-param-molgen-manifest.md) festgelegt.
 
-#### Terminologie-Überblick
-
-Die Terminologie-Komponenten definieren die standardisierten Vokabulare für die semantische Interoperabilität genetischer Daten. Die Terminologien sind nach ihrer Herkunft organisiert:
-
-| | |
-| :--- | :--- |
-| **MII-ValueSets** | Eigene ValueSets dieses Moduls (Verwandtschaft, Familienanamnese) |
-| **Clinical Genomics** | ValueSets und CodeSystems aus dem HL7 Genomics Reporting IG |
-| **Externe Terminologien** | Internationale Standards (LOINC, SNOMED CT, HGNC, etc.) mit Lizenzinformationen |
-
-##### Entscheidungskriterien
+#### Herkunft der ValueSets
 
 | | | |
 | :--- | :--- | :--- |
@@ -28,7 +18,7 @@ Die Terminologie-Komponenten definieren die standardisierten Vokabulare für die
 | **Clinical Genomics** | Genetik-spezifische Konzepte aus dem STU3 Standard | DNA Change Type, Functional Effect |
 | **Externe Terminologie** | Etablierte internationale Standards | LOINC, SNOMED CT, HGNC |
 
-##### Binding-Stärken
+#### Binding-Stärken
 
 | | | |
 | :--- | :--- | :--- |
@@ -37,65 +27,22 @@ Die Terminologie-Komponenten definieren die standardisierten Vokabulare für die
 | **Preferred** | Empfohlen aber nicht verpflichtend | - |
 | **Example** | Nur als Beispiel, keine Einschränkung | - |
 
-##### Implementierungshinweise zur Terminologie
+#### ValueSets dieses Moduls
 
-* **Mehrfach-Kodierung**: ICD-10-GM + Orphanet für seltene Erkrankungen
-* **Display-Werte**: Immer angeben für Benutzerfreundlichkeit
-* **Versionierung**: Terminologie-Versionen dokumentieren (besonders ICD-10-GM Jahresversion)
-* **MANE-Transkripte**: Bevorzugt für HGVS-Notationen verwenden
+Das Modul definiert vier ValueSets. Alle vier dienen der Familienanamnese ([MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md)).
 
-#### MII-ValueSets dieses Moduls
+| | | | |
+| :--- | :--- | :--- | :--- |
+| [MII VS MolGen Family Member SNOMED](ValueSet-mii-vs-molgen-family-member-snomed.md) | SNOMED-CT-Codes für die Arten verwandter Familienangehöriger | `FamilyMemberHistory.relationship.coding:snomed`des Familienanamnese-Profils | extensible |
+| [MII VS MolGen Verwandtschaftsgrad](ValueSet-mii-vs-molgen-verwandtschaftsgrad.md) | Verwandtschaftsgrad zwischen Patient und Familienangehörigen | Extension[MII EX MolGen Verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md) | required |
+| [MII VS MolGen Verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.md) | Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen | Extension[MII EX MolGen Verwandtschaftsverhaeltnis](StructureDefinition-mii-ex-molgen-verwandtschaftsverhaeltnis.md) | extensible |
+| [MII VS MolGen Familiäre Linie](ValueSet-mii-vs-molgen-familiaere-linie.md) | Familiäre Linie zwischen Patient und Familienangehörigen | Extension[MII EX MolGen Familiare Linie](StructureDefinition-mii-ex-molgen-familiare-linie.md) | required |
 
-Dieses Modul definiert die folgenden eigenen ValueSets für die Interoperabilität genetischer Befundberichte.
+#### ValueSets aus Clinical Genomics
 
-##### Family Member (SNOMED)
+Die folgenden ValueSets stammen aus dem [HL7 Clinical Genomics Reporting Implementation Guide STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/). Sie werden nicht von diesem Modul definiert; die Profile dieses Moduls erben ihre Bindings.
 
-SNOMED CT Codes für Familienmitglieder im Kontext der Familienanamnese.
-
-[mii-vs-molgen-family-member-snomed](ValueSet-mii-vs-molgen-family-member-snomed.md)
-
--------
-
-##### Verwandtschaftsgrad
-
-Kodierung des Verwandtschaftsgrades für die Familienanamnese.
-
-[mii-vs-molgen-verwandtschaftsgrad](ValueSet-mii-vs-molgen-verwandtschaftsgrad.md)
-
--------
-
-##### Verwandtschaftsverhältnis
-
-Kodierung des Verwandtschaftsverhältnisses (biologisch, rechtlich, etc.).
-
-[mii-vs-molgen-verwandtschaftsverhaeltnis](ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.md)
-
--------
-
-##### Familiäre Linie
-
-Kodierung der familiären Linie (mütterlich, väterlich, etc.).
-
-[mii-vs-molgen-familiaere-linie](ValueSet-mii-vs-molgen-familiaere-linie.md)
-
-#### Terminologien aus Clinical Genomics
-
-Die folgenden ValueSets und CodeSystems werden aus dem [HL7 Clinical Genomics Reporting Implementation Guide STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/) übernommen. Sie werden nicht von diesem Modul definiert.
-
-##### CodeSystems aus Clinical Genomics
-
-Das Clinical Genomics IG definiert folgende CodeSystems, die in diesem Modul verwendet werden:
-
-| | | |
-| :--- | :--- | :--- |
-| TBD Codes | Temporäre Codes für Genomics Reporting | `http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/tbd-codes-cs` |
-| Molecular Biomarker Ontology | Biomarker-Kategorien | `http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/molecular-biomarker-ontology-cs` |
-
--------
-
-##### ValueSets aus Clinical Genomics
-
-###### HGNC (Gene Names)
+##### HGNC (Gene Names)
 
 Standardisierte Gen-Symbole und -Namen vom HUGO Gene Nomenclature Committee. HGNC-Gen-IDs werden mit dem Präfix "HGNC:" als Code und dem Gensymbol als Display verwendet.
 
@@ -105,7 +52,7 @@ Standardisierte Gen-Symbole und -Namen vom HUGO Gene Nomenclature Committee. HGN
 
 -------
 
-###### HGVS (Sequence Variant Nomenclature)
+##### HGVS (Sequence Variant Nomenclature)
 
 Human Genome Variation Society Notation für die standardisierte Beschreibung von Sequenzvarianten.
 
@@ -115,7 +62,7 @@ Human Genome Variation Society Notation für die standardisierte Beschreibung vo
 
 -------
 
-###### DNA Change Type
+##### DNA Change Type
 
 Typen von DNA-Veränderungen basierend auf der Sequence Ontology.
 
@@ -125,7 +72,7 @@ Typen von DNA-Veränderungen basierend auf der Sequence Ontology.
 
 -------
 
-###### Molecular Consequence
+##### Molecular Consequence
 
 Molekulare Konsequenzen einer Variante auf Transkript- und Proteinebene.
 
@@ -135,7 +82,7 @@ Molekulare Konsequenzen einer Variante auf Transkript- und Proteinebene.
 
 -------
 
-###### Functional Effect
+##### Functional Effect
 
 Funktionelle Auswirkungen einer Variante auf biologische Produkte oder Stoffwechselwege (z.B. Loss of Function, Gain of Function).
 
@@ -145,7 +92,7 @@ Funktionelle Auswirkungen einer Variante auf biologische Produkte oder Stoffwech
 
 -------
 
-###### Variant Confidence Status
+##### Variant Confidence Status
 
 Konfidenzlevel für die Bewertung einer Variante.
 
@@ -155,17 +102,17 @@ Konfidenzlevel für die Bewertung einer Variante.
 
 -------
 
-###### Condition Inheritance Mode
+##### Condition Inheritance Mode
 
 Vererbungsmuster für genetische Erkrankungen (autosomal dominant, rezessiv, X-linked, etc.).
 
-**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/condition-inheritance-vs`
+**Canonical:** `http://hl7.org/fhir/uv/genomics-reporting/ValueSet/condition-inheritance-mode-vs`
 
-[condition-inheritance-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-condition-inheritance-mode-vs.html)
+[condition-inheritance-mode-vs](http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-condition-inheritance-mode-vs.html)
 
 -------
 
-###### Evidence Level Examples
+##### Evidence Level Examples
 
 Beispielhafte Evidenzlevel-Codes für die Klassifikation von Varianten.
 
@@ -175,7 +122,7 @@ Beispielhafte Evidenzlevel-Codes für die Klassifikation von Varianten.
 
 -------
 
-###### Therapeutic Implication
+##### Therapeutic Implication
 
 Therapeutische Implikationen genetischer Varianten.
 
@@ -185,78 +132,11 @@ Therapeutische Implikationen genetischer Varianten.
 
 -------
 
-###### High/Low Codes
+##### High/Low Codes
 
 Codes für relative Interpretationen (high, low, normal).
 
 **Canonical:** `http://hl7.org/fhir/ValueSet/observation-interpretation`
 
 [observation-interpretation](http://hl7.org/fhir/R4/valueset-observation-interpretation.html)
-
-#### Verwendete externe Terminologien
-
-Dieses Modul verwendet internationale Terminologie-Standards für die semantische Kodierung genetischer Befunde.
-
-##### Genetische Nomenklatur
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| **HGNC** | HUGO Gene Nomenclature Committee - standardisierte Gen-Symbole | `http://www.genenames.org/geneId` | [CC0](https://www.genenames.org/about/) |
-| **HGVS** | Human Genome Variation Society - Sequenzvarianten-Notation | `http://varnomen.hgvs.org` | Open |
-| **ISCN** | International System for Human Cytogenomic Nomenclature | - | Kommerziell |
-| **Sequence Ontology** | Ontologie für genomische Annotationen | `http://sequenceontology.org` | [CC BY-SA](http://www.sequenceontology.org/about.html) |
-
-##### Klinische Terminologien
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| **LOINC** | Logical Observation Identifiers Names and Codes | `http://loinc.org` | [LOINC License](https://loinc.org/license/)- kostenfrei |
-| **SNOMED CT** | Systematized Nomenclature of Medicine | `http://snomed.info/sct` | [NRC Lizenz](https://www.bfarm.de/DE/Kodiersysteme/Terminologien/SNOMED-CT/_node.html) |
-| **ICD-10-GM** | ICD-10 German Modification | `http://fhir.de/CodeSystem/bfarm/icd-10-gm` | BfArM - kostenfrei |
-| **Orphanet** | Seltene Erkrankungen | `http://www.orpha.net` | [CC BY 4.0](https://www.orphadata.com/terms-of-use/) |
-| **OMIM** | Online Mendelian Inheritance in Man | `http://www.omim.org` | [OMIM License](https://www.omim.org/help/agreement) |
-| **HPO** | Human Phenotype Ontology | `http://human-phenotype-ontology.org` | [Custom](https://hpo.jax.org/app/license)- kostenfrei |
-
-##### Referenzsequenzen
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| **RefSeq** | NCBI Reference Sequences | `http://www.ncbi.nlm.nih.gov/refseq` | Bevorzugt: MANE Select Transkripte |
-| **Ensembl** | Ensembl Genome Browser | `http://www.ensembl.org` | Alternative Transkript-Referenzen |
-| **dbSNP** | Single Nucleotide Polymorphism Database | `http://www.ncbi.nlm.nih.gov/snp` | rs-Nummern für bekannte Varianten |
-| **ClinVar** | Clinical Variant Database | `http://www.ncbi.nlm.nih.gov/clinvar` | Klinische Variantenbewertungen |
-| **COSMIC** | Catalogue of Somatic Mutations in Cancer | `https://cancer.sanger.ac.uk/cosmic` | Somatische Varianten |
-
-##### Pharmakogenomik
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| **PharmGKB** | Pharmacogenomics Knowledge Base | `https://www.pharmgkb.org` | Evidenzlevel für Pharmakogenetik |
-| **CPIC** | Clinical Pharmacogenetics Implementation Consortium | `https://cpicpgx.org` | Dosierungsempfehlungen |
-
-##### MANE (Matched Annotation from NCBI and EMBL-EBI)
-
-Für HGVS-Notationen sollten bevorzugt **MANE Select** Transkripte verwendet werden:
-
-* **MANE Select**: Ein repräsentatives Transkript pro proteinkodierendem Gen
-* **MANE Plus Clinical**: Zusätzliche klinisch relevante Transkripte
-* **Format**: RefSeq NM_ Identifikatoren mit Versionsnummer (z.B. `NM_007294.4`)
-* **Referenz**: [NCBI MANE](https://www.ncbi.nlm.nih.gov/refseq/MANE/)
-
-##### Versionierung der Terminologien
-
-| | |
-| :--- | :--- |
-| ICD-10-GM | Jahresversion angeben (z.B. 2024) |
-| LOINC | Version bei Implementierung dokumentieren |
-| SNOMED CT | International Edition + deutsche Erweiterung |
-| RefSeq | Transkript-Versionsnummer immer angeben |
-
-##### Lizenzhinweise
-
-Die Verwendung einiger Terminologien erfordert Lizenzvereinbarungen:
-
-* **SNOMED CT**: Nutzung in Deutschland über BfArM-Lizenz (NRC)
-* **LOINC**: Kostenfreie Registrierung erforderlich
-* **OMIM**: Lizenz für kommerzielle Nutzung erforderlich
 

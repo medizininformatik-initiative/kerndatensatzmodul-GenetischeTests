@@ -157,7 +157,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen."/>
+  <description value="This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden).">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

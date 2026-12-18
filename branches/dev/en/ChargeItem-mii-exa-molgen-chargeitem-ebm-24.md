@@ -1,6 +1,6 @@
-# mii-exa-molgen-chargeitem-ebm-24 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Billing item EBM 11301: basic fee for in-vitro diagnostics (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example ChargeItem: mii-exa-molgen-chargeitem-ebm-24
+## Example ChargeItem: Billing item EBM 11301: basic fee for in-vitro diagnostics (NIPBL case)
 
 -------
 

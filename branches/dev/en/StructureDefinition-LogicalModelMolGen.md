@@ -184,7 +184,20 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "LogicalModel des MII Moduls Molekulargenetischer Befundbericht",
+  "description" : "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "LogicalModel des MII-Moduls Molekulargenetischer Befundbericht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -207,7 +220,7 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       "id" : "LogicalModelMolGen",
       "path" : "LogicalModelMolGen",
       "short" : "MII LM MolGen LogicalModel",
-      "definition" : "LogicalModel des MII Moduls Molekulargenetischer Befundbericht"
+      "definition" : "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht)."
     },
     {
       "id" : "LogicalModelMolGen.Probeninformation",

@@ -1,6 +1,6 @@
-# Variante BRCA1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Variante BRCA1
+## Example Observation: BRCA1 variant (BRCA1 case)
 
 -------
 

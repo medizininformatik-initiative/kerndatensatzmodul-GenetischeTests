@@ -255,7 +255,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Profil für Polygenen Risiko Score",
+  "description" : "This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt einen polygenen Risiko-Score, eine aus vielen genetischen Varianten berechnete Risikoschätzung für eine Erkrankung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

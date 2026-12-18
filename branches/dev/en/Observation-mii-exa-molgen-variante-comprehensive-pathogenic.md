@@ -1,6 +1,6 @@
-# KMT2A Pathogenic Variant from WES - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# KMT2A variant c.3463C>T (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: KMT2A Pathogenic Variant from WES
+## Example Observation: KMT2A variant c.3463C>T (WES case)
 
 -------
 

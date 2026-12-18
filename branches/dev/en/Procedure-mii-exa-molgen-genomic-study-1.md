@@ -1,6 +1,6 @@
-# Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study of the colorectal adenocarcinoma (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom
+## Example Procedure: Genomic study of the colorectal adenocarcinoma (BRAF case)
 
 -------
 

@@ -181,7 +181,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene."/>
+  <description value="This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

@@ -1,6 +1,6 @@
-# Molekulare Konsequenz BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Molecular consequence of the BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Molekulare Konsequenz BRCA1 Variante
+## Example Observation: Molecular consequence of the BRCA1 variant (BRCA1 case)
 
 -------
 

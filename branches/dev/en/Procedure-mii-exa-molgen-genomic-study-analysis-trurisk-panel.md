@@ -1,6 +1,6 @@
-# Genomic Study Analysis TruRisk Panel v3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis of the TruRisk panel v3 (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: Genomic Study Analysis TruRisk Panel v3
+## Example Procedure: Genomic study analysis of the TruRisk panel v3 (BRCA1 case)
 
 -------
 

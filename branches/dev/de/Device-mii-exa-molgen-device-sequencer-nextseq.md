@@ -1,6 +1,6 @@
-# mii-exa-molgen-device-sequencer-nextseq - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Illumina NextSeq sequencer (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Device: mii-exa-molgen-device-sequencer-nextseq
+## Beispiel Device: Illumina NextSeq sequencer (BRCA1 case)
 
 -------
 

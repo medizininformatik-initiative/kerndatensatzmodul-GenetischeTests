@@ -1,6 +1,6 @@
-# mii-exa-befund-bundle-1-braf - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Transaction bundle of the BRAF case - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Bundle: mii-exa-befund-bundle-1-braf
+## Beispiel Bundle: Transaction bundle of the BRAF case
 
 
 

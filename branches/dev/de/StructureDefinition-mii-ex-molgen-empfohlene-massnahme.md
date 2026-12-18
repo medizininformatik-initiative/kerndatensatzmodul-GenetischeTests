@@ -209,7 +209,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.",
+  "description" : "This extension refers to a proposed action that is recommended on the basis of the results of the report.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -240,7 +253,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MolGen Empfohlene Maßnahme",
-      "definition" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird."
+      "definition" : "This extension refers to a proposed action that is recommended on the basis of the results of the report."
     },
     {
       "id" : "Extension.value[x]",

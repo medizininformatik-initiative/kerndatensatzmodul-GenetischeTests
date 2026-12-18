@@ -1,6 +1,6 @@
-# Anforderung Whole Exome Sequencing - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example ServiceRequest: Anforderung Whole Exome Sequencing
+## Example ServiceRequest: Request for whole exome sequencing (WES case)
 
 -------
 

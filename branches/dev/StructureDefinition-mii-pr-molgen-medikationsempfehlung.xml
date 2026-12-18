@@ -158,7 +158,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen."/>
+  <description value="This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Dieses Profil der Task-Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamentöse Maßnahmen vorzuschlagen."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

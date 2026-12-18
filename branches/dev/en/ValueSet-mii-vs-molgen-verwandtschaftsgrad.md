@@ -1,10 +1,10 @@
-# MII VS Mol Gen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII VS MolGen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## ValueSet: MII VS Mol Gen Verwandtschaftsgrad 
+## ValueSet: MII VS MolGen Verwandtschaftsgrad 
 
  **References** 
 
-* [MII EX Mol Gen Verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
+* [MII EX MolGen Verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
 
 ### Logical Definition (CLD)
 
@@ -156,7 +156,7 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsgrad",
   "version" : "2027.0.0",
   "name" : "MII_VS_MolGen_Verwandtschaftsgrad",
-  "title" : "MII VS Mol Gen Verwandtschaftsgrad",
+  "title" : "MII VS MolGen Verwandtschaftsgrad",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-17",
@@ -185,7 +185,20 @@
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.",
+  "description" : "Value set for the degree of relationship between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

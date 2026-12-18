@@ -269,7 +269,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen.",
+  "description" : "This profile describes the family history of a patient in the context of genetic analyses.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,6 +1,6 @@
-# Empfohlene Folgemaßnahme bei BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Recommended follow-up for the BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Task: Empfohlene Folgemaßnahme bei BRCA1 Variante
+## Beispiel Task: Recommended follow-up for the BRCA1 variant (BRCA1 case)
 
 -------
 

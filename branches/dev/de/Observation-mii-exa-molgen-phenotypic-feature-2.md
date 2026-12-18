@@ -1,6 +1,6 @@
-# mii-exa-molgen-phenotypic-feature-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Phenotypic feature: small for gestational age (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: mii-exa-molgen-phenotypic-feature-2
+## Beispiel Observation: Phenotypic feature: small for gestational age (NIPBL case)
 
 -------
 

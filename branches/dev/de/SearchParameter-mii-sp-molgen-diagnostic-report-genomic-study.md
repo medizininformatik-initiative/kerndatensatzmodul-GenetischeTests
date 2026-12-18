@@ -1,6 +1,6 @@
-# mii-sp-molgen-diagnostic-report-genomic-study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen DiagnosticReport Genomic Study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## SearchParameter: mii-sp-molgen-diagnostic-report-genomic-study 
+## SearchParameter: MII SP MolGen DiagnosticReport Genomic Study 
 
 
 
@@ -155,6 +155,19 @@
     }]
   }],
   "description" : "Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet die Befundberichte, die aus einer bestimmten genomischen Studie hervorgegangen sind, also die Verbindung vom klinischen Bericht zurück zur zugrunde liegenden Untersuchung. Die Referenz steht in der Extension genomic-study-reference; DiagnosticReport hat dafür keinen Basis-Suchparameter."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

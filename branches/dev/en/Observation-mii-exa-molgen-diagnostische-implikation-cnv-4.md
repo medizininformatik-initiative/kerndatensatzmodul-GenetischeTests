@@ -1,6 +1,6 @@
-# CNV SMO Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the SMO copy number variant (standalone, patient 2) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: CNV SMO Diagnostische Implikation
+## Example Observation: Diagnostic implication of the SMO copy number variant (standalone, patient 2)
 
 -------
 

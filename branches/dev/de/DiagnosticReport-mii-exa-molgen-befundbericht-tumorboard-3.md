@@ -1,6 +1,6 @@
-# Molekulargentischer Befund 3: Tumorboard Genfusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report 3: tumor board report (resources of the BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel DiagnosticReport: Molekulargentischer Befund 3: Tumorboard Genfusion
+## Beispiel DiagnosticReport: Report 3: tumor board report (resources of the BRAF case)
 
 -------
 

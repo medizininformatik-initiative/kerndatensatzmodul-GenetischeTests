@@ -1,6 +1,6 @@
-# mii-exa-molgen-diagnostische-implikation-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: mii-exa-molgen-diagnostische-implikation-fgfr2-fusion
+## Example Observation: Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case)
 
 -------
 

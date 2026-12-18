@@ -1,6 +1,6 @@
-# mii-exa-molgen-anforderung-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example ServiceRequest: mii-exa-molgen-anforderung-srcc
+## Example ServiceRequest: Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case)
 
 -------
 

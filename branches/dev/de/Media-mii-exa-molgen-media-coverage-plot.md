@@ -1,6 +1,6 @@
-# Coverage Plot - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Coverage plot (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Media: Coverage Plot
+## Beispiel Media: Coverage plot (WES case)
 
 -------
 

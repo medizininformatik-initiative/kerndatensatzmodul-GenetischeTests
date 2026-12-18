@@ -1,6 +1,6 @@
-# DNA Library - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# DNA library (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Specimen: DNA Library
+## Beispiel Specimen: DNA library (WES case)
 
 -------
 

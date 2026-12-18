@@ -70,8 +70,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"10"}
-    h3,h4,h5,h6{--heading-prefix:"10"}</style>
+    <style type="text/css">h2{--heading-prefix:"11"}
+    h3,h4,h5,h6{--heading-prefix:"11"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -218,6 +218,7 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="value-sets.html">ValueSets</a></li>
+      <li><a href="code-systems.html">CodeSystems</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
@@ -314,16 +315,94 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#beispielfälle" id="markdown-toc-beispielfälle">Beispielfälle</a></li>
+  <li><a href="#einzelbeispiele" id="markdown-toc-einzelbeispiele">Einzelbeispiele</a></li>
+</ul>
+
 </div>
 <!-- markdownlint-disable MD041 -->
-<p>Diese Seite führt die Beispielinstanzen des Moduls <strong>Molekulargenetischer Befundbericht</strong> auf. Die
-Vorlage enthält das synthetische Beispiel
-die <a href="artifacts.html">Artefakt-Übersicht</a>.</p>
+<!-- Deutsche Übersetzung von input/pagecontent/examples.md. Die Fallnamen sind
+     die aus den Titeln und Beschreibungen der Beispiele (Title/Description in
+     input/fsh) - beides zusammen pflegen. -->
+<p>Diese Seite gibt einen Überblick über die Beispielinstanzen des Moduls <strong>Molekulargenetischer Befundbericht</strong>.
+Die vollständige Liste mit einer Beschreibung jeder Instanz steht in der
+<a href="artifacts.html">Artefakt-Übersicht</a>; Titel und Beschreibungen sind dort englisch.</p>
 
 <p class="bg-warning"><strong>Nur synthetische Daten</strong> — niemals echte oder realistisch wirkende
 Patientendaten in Beispielen verwenden.</p>
+
+<h3 id="beispielfälle">Beispielfälle</h3>
+
+<p>Die meisten Beispiele gehören zu einem von sieben Fällen. Der Titel jedes Beispiels nennt
+seinen Fall in Klammern (englisch „… case“), die Beschreibung sagt, welche Rolle die Instanz darin spielt.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Fall</th>
+      <th>Inhalt</th>
+      <th>Zentrale Ressource</th>
+      <th>Transaktions-Bundle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>BRAF</strong></td>
+      <td>Kolorektales Adenokarzinom mit der BRAF-Variante c.1799T&gt;A; Patient 1</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-1.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-1-braf.html">Bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>NIPBL</strong></td>
+      <td>Cornelia-de-Lange-Syndrom mit einer NIPBL-Variante; Patient 2; eine Laborsicht und eine klinische Sicht mit phänotypischen Merkmalen</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-2.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-befund-2-nipbl.html">Bundle 1</a> · <a href="Bundle-mii-exa-befund-bundle-befund-2-nipbl-clinical.html">Bundle 2</a></td>
+    </tr>
+    <tr>
+      <td><strong>BRCA1</strong></td>
+      <td>BRCA1-Variante bei familiärer Belastung für Brust- und Eierstockkrebs, TruRisk-Panel; Patient 3</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.html">Bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>SRCC</strong></td>
+      <td>Siegelringkarzinom des Magens mit der CTNNA1-Variante c.1030del; Patient 4</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-srcc.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-befund-srcc.html">Bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>FGFR2-Fusion</strong></td>
+      <td>Intrahepatisches Gallengangskarzinom mit FGFR2-DBP-Fusion und Medikationsempfehlung; Patient 5</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.html">Bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>WES</strong></td>
+      <td>Whole Exome Sequencing mit vollständiger technischer Dokumentation (Geräte, Kit, Protokoll, Dateien, Metriken) und der KMT2A-Variante c.3463C&gt;T</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html">Befundbericht</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-comprehensive-wes.html">Bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>TSO500</strong></td>
+      <td>Tumor-Profiling eines nicht-kleinzelligen Lungenkarzinoms mit dem TruSight-Oncology-500-Panel: Katalogeintrag, Kit-Charge, Probe und Analysen, ohne Befundbericht</td>
+      <td><a href="Procedure-mii-exa-molgen-genomic-study-tso500.html">Genomic Study</a></td>
+      <td>–</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Zwei Practitioner (Laborarzt und anfordernde Ärztin) werden von den ersten fünf Fällen
+gemeinsam verwendet. Patient 1 ist außerdem Subjekt der WES- und TSO500-Beispiele und der
+Beispiele zur Familienanamnese.</p>
+
+<h3 id="einzelbeispiele">Einzelbeispiele</h3>
+
+<p>Einige Beispiele zeigen einen einzelnen Aspekt und gehören zu keinem Fall: die
+Copy-Number-Variante im SMO-Gen mit diagnostischer Implikation und molekularer Konsequenz
+sowie die Familienanamnesen von Patient 1 (Vater mit Typ-2-Diabetes, Mutter mit
+Myokardinfarkt, Schwester mit Netzhauterkrankung, Großmutter väterlicherseits).</p>
 
 
 
@@ -353,7 +432,7 @@ Patientendaten in Beispielen verwenden.</p>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 10:09:00 +0000">
+  <span title="2026-12-18 10:46:00 +0000">
     2026-12-18
   </span>
 

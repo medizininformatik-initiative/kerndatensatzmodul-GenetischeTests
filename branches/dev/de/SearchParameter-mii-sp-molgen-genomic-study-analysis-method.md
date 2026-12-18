@@ -1,6 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-method - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen GenomicStudyAnalysis Method Type - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-method 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Method Type 
 
 
 
@@ -155,6 +155,19 @@
     }]
   }],
   "description" : "Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen nach der angewandten Sequenzier- oder Genotypisierungsmethode (zum Beispiel Panel, Exom, Genom). Die Methode steht in der Extension genomic-study-analysis-method-type, die kein Basis-Suchparameter von Procedure erreicht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

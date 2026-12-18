@@ -1,6 +1,6 @@
-# Family History - Father with Type 2 Diabetes - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: father with type 2 diabetes (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel FamilyMemberHistory: Family History - Father with Type 2 Diabetes
+## Beispiel FamilyMemberHistory: Family history: father with type 2 diabetes (patient 1)
 
 -------
 

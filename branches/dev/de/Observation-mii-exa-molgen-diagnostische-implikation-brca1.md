@@ -1,6 +1,6 @@
-# Diagnostische Implikation BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: Diagnostische Implikation BRCA1 Variante
+## Beispiel Observation: Diagnostic implication of the BRCA1 variant (BRCA1 case)
 
 -------
 

@@ -1,6 +1,6 @@
-# mii-sp-molgen-diagnostic-report-recommended-action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen DiagnosticReport Recommended Action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## SearchParameter: mii-sp-molgen-diagnostic-report-recommended-action 
+## SearchParameter: MII SP MolGen DiagnosticReport Recommended Action 
 
 
 
@@ -155,6 +155,19 @@
     }]
   }],
   "description" : "Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet die Befundberichte, die eine bestimmte Folgemaßnahme empfehlen, etwa einen Bestätigungstest oder eine Therapieempfehlung. Die Referenz steht in der Extension recommended-action und ist über DiagnosticReport.result nicht erreichbar."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

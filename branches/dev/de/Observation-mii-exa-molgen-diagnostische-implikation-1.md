@@ -1,6 +1,6 @@
-# BRAF Variante Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the BRAF variant (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: BRAF Variante Diagnostische Implikation
+## Beispiel Observation: Diagnostic implication of the BRAF variant (BRAF case)
 
 -------
 

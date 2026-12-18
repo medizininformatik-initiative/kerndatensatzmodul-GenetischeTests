@@ -1,6 +1,6 @@
-# BRAF Variante Therapeutische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Therapeutic implication of the BRAF variant (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: BRAF Variante Therapeutische Implikation
+## Beispiel Observation: Therapeutic implication of the BRAF variant (BRAF case)
 
 -------
 

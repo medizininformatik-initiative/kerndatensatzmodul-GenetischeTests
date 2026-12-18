@@ -1,6 +1,6 @@
-# Variante FGFR2-DBP Fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# FGFR2-DBP fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Variante FGFR2-DBP Fusion
+## Example Observation: FGFR2-DBP fusion (FGFR2 fusion case)
 
 -------
 

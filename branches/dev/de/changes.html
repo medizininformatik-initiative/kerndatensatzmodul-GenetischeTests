@@ -70,8 +70,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"12"}
-    h3,h4,h5,h6{--heading-prefix:"12"}</style>
+    <style type="text/css">h2{--heading-prefix:"13"}
+    h3,h4,h5,h6{--heading-prefix:"13"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -218,6 +218,7 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="value-sets.html">ValueSets</a></li>
+      <li><a href="code-systems.html">CodeSystems</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
@@ -422,14 +423,17 @@ werden können.</p>
 <p>Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
 MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
 statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
-angeglichene Logical Model. <strong>Kein Profil, keine Extension, kein ValueSet und kein
-SearchParameter dieses Moduls ändert sich gegenüber 2027.0.0-ballot.1.</strong></p>
+angeglichene Logical Model. <strong>Kein Constraint und kein Binding eines Profils, einer Extension, eines
+ValueSets oder eines SearchParameters dieses Moduls ändert sich gegenüber
+2027.0.0-ballot.1.</strong> Die Beschreibungen der Artefakte sind jetzt englisch, der deutsche
+Text bleibt als Übersetzung erhalten.</p>
 
 <h5 id="keine-breaking-changes">Keine Breaking Changes</h5>
 
-<p>Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist inhaltlich identisch
-mit 2027.0.0-ballot.1; nur die Version, die jedes Artefakt trägt, wechselt auf
-<code class="language-plaintext highlighter-rouge">2027.0.0</code>. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+<p>Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist in Constraints und
+Bindings identisch mit 2027.0.0-ballot.1. Es ändern sich die Version, die jedes Artefakt
+trägt (<code class="language-plaintext highlighter-rouge">2027.0.0</code>), und der beschreibende Text, siehe unten „Beschreibungen und die
+Artefakt-Übersicht“. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
 es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
 dieses Modul <em>referenziert</em>, steht unten unter „Specimen“ und „Was die
 Upstream-Releases geändert haben“.</p>
@@ -569,7 +573,39 @@ Speichel.</li>
 die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
 der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
 ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
-der nennt, wo Specimen profiliert ist) und das oben genannte Bundle.</p>
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle. Diese Zahlen
+beschreiben die bis hierher genannten Änderungen; die folgende Änderung der Beschreibungen
+berührt zusätzlich die <code class="language-plaintext highlighter-rouge">description</code> aller 33 Conformance-Ressourcen.</p>
+
+<h5 id="beschreibungen-und-die-artefakt-übersicht">Beschreibungen und die Artefakt-Übersicht</h5>
+
+<p>Die <a href="artifacts.html">Artefakt-Übersicht</a> zeigt in beiden Sprachen dieses Leitfadens je
+Artefakt einen Text, den der Standardsprache. Bisher war dieser Text bei den meisten
+Artefakten deutsch, fehlte bei 47 Beispielen und war bei zweien identisch.</p>
+
+<ul>
+  <li><strong>Conformance-Ressourcen</strong> (16 Profile, 5 Extensions, 4 ValueSets, 6 SearchParameter,
+das Logical Model und das CapabilityStatement): <code class="language-plaintext highlighter-rouge">description</code> ist englisch; der
+deutsche Text bleibt als <code class="language-plaintext highlighter-rouge">de-DE</code>-Translation-Extension am selben Element erhalten.
+Tippfehler in den deutschen Texten wurden korrigiert. Die sechs SearchParameter und
+das Manifest der Expansionsparameter erscheinen mit einem Titel statt ihrer bloßen Id.</li>
+  <li><strong>Titel:</strong> <code class="language-plaintext highlighter-rouge">MII EX Mol Gen Verwandtschaftsgrad</code> und <code class="language-plaintext highlighter-rouge">MII VS Mol Gen Verwandtschaftsgrad</code>
+heißen jetzt wie überall sonst <code class="language-plaintext highlighter-rouge">MolGen</code>. Namen, Ids und Canonical-URLs sind
+unverändert.</li>
+  <li><strong>Beispiele:</strong> Alle 106 Beispiele haben einen englischen Titel und eine Beschreibung,
+die den Fall nennt, zu dem die Instanz gehört, und ihre Rolle darin. Die Fälle stehen
+auf der Seite <a href="examples.html">Beispiele</a>. Der Inhalt der Beispielinstanzen ist
+unverändert.</li>
+</ul>
+
+<h5 id="terminologie-seiten">Terminologie-Seiten</h5>
+
+<p>Die Terminologie-Seite ist in <a href="value-sets.html">ValueSets</a> und
+<a href="code-systems.html">CodeSystems</a> aufgeteilt (Ballot-Kommentar HDB-749). Die Seite
+ValueSets führt die vier ValueSets dieses Moduls mit dem Element auf, an das sie jeweils
+gebunden sind; die Seite CodeSystems führt die verwendeten CodeSystems und die in diesem
+Leitfaden festgelegten Versionen auf. Dabei korrigiert: die Canonical-URL des
+Clinical-Genomics-ValueSets <code class="language-plaintext highlighter-rouge">condition-inheritance-mode-vs</code>.</p>
 
 <h4 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h4>
 
@@ -1551,7 +1587,7 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 10:09:00 +0000">
+  <span title="2026-12-18 10:46:00 +0000">
     2026-12-18
   </span>
 

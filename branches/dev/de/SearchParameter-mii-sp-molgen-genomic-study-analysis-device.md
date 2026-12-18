@@ -1,6 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen GenomicStudyAnalysis Device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-device 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Device 
 
 
 
@@ -155,6 +155,19 @@
     }]
   }],
   "description" : "Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen, die auf einem bestimmten Sequenzierer oder Analysegerät gelaufen sind, um Ergebnisse auf das erzeugende Gerät zurückzuführen. Das Gerät steht in der Extension genomic-study-analysis-device, nicht in Procedure."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

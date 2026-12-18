@@ -1,6 +1,6 @@
-# mii-exa-molgen-phenotypic-feature-1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Phenotypic feature: long eyelashes (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: mii-exa-molgen-phenotypic-feature-1
+## Beispiel Observation: Phenotypic feature: long eyelashes (NIPBL case)
 
 -------
 

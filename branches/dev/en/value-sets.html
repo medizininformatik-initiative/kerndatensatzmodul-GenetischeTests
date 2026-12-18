@@ -246,6 +246,7 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <li><a href="value-sets.html">Value Sets</a></li>
+      <li><a href="code-systems.html">Code Systems</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <li><a href="examples.html">Examples</a></li>
     </ul>
@@ -339,60 +340,28 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<!-- TODO:REVIEW machine translation of input/translations/de/pagecontent/value-sets.md - reviewed at Gate C -->
 <!-- markdownlint-disable MD041 -->
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Terminologie/Index.page.md, TechnischeImplementierung/Terminologie/MII-ValueSets.page.md, TechnischeImplementierung/Terminologie/ClinicalGenomics.page.md, TechnischeImplementierung/Terminologie/Terminologien.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
-<!-- Split from the former terminology.md per the TF-KDS-agreed menu structure (one
-     page per artifact type); SNOMED CT version policy from the meta wiki page
-     "Terminology Version Policy". The IG Publisher lists the ValueSets on the
-     artifact pages automatically; this page carries the MII notes on them. The
-     module defines 4 own ValueSets and no own CodeSystem; the former separate
-     "Code Systems" page was removed, so this is the module's terminology page.
-     German mirror: input/translations/de/pagecontent/value-sets.md. -->
+<!-- Default-language (English) page on the module's ValueSets. Migrated from the
+     Simplifier guide (Terminologie/Index, MII-ValueSets, ClinicalGenomics) and
+     split from the former terminology page per the TF-KDS-agreed menu structure:
+     one page per artifact type. The code systems the sets draw from are on
+     code-systems.md. German mirror: input/translations/de/pagecontent/value-sets.md. -->
 
 <h3 id="value-sets">Value Sets</h3>
 
 <p>This page describes the ValueSets of the <strong>Molekulargenetischer Befundbericht</strong> module (naming
-convention <code class="language-plaintext highlighter-rouge">MII_VS_&lt;Module&gt;_&lt;Name&gt;</code>). For general guidance on using codes, see
-<a href="http://hl7.org/fhir/R4/terminologies.html">FHIR Terminology</a>; the code systems
-the sets draw from are described in the terminology section of this page — the
-module does not define a code system of its own.</p>
+convention <code class="language-plaintext highlighter-rouge">MII_VS_&lt;Module&gt;_&lt;Name&gt;</code>) and the ValueSets it takes over from HL7 Clinical
+Genomics Reporting. The code systems these sets draw from are described on the
+<a href="code-systems.html">Code Systems</a> page. For general guidance on using codes, see
+<a href="http://hl7.org/fhir/R4/terminologies.html">FHIR Terminology</a>.</p>
 
 <p class="bg-info"><strong>Expansions:</strong> ValueSet expansions in this guide are produced by a FHIR
 terminology server — SU-TermServ if the client certificate is configured,
 otherwise the public HL7 server <code class="language-plaintext highlighter-rouge">tx.fhir.org</code> (in which case some KDS-specific
-ValueSets may not expand completely).</p>
+ValueSets may not expand completely). The code system versions used are pinned in the
+<a href="Parameters-mii-param-molgen-manifest.html">expansion parameters manifest</a>.</p>
 
-<h4 id="terminology-overview">Terminology overview</h4>
-
-<p>The terminology components define the standardized vocabularies for the semantic interoperability of genetic data. The terminologies are organized by their origin:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Section</th>
-      <th>Content</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>MII ValueSets</strong></td>
-      <td>This module's own ValueSets (relationship, family history)</td>
-    </tr>
-    <tr>
-      <td><strong>Clinical Genomics</strong></td>
-      <td>ValueSets and CodeSystems from the HL7 Genomics Reporting IG</td>
-    </tr>
-    <tr>
-      <td><strong>External terminologies</strong></td>
-      <td>International standards (LOINC, SNOMED CT, HGNC, etc.) with licensing information</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="selection-criteria">Selection criteria</h5>
+<h4 id="where-the-valuesets-come-from">Where the ValueSets come from</h4>
 
 <table>
   <thead>
@@ -421,7 +390,7 @@ ValueSets may not expand completely).</p>
   </tbody>
 </table>
 
-<h5 id="binding-strengths">Binding strengths</h5>
+<h4 id="binding-strengths">Binding strengths</h4>
 
 <table>
   <thead>
@@ -455,84 +424,53 @@ ValueSets may not expand completely).</p>
   </tbody>
 </table>
 
-<h5 id="implementation-notes-on-terminology">Implementation notes on terminology</h5>
+<h4 id="valuesets-defined-by-this-module">ValueSets defined by this module</h4>
 
-<ul>
-  <li><strong>Multiple coding</strong>: ICD-10-GM + Orphanet for rare diseases</li>
-  <li><strong>Display values</strong>: always provide them, for usability</li>
-  <li><strong>Versioning</strong>: document terminology versions (particularly the ICD-10-GM annual version)</li>
-  <li><strong>MANE transcripts</strong>: preferred for HGVS notations</li>
-</ul>
-
-<h4 id="this-modules-mii-valuesets">This module's MII ValueSets</h4>
-
-<p>This module defines the following ValueSets of its own for the interoperability of molecular genetic reports.</p>
-
-<h5 id="family-member-snomed">Family Member (SNOMED)</h5>
-
-<p>SNOMED CT codes for family members in the context of the family history.</p>
-
-<p><a href="ValueSet-mii-vs-molgen-family-member-snomed.html">mii-vs-molgen-family-member-snomed</a></p>
-
-<hr />
-
-<h5 id="verwandtschaftsgrad">Verwandtschaftsgrad</h5>
-
-<p>Coding of the degree of relationship for the family history.</p>
-
-<p><a href="ValueSet-mii-vs-molgen-verwandtschaftsgrad.html">mii-vs-molgen-verwandtschaftsgrad</a></p>
-
-<hr />
-
-<h5 id="verwandtschaftsverhältnis">Verwandtschaftsverhältnis</h5>
-
-<p>Coding of the type of relationship (biological, legal, etc.).</p>
-
-<p><a href="ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html">mii-vs-molgen-verwandtschaftsverhaeltnis</a> <!-- TODO:REVIEW typo in the source corrected: "mii-vs-molgen-verwandtsverhaeltnis" -> "mii-vs-molgen-verwandtschaftsverhaeltnis" (exactly one candidate) --></p>
-
-<hr />
-
-<h5 id="familiäre-linie">Familiäre Linie</h5>
-
-<p>Coding of the family line (maternal, paternal, etc.).</p>
-
-<p><a href="ValueSet-mii-vs-molgen-familiaere-linie.html">mii-vs-molgen-familiaere-linie</a></p>
-
-<h4 id="terminologies-from-clinical-genomics">Terminologies from Clinical Genomics</h4>
-
-<p>The following ValueSets and CodeSystems are taken from the <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/">HL7 Clinical Genomics Reporting Implementation Guide STU3</a>. They are not defined by this module.</p>
-
-<h5 id="codesystems-from-clinical-genomics">CodeSystems from Clinical Genomics</h5>
-
-<p>The Clinical Genomics IG defines the following CodeSystems, which are used in this module:</p>
+<p>The module defines four ValueSets. All four serve the family history
+(<a href="StructureDefinition-mii-pr-molgen-familienanamnese.html">MII PR MolGen Familienanamnese</a>).</p>
 
 <table>
   <thead>
     <tr>
-      <th>CodeSystem</th>
-      <th>Description</th>
-      <th>Canonical URL</th>
+      <th>ValueSet</th>
+      <th>Content</th>
+      <th>Bound in</th>
+      <th>Binding</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>TBD Codes</td>
-      <td>Temporary codes for Genomics Reporting</td>
-      <td><code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/tbd-codes-cs</code></td>
+      <td><a href="ValueSet-mii-vs-molgen-family-member-snomed.html">MII VS MolGen Family Member SNOMED</a></td>
+      <td>SNOMED CT codes for the types of related family members</td>
+      <td><code class="language-plaintext highlighter-rouge">FamilyMemberHistory.relationship.coding:snomed</code> of the family history profile</td>
+      <td>extensible</td>
     </tr>
     <tr>
-      <td>Molecular Biomarker Ontology</td>
-      <td>Biomarker categories</td>
-      <td><code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/molecular-biomarker-ontology-cs</code></td>
+      <td><a href="ValueSet-mii-vs-molgen-verwandtschaftsgrad.html">MII VS MolGen Verwandtschaftsgrad</a></td>
+      <td>Degree of relationship between the patient and a family member</td>
+      <td>Extension <a href="StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.html">MII EX MolGen Verwandtschaftsgrad</a></td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html">MII VS MolGen Verwandtschaftsverhaeltnis</a></td>
+      <td>Type of relationship between the patient and a family member</td>
+      <td>Extension <a href="StructureDefinition-mii-ex-molgen-verwandtschaftsverhaeltnis.html">MII EX MolGen Verwandtschaftsverhaeltnis</a></td>
+      <td>extensible</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-mii-vs-molgen-familiaere-linie.html">MII VS MolGen Familiäre Linie</a></td>
+      <td>Family line between the patient and a family member</td>
+      <td>Extension <a href="StructureDefinition-mii-ex-molgen-familiare-linie.html">MII EX MolGen Familiare Linie</a></td>
+      <td>required</td>
     </tr>
   </tbody>
 </table>
 
-<hr />
+<h4 id="valuesets-from-clinical-genomics">ValueSets from Clinical Genomics</h4>
 
-<h5 id="valuesets-from-clinical-genomics">ValueSets from Clinical Genomics</h5>
+<p>The following ValueSets are taken from the <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/">HL7 Clinical Genomics Reporting Implementation Guide STU3</a>. They are not defined by this module; the profiles of this module inherit their bindings.</p>
 
-<h6 id="hgnc-gene-names">HGNC (Gene Names)</h6>
+<h5 id="hgnc-gene-names">HGNC (Gene Names)</h5>
 
 <p>Standardized gene symbols and names from the HUGO Gene Nomenclature Committee. HGNC gene IDs are used with the prefix "HGNC:" as the code and the gene symbol as the display.</p>
 
@@ -542,7 +480,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="hgvs-sequence-variant-nomenclature">HGVS (Sequence Variant Nomenclature)</h6>
+<h5 id="hgvs-sequence-variant-nomenclature">HGVS (Sequence Variant Nomenclature)</h5>
 
 <p>Human Genome Variation Society notation for the standardized description of sequence variants.</p>
 
@@ -552,7 +490,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="dna-change-type">DNA Change Type</h6>
+<h5 id="dna-change-type">DNA Change Type</h5>
 
 <p>Types of DNA changes, based on the Sequence Ontology.</p>
 
@@ -562,7 +500,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="molecular-consequence">Molecular Consequence</h6>
+<h5 id="molecular-consequence">Molecular Consequence</h5>
 
 <p>Molecular consequences of a variant at the transcript and protein level.</p>
 
@@ -572,7 +510,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="functional-effect">Functional Effect</h6>
+<h5 id="functional-effect">Functional Effect</h5>
 
 <p>Functional effects of a variant on biological products or pathways (e.g. loss of function, gain of function).</p>
 
@@ -582,7 +520,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="variant-confidence-status">Variant Confidence Status</h6>
+<h5 id="variant-confidence-status">Variant Confidence Status</h5>
 
 <p>Confidence levels for the assessment of a variant.</p>
 
@@ -592,17 +530,17 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="condition-inheritance-mode">Condition Inheritance Mode</h6>
+<h5 id="condition-inheritance-mode">Condition Inheritance Mode</h5>
 
 <p>Modes of inheritance for genetic diseases (autosomal dominant, recessive, X-linked, etc.).</p>
 
-<p><strong>Canonical:</strong> <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/uv/genomics-reporting/ValueSet/condition-inheritance-vs</code></p>
+<p><strong>Canonical:</strong> <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/uv/genomics-reporting/ValueSet/condition-inheritance-mode-vs</code></p>
 
-<p><a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-condition-inheritance-mode-vs.html">condition-inheritance-vs</a></p>
+<p><a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-condition-inheritance-mode-vs.html">condition-inheritance-mode-vs</a></p>
 
 <hr />
 
-<h6 id="evidence-level-examples">Evidence Level Examples</h6>
+<h5 id="evidence-level-examples">Evidence Level Examples</h5>
 
 <p>Example evidence-level codes for the classification of variants.</p>
 
@@ -612,7 +550,7 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="therapeutic-implication">Therapeutic Implication</h6>
+<h5 id="therapeutic-implication">Therapeutic Implication</h5>
 
 <p>Therapeutic implications of genetic variants.</p>
 
@@ -622,229 +560,13 @@ ValueSets may not expand completely).</p>
 
 <hr />
 
-<h6 id="highlow-codes">High/Low Codes</h6>
+<h5 id="highlow-codes">High/Low Codes</h5>
 
 <p>Codes for relative interpretations (high, low, normal).</p>
 
 <p><strong>Canonical:</strong> <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/ValueSet/observation-interpretation</code></p>
 
 <p><a href="http://hl7.org/fhir/R4/valueset-observation-interpretation.html">observation-interpretation</a></p>
-
-<h4 id="external-terminologies-used">External terminologies used</h4>
-
-<p>This module uses international terminology standards for the semantic coding of genetic findings.</p>
-
-<h5 id="genetic-nomenclature">Genetic nomenclature</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Terminology</th>
-      <th>Description</th>
-      <th>URL</th>
-      <th>License</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>HGNC</strong></td>
-      <td>HUGO Gene Nomenclature Committee - standardized gene symbols</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.genenames.org/geneId</code></td>
-      <td><a href="https://www.genenames.org/about/">CC0</a></td>
-    </tr>
-    <tr>
-      <td><strong>HGVS</strong></td>
-      <td>Human Genome Variation Society - sequence variant notation</td>
-      <td><code class="language-plaintext highlighter-rouge">http://varnomen.hgvs.org</code></td>
-      <td>Open</td>
-    </tr>
-    <tr>
-      <td><strong>ISCN</strong></td>
-      <td>International System for Human Cytogenomic Nomenclature</td>
-      <td>-</td>
-      <td>Commercial</td>
-    </tr>
-    <tr>
-      <td><strong>Sequence Ontology</strong></td>
-      <td>Ontology for genomic annotations</td>
-      <td><code class="language-plaintext highlighter-rouge">http://sequenceontology.org</code></td>
-      <td><a href="http://www.sequenceontology.org/about.html">CC BY-SA</a></td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="clinical-terminologies">Clinical terminologies</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Terminology</th>
-      <th>Description</th>
-      <th>URL</th>
-      <th>License</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>LOINC</strong></td>
-      <td>Logical Observation Identifiers Names and Codes</td>
-      <td><code class="language-plaintext highlighter-rouge">http://loinc.org</code></td>
-      <td><a href="https://loinc.org/license/">LOINC License</a> - free of charge</td>
-    </tr>
-    <tr>
-      <td><strong>SNOMED CT</strong></td>
-      <td>Systematized Nomenclature of Medicine</td>
-      <td><code class="language-plaintext highlighter-rouge">http://snomed.info/sct</code></td>
-      <td><a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologien/SNOMED-CT/_node.html">NRC license</a></td>
-    </tr>
-    <tr>
-      <td><strong>ICD-10-GM</strong></td>
-      <td>ICD-10 German Modification</td>
-      <td><code class="language-plaintext highlighter-rouge">http://fhir.de/CodeSystem/bfarm/icd-10-gm</code></td>
-      <td>BfArM - free of charge</td>
-    </tr>
-    <tr>
-      <td><strong>Orphanet</strong></td>
-      <td>Rare diseases</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.orpha.net</code></td>
-      <td><a href="https://www.orphadata.com/terms-of-use/">CC BY 4.0</a></td>
-    </tr>
-    <tr>
-      <td><strong>OMIM</strong></td>
-      <td>Online Mendelian Inheritance in Man</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.omim.org</code></td>
-      <td><a href="https://www.omim.org/help/agreement">OMIM License</a></td>
-    </tr>
-    <tr>
-      <td><strong>HPO</strong></td>
-      <td>Human Phenotype Ontology</td>
-      <td><code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code></td>
-      <td><a href="https://hpo.jax.org/app/license">Custom</a> - free of charge</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="reference-sequences">Reference sequences</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Database</th>
-      <th>Description</th>
-      <th>URL</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>RefSeq</strong></td>
-      <td>NCBI Reference Sequences</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.ncbi.nlm.nih.gov/refseq</code></td>
-      <td>Preferred: MANE Select transcripts</td>
-    </tr>
-    <tr>
-      <td><strong>Ensembl</strong></td>
-      <td>Ensembl Genome Browser</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.ensembl.org</code></td>
-      <td>Alternative transcript references</td>
-    </tr>
-    <tr>
-      <td><strong>dbSNP</strong></td>
-      <td>Single Nucleotide Polymorphism Database</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.ncbi.nlm.nih.gov/snp</code></td>
-      <td>rs numbers for known variants</td>
-    </tr>
-    <tr>
-      <td><strong>ClinVar</strong></td>
-      <td>Clinical Variant Database</td>
-      <td><code class="language-plaintext highlighter-rouge">http://www.ncbi.nlm.nih.gov/clinvar</code></td>
-      <td>Clinical variant assessments</td>
-    </tr>
-    <tr>
-      <td><strong>COSMIC</strong></td>
-      <td>Catalogue of Somatic Mutations in Cancer</td>
-      <td><code class="language-plaintext highlighter-rouge">https://cancer.sanger.ac.uk/cosmic</code></td>
-      <td>Somatic variants</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="pharmacogenomics">Pharmacogenomics</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Database</th>
-      <th>Description</th>
-      <th>URL</th>
-      <th>Use</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>PharmGKB</strong></td>
-      <td>Pharmacogenomics Knowledge Base</td>
-      <td><code class="language-plaintext highlighter-rouge">https://www.pharmgkb.org</code></td>
-      <td>Evidence levels for pharmacogenetics</td>
-    </tr>
-    <tr>
-      <td><strong>CPIC</strong></td>
-      <td>Clinical Pharmacogenetics Implementation Consortium</td>
-      <td><code class="language-plaintext highlighter-rouge">https://cpicpgx.org</code></td>
-      <td>Dosing recommendations</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="mane-matched-annotation-from-ncbi-and-embl-ebi">MANE (Matched Annotation from NCBI and EMBL-EBI)</h5>
-
-<p>For HGVS notations, <strong>MANE Select</strong> transcripts should be used preferentially:</p>
-
-<ul>
-  <li><strong>MANE Select</strong>: one representative transcript per protein-coding gene</li>
-  <li><strong>MANE Plus Clinical</strong>: additional clinically relevant transcripts</li>
-  <li><strong>Format</strong>: RefSeq NM_ identifiers with version number (e.g. <code class="language-plaintext highlighter-rouge">NM_007294.4</code>)</li>
-  <li><strong>Reference</strong>: <a href="https://www.ncbi.nlm.nih.gov/refseq/MANE/">NCBI MANE</a></li>
-</ul>
-
-<h5 id="versioning-of-the-terminologies">Versioning of the terminologies</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Terminology</th>
-      <th>Recommendation</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>ICD-10-GM</td>
-      <td>State the annual version (e.g. 2024)</td>
-    </tr>
-    <tr>
-      <td>LOINC</td>
-      <td>Document the version at implementation time</td>
-    </tr>
-    <tr>
-      <td>SNOMED CT</td>
-      <td>International Edition + German extension</td>
-    </tr>
-    <tr>
-      <td>RefSeq</td>
-      <td>Always state the transcript version number</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5 id="licensing-notes">Licensing notes</h5>
-
-<p>Using some terminologies requires licensing agreements:</p>
-
-<ul>
-  <li><strong>SNOMED CT</strong>: use in Germany under the BfArM license (NRC)</li>
-  <li><strong>LOINC</strong>: free registration required</li>
-  <li><strong>OMIM</strong>: license required for commercial use</li>
-</ul>
 
 
 
@@ -874,7 +596,7 @@ ValueSets may not expand completely).</p>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 10:09:00 +0000">
+  <span title="2026-12-18 10:46:00 +0000">
     2026-12-18
   </span>
 

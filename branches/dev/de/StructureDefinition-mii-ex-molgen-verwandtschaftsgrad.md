@@ -1,6 +1,6 @@
-# MII EX Mol Gen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII EX MolGen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Extension: MII EX Mol Gen Verwandtschaftsgrad 
+## Extension: MII EX MolGen Verwandtschaftsgrad 
 
 **Context of Use**
 
@@ -189,7 +189,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsgrad",
   "version" : "2027.0.0",
   "name" : "MII_EX_MolGen_Verwandtschaftsgrad",
-  "title" : "MII EX Mol Gen Verwandtschaftsgrad",
+  "title" : "MII EX MolGen Verwandtschaftsgrad",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-17",
@@ -218,7 +218,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.",
+  "description" : "This extension states the degree of relationship between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -240,8 +253,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Mol Gen Verwandtschaftsgrad",
-      "definition" : "Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+      "short" : "MII EX MolGen Verwandtschaftsgrad",
+      "definition" : "This extension states the degree of relationship between the patient and a family member."
     },
     {
       "id" : "Extension.extension",

@@ -1,6 +1,6 @@
-# Agilent SureSelect Human All Exon V7 Protocol - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Agilent SureSelect Human All Exon V7 protocol (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## PlanDefinition: Agilent SureSelect Human All Exon V7 Protocol 
+## PlanDefinition: Agilent SureSelect Human All Exon V7 protocol (WES case) 
 
 -------
 
@@ -19,7 +19,7 @@
 * Metadata: Steward Contact
   * ?: Medizininformatik-Initiative
 * Metadata: Description
-  * ?: Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome
+  * ?: Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case.
 * Metadata: Type
   * ?: Protocol
 * Metadata: PlanDefinition Action
@@ -69,7 +69,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-18T10:09:51+00:00",
+  "date" : "2026-12-18T10:46:59+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -82,7 +82,7 @@
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Target enrichment protocol for whole exome sequencing covering 35.8 Mb of the human exome",
+  "description" : "Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

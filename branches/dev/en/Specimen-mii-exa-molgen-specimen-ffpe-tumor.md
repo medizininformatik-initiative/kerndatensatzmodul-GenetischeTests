@@ -1,6 +1,6 @@
-# FFPE-Tumorgewebe (NSCLC) fuer TSO500 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# FFPE tumor tissue from the lung (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Specimen: FFPE-Tumorgewebe (NSCLC) fuer TSO500
+## Example Specimen: FFPE tumor tissue from the lung (TSO500 case)
 
 -------
 

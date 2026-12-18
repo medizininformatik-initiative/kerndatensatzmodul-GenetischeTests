@@ -1,6 +1,6 @@
-# Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for testing for hereditary breast and ovarian cancer (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel ServiceRequest: Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs
+## Beispiel ServiceRequest: Request for testing for hereditary breast and ovarian cancer (BRCA1 case)
 
 -------
 

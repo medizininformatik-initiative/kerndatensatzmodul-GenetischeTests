@@ -1,6 +1,6 @@
-# mii-exa-molgen-family-member-history-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: mother with breast cancer (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example FamilyMemberHistory: mii-exa-molgen-family-member-history-srcc
+## Example FamilyMemberHistory: Family history: mother with breast cancer (SRCC case)
 
 -------
 

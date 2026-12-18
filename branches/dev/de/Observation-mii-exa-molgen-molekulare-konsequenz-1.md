@@ -1,6 +1,6 @@
-# BRAF Variante Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Molecular consequence of the BRAF variant (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: BRAF Variante Molekulare Konsequenz
+## Beispiel Observation: Molecular consequence of the BRAF variant (BRAF case)
 
 -------
 

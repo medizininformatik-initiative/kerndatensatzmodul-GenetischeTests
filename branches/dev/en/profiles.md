@@ -363,7 +363,7 @@ Three dedicated extensions extend the standard resource:
 * **Verwandtschaftsverhältnis**: type of relationship (biological/adopted)
 * **Familiäre Linie**: maternal or paternal side
 
-For details see [Extensions](extensions.md) 
+For details see [Extensions](extensions.md)
 
 #### Clinical significance of the family history
 

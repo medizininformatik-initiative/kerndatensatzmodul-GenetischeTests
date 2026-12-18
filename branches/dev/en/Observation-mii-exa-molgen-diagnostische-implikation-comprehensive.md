@@ -1,6 +1,6 @@
-# Diagnostic Implication for KMT2A Variant - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the KMT2A variant (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Diagnostic Implication for KMT2A Variant
+## Example Observation: Diagnostic implication of the KMT2A variant (WES case)
 
 -------
 

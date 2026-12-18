@@ -1,6 +1,6 @@
-# mii-exa-befund-bundle-befund-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Transaction bundle of the SRCC case - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Bundle: mii-exa-befund-bundle-befund-srcc
+## Example Bundle: Transaction bundle of the SRCC case
 
 
 

@@ -1,6 +1,6 @@
-# mii-exa-molgen-bundle-befund-2-nipbl-condition-lab - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Suspected diagnosis Cornelia de Lange syndrome (NIPBL case, laboratory view) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Condition: mii-exa-molgen-bundle-befund-2-nipbl-condition-lab
+## Example Condition: Suspected diagnosis Cornelia de Lange syndrome (NIPBL case, laboratory view)
 
 -------
 

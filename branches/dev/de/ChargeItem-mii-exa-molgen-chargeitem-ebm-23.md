@@ -1,6 +1,6 @@
-# mii-exa-molgen-chargeitem-ebm-23 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Billing item EBM 11302: surcharge for complex genetic analyses (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel ChargeItem: mii-exa-molgen-chargeitem-ebm-23
+## Beispiel ChargeItem: Billing item EBM 11302: surcharge for complex genetic analyses (NIPBL case)
 
 -------
 

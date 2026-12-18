@@ -1,6 +1,6 @@
-# TSO500 Sequencing on NovaSeq 6000 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Procedure: TSO500 Sequencing on NovaSeq 6000
+## Beispiel Procedure: Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case)
 
 -------
 

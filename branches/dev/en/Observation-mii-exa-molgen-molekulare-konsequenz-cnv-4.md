@@ -1,6 +1,6 @@
-# CNV SMO Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Molecular consequence of the SMO copy number variant (standalone, patient 2) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: CNV SMO Molekulare Konsequenz
+## Example Observation: Molecular consequence of the SMO copy number variant (standalone, patient 2)
 
 -------
 

@@ -45,11 +45,11 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 **Date:** 2026-12-17 · **Release**
 
-The release of the 2027 line. It moves the module onto the released versions of the MII modules it builds on, takes the core Specimen profile from the Base package instead of the Biobank package, and carries the logical model that was brought in line with Clinical Genomics Reporting STU3. **No profile, extension, value set or search parameter of this module changes against 2027.0.0-ballot.1.**
+The release of the 2027 line. It moves the module onto the released versions of the MII modules it builds on, takes the core Specimen profile from the Base package instead of the Biobank package, and carries the logical model that was brought in line with Clinical Genomics Reporting STU3. **No constraint or binding of a profile, extension, value set or search parameter of this module changes against 2027.0.0-ballot.1.** The descriptions of the artifacts are now English, with the German text as a translation.
 
 ##### No breaking changes
 
-Every profile, extension and value set of this module is content-identical to 2027.0.0-ballot.1; only the version each artifact carries moves to `2027.0.0`. Data that validated against the ballot version validates against this one, as far as this module's own profiles are concerned. What changed in the profiles this module **references** is listed under "Specimen" and "What the upstream releases changed" below.
+Every profile, extension and value set of this module is identical to 2027.0.0-ballot.1 in its constraints and bindings. What moves is the version each artifact carries (`2027.0.0`) and its descriptive text, see "Descriptions and the artifacts page" below. Data that validated against the ballot version validates against this one, as far as this module's own profiles are concerned. What changed in the profiles this module **references** is listed under "Specimen" and "What the upstream releases changed" below.
 
 ##### Dependencies moved to the released MII modules
 
@@ -96,7 +96,19 @@ The logical model gained the elements the STU3 migration had introduced in the p
 * The RefSeq transcript ids in the examples carry the version of the current MANE release (v1.5) — 31 ids across 30 genes, for instance BRCA1 `NM_007294.3` → `NM_007294.4` and BRAF `NM_004333.4` → `NM_004333.6`. The two HGVS expressions on a bumped transcript, `NM_004333.6:c.1799T>A` and `NM_007294.4:c.5266dup`, describe the same genomic change as before (checked with VariantValidator); the latter also drops the redundant base of the former `c.5266dupC`. The example transcript id in the definition text of `Variante.component:representative-transcript-ref-seq` follows.
 * The two Specimen resources inside the transaction bundle `mii-exa-molgen-bundle-comprehensive-wes` now conform to `SpecimenCore` (they were plain `Specimen` resources) and carry `status`. Their specimen types were corrected: the EDTA blood sample was coded as plasma, the DNA library as saliva.
 
-**Measured.** A build before and a build after this change differ as follows across the 140 generated resources: 37 are byte-identical, 100 differ only in the version string and the newly set date, and three differ in content — the ImplementationGuide resource (dependencies), the logical model (one definition text naming where Specimen is profiled) and the bundle named above.
+**Measured.** A build before and a build after this change differ as follows across the 140 generated resources: 37 are byte-identical, 100 differ only in the version string and the newly set date, and three differ in content — the ImplementationGuide resource (dependencies), the logical model (one definition text naming where Specimen is profiled) and the bundle named above. These figures describe the changes listed up to here; the description change below additionally touches the `description` of all 33 conformance resources.
+
+##### Descriptions and the artifacts page
+
+The [Artifacts Summary](artifacts.md) shows one text per artifact in both languages of this guide, the one of the default language. Until now that text was German for most artifacts, missing for 47 examples and identical for two.
+
+* **Conformance resources** (16 profiles, 5 extensions, 4 value sets, 6 search parameters, the logical model and the CapabilityStatement): `description` is English; the German text is kept as a `de-DE` translation extension on the same element. Typing errors in the German texts were corrected. The six search parameters and the expansion parameters manifest are listed with a title instead of their bare id.
+* **Titles:** `MII EX Mol Gen Verwandtschaftsgrad` and `MII VS Mol Gen Verwandtschaftsgrad` are now spelled `MolGen`, as everywhere else. Names, ids and canonical URLs are unchanged.
+* **Examples:** all 106 examples have an English title and a description that names the case the instance belongs to and its role in it. The cases are listed on the [Examples](examples.md) page. The content of the example instances is unchanged.
+
+##### Terminology pages
+
+The terminology page is split into [Value Sets](value-sets.md) and [Code Systems](code-systems.md) (ballot comment HDB-749). The Value Sets page lists the four ValueSets of this module with the element each is bound to; the Code Systems page lists the code systems used and the versions this guide pins. Corrected on the way: the canonical URL of the Clinical Genomics value set `condition-inheritance-mode-vs`.
 
 #### Version 2027.0.0-ballot.1
 

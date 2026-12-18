@@ -1,6 +1,6 @@
-# Molekulargentischer Befund Familiäre Belastung für Brust- und Eierstockkrebs - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example DiagnosticReport: Molekulargentischer Befund Familiäre Belastung für Brust- und Eierstockkrebs
+## Example DiagnosticReport: Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case)
 
 -------
 

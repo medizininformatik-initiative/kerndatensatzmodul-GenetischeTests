@@ -1,6 +1,6 @@
-# Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Microsatellite instability in a tumor specimen (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: Mikrosatelliteninstabilität
+## Beispiel Observation: Microsatellite instability in a tumor specimen (BRAF case)
 
 -------
 

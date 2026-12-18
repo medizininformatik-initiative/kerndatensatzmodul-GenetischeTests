@@ -1,6 +1,6 @@
-# Family History - Sister with Retinal Disorder - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: sister with retinal disorder (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example FamilyMemberHistory: Family History - Sister with Retinal Disorder
+## Example FamilyMemberHistory: Family history: sister with retinal disorder (patient 1)
 
 -------
 

@@ -1,6 +1,6 @@
-# mii-exa-molgen-specimen-1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Colon tissue specimen (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Specimen: mii-exa-molgen-specimen-1
+## Beispiel Specimen: Colon tissue specimen (BRAF case)
 
 -------
 

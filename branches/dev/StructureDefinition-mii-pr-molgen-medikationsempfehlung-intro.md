@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-medikationsempfehlung-intro.md - reviewed at Gate C -->
 <!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Therapieempfehlungen/Medikationsempfehlung-Task.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
      Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
@@ -7,10 +6,8 @@
 
 #### Description
 
-<!-- TODO:REVIEW the German page has a typo here ("medikamanetöse" instead of "medikamentöse"); translated as intended, i.e. "medication-based". -->
 The profile of this Task resource serves to propose medication-based measures on the basis of the genetic results.
 
-<!-- TODO:REVIEW the column alias "Basis" in the following query block is still German; it is left unchanged because the rule is not to modify code blocks. Decide at Gate C whether query blocks should be localised. -->
 
 ---
 

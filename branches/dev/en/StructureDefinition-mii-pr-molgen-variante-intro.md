@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-variante-intro.md - reviewed at Gate C -->
 <!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
      (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
      Simplifier directives are resolved according to references/fql-crosswalk.md. -->
@@ -37,7 +36,6 @@ Example of the correct entry in `component[representative-transcript-ref-seq]`:
 
 Further information on MANE: https://www.ncbi.nlm.nih.gov/refseq/MANE/
 
-<!-- TODO:REVIEW unresolved FQL metadata block below (url/status/version). references/fql-crosswalk.md says to drop such a block, because the publisher generates that header itself. Carried over verbatim because this task translates only; the same block stands in the German file. The select labels stay German ("Basis") since they sit inside a code block. -->
 
 ---
 

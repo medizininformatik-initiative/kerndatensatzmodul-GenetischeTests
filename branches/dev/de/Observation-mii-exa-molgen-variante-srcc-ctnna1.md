@@ -1,6 +1,6 @@
-# mii-exa-molgen-variante-srcc-ctnna1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# CTNNA1 variant c.1030del (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: mii-exa-molgen-variante-srcc-ctnna1
+## Beispiel Observation: CTNNA1 variant c.1030del (SRCC case)
 
 -------
 

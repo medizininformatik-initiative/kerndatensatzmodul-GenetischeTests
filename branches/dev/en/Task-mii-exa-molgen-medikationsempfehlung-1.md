@@ -1,6 +1,6 @@
-# BRAF Variante Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Medication recommendation for the BRAF variant (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Task: BRAF Variante Medikationsempfehlung
+## Example Task: Medication recommendation for the BRAF variant (BRAF case)
 
 -------
 

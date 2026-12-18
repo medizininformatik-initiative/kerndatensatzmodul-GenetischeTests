@@ -1,6 +1,6 @@
-# mii-exa-molgen-practitioner-physician - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Requesting physician (shared by five cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Practitioner: mii-exa-molgen-practitioner-physician
+## Beispiel Practitioner: Requesting physician (shared by five cases)
 
 -------
 

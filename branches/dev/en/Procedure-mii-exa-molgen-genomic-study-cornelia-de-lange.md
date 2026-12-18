@@ -1,6 +1,6 @@
-# Genomic Study Cornelia de Lange Panel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study with the Cornelia de Lange panel (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: Genomic Study Cornelia de Lange Panel
+## Example Procedure: Genomic study with the Cornelia de Lange panel (NIPBL case)
 
 -------
 

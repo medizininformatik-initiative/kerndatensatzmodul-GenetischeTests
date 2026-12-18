@@ -1,6 +1,6 @@
-# mii-exa-molgen-medikationsempfehlung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Medication recommendation: FGFR inhibitor (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Task: mii-exa-molgen-medikationsempfehlung-fgfr2-fusion
+## Beispiel Task: Medication recommendation: FGFR inhibitor (FGFR2 fusion case)
 
 -------
 

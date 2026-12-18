@@ -331,35 +331,35 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
 * Parameter: default-canonical-version
   * Value: [CRMI ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html)
 * Parameter: default-canonical-version
-  * Value: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutationslast.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.md)
+  * Value: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md)
 * Parameter: default-canonical-version
   * Value: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
 * Parameter: default-canonical-version
   * Value: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md)
 * Parameter: default-canonical-version
-  * Value: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md)
-* Parameter: default-canonical-version
-  * Value: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md)
-* Parameter: default-canonical-version
   * Value: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md)
 * Parameter: default-canonical-version
   * Value: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md)
 * Parameter: default-canonical-version
-  * Value: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md)
+  * Value: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md)
 * Parameter: default-canonical-version
   * Value: [MII PR MolGen Mikrosatelliteninstabilität](StructureDefinition-mii-pr-molgen-mikrosatelliteninstabilitaet.md)
 * Parameter: default-canonical-version
+  * Value: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md)
+* Parameter: default-canonical-version
   * Value: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutationslast.md)
 
 
 
@@ -1361,72 +1361,9 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "PlanDefinition/mii-exa-molgen-protocol-agilent-sureselect"
       },
-      "name" : "Agilent SureSelect Human All Exon V7 Protocol",
-      "description" : "Protokoll für Exom-Anreicherung",
+      "name" : "Agilent SureSelect Human All Exon V7 protocol (WES case)",
+      "description" : "Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case.",
       "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-1.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-1"
-      },
-      "name" : "Anforderung BRAF Genetische Testung",
-      "description" : "Beispiel für Anforderung für genetische Testung auf genetische Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-2.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-2"
-      },
-      "name" : "Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom",
-      "description" : "Beispiel für Anforderung für genetische Testung auf pathogene Variante im NIPBL Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-trurisk-panel"
-      },
-      "name" : "Anforderung Molekulargenetische Diagnose Familiäre Belastung für Brust- und Eierstockkrebs",
-      "description" : "Beispiel für Anforderung für genetische Testung bei Familiärer Belastung für Brust- und Eierstockkrebs.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-wes.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-wes"
-      },
-      "name" : "Anforderung Whole Exome Sequencing",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
     },
     {
       "extension" : [{
@@ -1440,8 +1377,72 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "DocumentReference/mii-exa-molgen-documentreference-bed-file"
       },
-      "name" : "BED File for Target Regions",
-      "description" : "BED-Datei mit den Zielregionen des Exom-Kits",
+      "name" : "BED file with the target regions (WES case)",
+      "description" : "BED file with the target regions of the exome kit used in the WES case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ChargeItem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-24.html"
+      }],
+      "reference" : {
+        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-24"
+      },
+      "name" : "Billing item EBM 11301: basic fee for in-vitro diagnostics (NIPBL case)",
+      "description" : "Billing item of the NIPBL case under the German EBM fee schedule, code 11301: basic fee for human genetic in-vitro diagnostics on a submitted specimen.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ChargeItem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-23.html"
+      }],
+      "reference" : {
+        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-23"
+      },
+      "name" : "Billing item EBM 11302: surcharge for complex genetic analyses (NIPBL case)",
+      "description" : "Billing item of the NIPBL case under the German EBM fee schedule, code 11302: surcharge for overheads and the scientific medical assessment of complex genetic analyses.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ChargeItem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-22.html"
+      }],
+      "reference" : {
+        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-22"
+      },
+      "name" : "Billing item EBM 11512: deletion and duplication analysis (NIPBL case)",
+      "description" : "Billing item of the NIPBL case under the German EBM fee schedule, code 11512: targeted detection or exclusion of large deletions and duplications.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ChargeItem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-21.html"
+      }],
+      "reference" : {
+        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-21"
+      },
+      "name" : "Billing item EBM 11513: postnatal mutation search (NIPBL case)",
+      "description" : "Billing item of the NIPBL case under the German EBM fee schedule, code 11513: postnatal search for a constitutional genomic mutation.",
       "exampleBoolean" : true
     },
     {
@@ -1451,30 +1452,14 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-mutationslast-1.html"
+        "valueUri" : "Observation-mii-exa-molgen-genotyp-1.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-molgen-mutationslast-1"
+        "reference" : "Observation/mii-exa-molgen-genotyp-1"
       },
-      "name" : "Beispiel Mutationslast in Tumorprobe",
-      "description" : "Beispiel für Mutationslast in Tumorprobe.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Task"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Task-mii-exa-molgen-folgemassnahme-1.html"
-      }],
-      "reference" : {
-        "reference" : "Task/mii-exa-molgen-folgemassnahme-1"
-      },
-      "name" : "BRAF Empfohlene Folgemaßnahme",
-      "description" : "Beispiel für empfohlene Folgemaßnahme abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"
+      "name" : "BRAF genotype (BRAF case)",
+      "description" : "Genotype of the BRAF gene, derived from the BRAF variant of the BRAF case. A result of report 1.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
     },
     {
       "extension" : [{
@@ -1488,8 +1473,120 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-variante-1"
       },
-      "name" : "BRAF Variante",
-      "description" : "Beispiel für genetische Variante im BRAF Gen an Hand von NGS.",
+      "name" : "BRAF variant c.1799T>A (BRAF case)",
+      "description" : "Variant NM_004333.6:c.1799T>A, p.(Val600Glu), in the BRAF gene, found by NGS in the colon tissue of patient 1. The central finding of the BRAF case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-genotyp-brca1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-genotyp-brca1"
+      },
+      "name" : "BRCA1 genotype (BRCA1 case)",
+      "description" : "Genotype of the BRCA1 gene, derived from the BRCA1 variant of the BRCA1 case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-variante-brca1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-variante-brca1"
+      },
+      "name" : "BRCA1 variant (BRCA1 case)",
+      "description" : "Variant in the BRCA1 gene, found by sequencing in the breast tissue specimen of patient 3. The central finding of the BRCA1 case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Specimen"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Specimen-mii-exa-molgen-specimen-brca1.html"
+      }],
+      "reference" : {
+        "reference" : "Specimen/mii-exa-molgen-specimen-brca1"
+      },
+      "name" : "Breast tissue specimen (BRCA1 case)",
+      "description" : "Tissue specimen from the breast of patient 3, collected on 2022-11-01. The material examined in the BRCA1 case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Specimen"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Specimen-mii-exa-molgen-specimen-1.html"
+      }],
+      "reference" : {
+        "reference" : "Specimen/mii-exa-molgen-specimen-1"
+      },
+      "name" : "Colon tissue specimen (BRAF case)",
+      "description" : "Tissue specimen from the colon of patient 1, collected on 2022-03-24. The material examined in the BRAF case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-molgen-condition-nipbl-clinical.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-molgen-condition-nipbl-clinical"
+      },
+      "name" : "Confirmed diagnosis Cornelia de Lange syndrome (NIPBL case, clinical view)",
+      "description" : "Diagnosis of patient 2 in the clinical view: ICD-10-GM Q87.1 with the diagnostic certainty confirmed (G), and OMIM 122470. Part of the clinical transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Media"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Media-mii-exa-molgen-media-coverage-plot.html"
+      }],
+      "reference" : {
+        "reference" : "Media/mii-exa-molgen-media-coverage-plot"
+      },
+      "name" : "Coverage plot (WES case)",
+      "description" : "Graphical representation of the sequencing coverage achieved in the WES case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-variante-srcc-ctnna1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-variante-srcc-ctnna1"
+      },
+      "name" : "CTNNA1 variant c.1030del (SRCC case)",
+      "description" : "Variant NM_001903.5:c.1030del in the CTNNA1 gene, found in the blood of patient 4. The central finding of the SRCC case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {
@@ -1504,167 +1601,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-1"
       },
-      "name" : "BRAF Variante Diagnostische Implikation",
-      "description" : "Beispiel für diagnostische Implikation abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Task"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Task-mii-exa-molgen-medikationsempfehlung-1.html"
-      }],
-      "reference" : {
-        "reference" : "Task/mii-exa-molgen-medikationsempfehlung-1"
-      },
-      "name" : "BRAF Variante Medikationsempfehlung",
-      "description" : "Beispiel für Medikationsempfehlung abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-molekulare-konsequenz-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-1"
-      },
-      "name" : "BRAF Variante Molekulare Konsequenz",
-      "description" : "Beispiel für molekulare Konsequenz abgeleitet von genetischer Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-therapeutische-implikation-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-therapeutische-implikation-1"
-      },
-      "name" : "BRAF Variante Therapeutische Implikation",
-      "description" : "Beispiel für therapeutische Implikation abgeleitet von genetische Variante im BRAF Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-cnv-4.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-cnv-4"
-      },
-      "name" : "CNV SMO Diagnostische Implikation",
-      "description" : "Beispiel für diagnostische Implikation abgeleitet von Copy Number Variante im SMO Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-molekulare-konsequenz-cnv-4.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-cnv-4"
-      },
-      "name" : "CNV SMO Molekulare Konsequenz",
-      "description" : "Beispiel für molekulare Konsequenz abgeleitet von Copy Number Variante im SMO Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-molgen-bundle-comprehensive-wes.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-molgen-bundle-comprehensive-wes"
-      },
-      "name" : "Comprehensive WES Bundle with Full Technical Documentation",
-      "description" : "Transaktions-Bundle für eine vollständige Whole Exome Sequencing Analyse mit detaillierten technischen Angaben zu Geräten, Kits, Metriken und Bioinformatik-Pipeline. Dieses Beispiel zeigt die erweiterten Dokumentationsmöglichkeiten für Forschungsprojekte.",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-comprehensive-wes"
-      },
-      "name" : "Comprehensive WES Report with Full Technical Documentation",
-      "description" : "Beispiel für einen vollständigen WES-Bericht mit detaillierten technischen Angaben",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-comprehensive-wes.html"
-      }],
-      "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-comprehensive-wes"
-      },
-      "name" : "Comprehensive Whole Exome Sequencing Study",
-      "description" : "Vollständiges Exom-Sequenzierung Beispiel mit detaillierten technischen Angaben",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Media"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Media-mii-exa-molgen-media-coverage-plot.html"
-      }],
-      "reference" : {
-        "reference" : "Media/mii-exa-molgen-media-coverage-plot"
-      },
-      "name" : "Coverage Plot",
-      "description" : "Graphical representation of sequencing coverage",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-comprehensive.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-comprehensive"
-      },
-      "name" : "Diagnostic Implication for KMT2A Variant",
+      "name" : "Diagnostic implication of the BRAF variant (BRAF case)",
+      "description" : "Diagnostic implication derived from the BRAF variant of the BRAF case. A result of report 1.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
     },
     {
@@ -1679,8 +1617,88 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-brca1"
       },
-      "name" : "Diagnostische Implikation BRCA1 Variante",
-      "description" : "Beispiel für diagnostische Implikation abgeleitet von SNP im BRCA1.",
+      "name" : "Diagnostic implication of the BRCA1 variant (BRCA1 case)",
+      "description" : "Diagnostic implication derived from the BRCA1 variant of the BRCA1 case. A result of the report of this case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-srcc-ctnna1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-srcc-ctnna1"
+      },
+      "name" : "Diagnostic implication of the CTNNA1 variant (SRCC case)",
+      "description" : "Diagnostic implication derived from the CTNNA1 variant of the SRCC case. A result of the report of this case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-fgfr2-fusion"
+      },
+      "name" : "Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case)",
+      "description" : "Diagnostic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-comprehensive.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-comprehensive"
+      },
+      "name" : "Diagnostic implication of the KMT2A variant (WES case)",
+      "description" : "Diagnostic implication derived from the KMT2A variant of the WES case: clinical significance pathogenic, with the level of evidence.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-2.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-2"
+      },
+      "name" : "Diagnostic implication of the NIPBL variant (NIPBL case)",
+      "description" : "Diagnostic implication derived from the NIPBL variant of the NIPBL case. A result of report 2.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-cnv-4.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-cnv-4"
+      },
+      "name" : "Diagnostic implication of the SMO copy number variant (standalone, patient 2)",
+      "description" : "Diagnostic implication derived from the SMO copy number variant. Belongs to the standalone CNV example.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
     },
     {
@@ -1695,8 +1713,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Specimen/mii-exa-molgen-specimen-dna-library"
       },
-      "name" : "DNA Library",
-      "description" : "Prepared DNA library for sequencing",
+      "name" : "DNA library (WES case)",
+      "description" : "DNA library prepared for sequencing from the blood specimen of the WES case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Specimen"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Specimen-mii-exa-molgen-specimen-2.html"
+      }],
+      "reference" : {
+        "reference" : "Specimen/mii-exa-molgen-specimen-2"
+      },
+      "name" : "EDTA blood specimen (NIPBL case)",
+      "description" : "EDTA blood specimen of patient 2, collected on 2021-11-23. The material examined in the NIPBL case.",
       "exampleBoolean" : true
     },
     {
@@ -1711,25 +1745,41 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Specimen/mii-exa-molgen-specimen-blood-edta"
       },
-      "name" : "EDTA Blood Sample",
-      "description" : "EDTA-Blutprobe für DNA-Extraktion",
+      "name" : "EDTA blood specimen (WES case)",
+      "description" : "EDTA blood specimen for DNA extraction. The starting material of the WES case.",
       "exampleBoolean" : true
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Task"
+        "valueString" : "Specimen"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Task-mii-exa-molgen-folgemassnahme-brca1.html"
+        "valueUri" : "Specimen-mii-exa-molgen-specimen-srcc.html"
       }],
       "reference" : {
-        "reference" : "Task/mii-exa-molgen-folgemassnahme-brca1"
+        "reference" : "Specimen/mii-exa-molgen-specimen-srcc"
       },
-      "name" : "Empfohlene Folgemaßnahme bei BRCA1 Variante",
-      "description" : "Beispiel für empfohlene Folgemaßnahme abgeleitet von genetischer Variante im BRCA1 Gen an Hand von NGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"
+      "name" : "EDTA blood specimen 1 (SRCC case)",
+      "description" : "First EDTA blood specimen of patient 4 (identifier 00070024), collected on 2022-11-30. The specimen the request and the variant of the SRCC case refer to.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Specimen"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Specimen-mii-exa-molgen-specimen-srcc-2.html"
+      }],
+      "reference" : {
+        "reference" : "Specimen/mii-exa-molgen-specimen-srcc-2"
+      },
+      "name" : "EDTA blood specimen 2 (SRCC case)",
+      "description" : "Second EDTA blood specimen of patient 4 (identifier 00070025), collected on 2022-11-30. Shows a report that is based on two specimens.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1743,8 +1793,40 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-diabetes"
       },
-      "name" : "Family History - Father with Type 2 Diabetes",
-      "description" : "Example of family member history documenting father's Type 2 diabetes mellitus (ICD-10: E11.9)",
+      "name" : "Family history: father with type 2 diabetes (patient 1)",
+      "description" : "Family history of patient 1: the father with type 2 diabetes mellitus (ICD-10-GM E11.9), with age at onset. Shows a non-oncological family history.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "FamilyMemberHistory"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-1.html"
+      }],
+      "reference" : {
+        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-1"
+      },
+      "name" : "Family history: mother with BRAF-mutated melanoma (patient 1)",
+      "description" : "Family history of patient 1: the mother, who died of a malignant melanoma with a BRAF V600E mutation. Report 3 references it as supporting information.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "FamilyMemberHistory"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-srcc.html"
+      }],
+      "reference" : {
+        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-srcc"
+      },
+      "name" : "Family history: mother with breast cancer (SRCC case)",
+      "description" : "Family history of patient 4: the mother, who died of a malignant neoplasm of the breast. One of the reasons for the request of the SRCC case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
     },
     {
@@ -1759,8 +1841,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-mi"
       },
-      "name" : "Family History - Mother with Myocardial Infarction",
-      "description" : "Example of family member history documenting mother's ST-elevation myocardial infarction (ICD-10: I21.2)",
+      "name" : "Family history: mother with myocardial infarction (patient 1)",
+      "description" : "Family history of patient 1: the mother with an ST-elevation myocardial infarction (ICD-10-GM I21.2). Shows a non-oncological family history.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "FamilyMemberHistory"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-2.html"
+      }],
+      "reference" : {
+        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-2"
+      },
+      "name" : "Family history: paternal grandmother (patient 1)",
+      "description" : "Family history of patient 1: the deceased paternal grandmother. Shows the three relationship extensions of this module: degree of relationship, type of relationship and family line.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
     },
     {
@@ -1775,8 +1873,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-retinal"
       },
-      "name" : "Family History - Sister with Retinal Disorder",
-      "description" : "Example of family member history documenting sister's retinal disorder (ICD-10: H35.8)",
+      "name" : "Family history: sister with retinal disorder (patient 1)",
+      "description" : "Family history of patient 1: the sister with a retinal disorder (ICD-10-GM H35.8). Shows a non-oncological family history.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
     },
     {
@@ -1791,8 +1889,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "DocumentReference/mii-exa-molgen-documentreference-fastq"
       },
-      "name" : "FASTQ Sequencing Files",
-      "description" : "Raw sequencing data files",
+      "name" : "FASTQ sequencing files (WES case)",
+      "description" : "Raw sequencing data files of the WES case in FASTQ format.",
       "exampleBoolean" : true
     },
     {
@@ -1807,9 +1905,25 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Specimen/mii-exa-molgen-specimen-ffpe-tumor"
       },
-      "name" : "FFPE-Tumorgewebe (NSCLC) fuer TSO500",
-      "description" : "Formalinfixiertes, in Paraffin eingebettetes Tumorgewebe aus der Lunge, Ausgangsmaterial der TSO500-v2-Analyse bei nicht-kleinzelligem Lungenkarzinom",
+      "name" : "FFPE tumor tissue from the lung (TSO500 case)",
+      "description" : "Formalin-fixed, paraffin-embedded tumor tissue from the lung. The starting material of the TSO500 v2 analysis of a non-small cell lung carcinoma.",
       "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-variante-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-variante-fgfr2-fusion"
+      },
+      "name" : "FGFR2-DBP fusion (FGFR2 fusion case)",
+      "description" : "Gene fusion FGFR2-DBP, found in patient 5. The central finding of the FGFR2 fusion case and an example of a structural variant.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {
       "extension" : [{
@@ -1823,8 +1937,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-braf"
       },
-      "name" : "Genomic Study Analysis BRAF",
-      "description" : "Analyse der BRAF Region mittels NGS",
+      "name" : "Genomic study analysis of the BRAF region (BRAF case)",
+      "description" : "NGS analysis of the BRAF region. The analysis that belongs to the genomic study of the BRAF case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
     },
     {
@@ -1839,8 +1953,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-cornelia-de-lange"
       },
-      "name" : "Genomic Study Analysis Cornelia de Lange Panel",
-      "description" : "NGS-Analyse des Cornelia de Lange-Syndrom Panels",
+      "name" : "Genomic study analysis of the Cornelia de Lange panel (NIPBL case)",
+      "description" : "NGS analysis of the Cornelia de Lange syndrome panel. The analysis that belongs to the genomic study of the NIPBL case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
     },
     {
@@ -1855,9 +1969,105 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-trurisk-panel"
       },
-      "name" : "Genomic Study Analysis TruRisk Panel v3",
-      "description" : "NGS-Analyse des TruRisk Panel v3 für erblichen Brust- und Eierstockkrebs",
+      "name" : "Genomic study analysis of the TruRisk panel v3 (BRCA1 case)",
+      "description" : "NGS analysis of the TruRisk panel v3 for hereditary breast and ovarian cancer. The analysis that belongs to the genomic study of the BRCA1 case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-bioinformatics.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-bioinformatics"
+      },
+      "name" : "Genomic study analysis: bioinformatics (WES case)",
+      "description" : "Bioinformatic evaluation of the whole exome sequencing data. The third of the three analyses of the WES case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-library-prep.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-library-prep"
+      },
+      "name" : "Genomic study analysis: library preparation (WES case)",
+      "description" : "Library preparation for whole exome sequencing. The first of the three analyses of the WES case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-sequencing.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-sequencing"
+      },
+      "name" : "Genomic study analysis: sequencing (WES case)",
+      "description" : "Sequencing for whole exome sequencing, with detailed run metrics. The second of the three analyses of the WES case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-tso500-libprep.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-tso500-libprep"
+      },
+      "name" : "Genomic study analysis: TSO500 library preparation (TSO500 case)",
+      "description" : "Library preparation and hybrid capture target enrichment with the TSO500 panel. The first of the two analyses of the TSO500 case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-tso500-sequencing.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-tso500-sequencing"
+      },
+      "name" : "Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case)",
+      "description" : "Paired-end sequencing of the TSO500 library on an Illumina NovaSeq 6000. The second of the two analyses of the TSO500 case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Procedure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-1.html"
+      }],
+      "reference" : {
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-1"
+      },
+      "name" : "Genomic study of the colorectal adenocarcinoma (BRAF case)",
+      "description" : "Genomic study behind report 1 of the BRAF case: the molecular genetic investigation of the colorectal adenocarcinoma of patient 1. Its analysis is the genomic study analysis of the BRAF region.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
     },
     {
       "extension" : [{
@@ -1871,8 +2081,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-cornelia-de-lange"
       },
-      "name" : "Genomic Study Cornelia de Lange Panel",
-      "description" : "Genomische Studie für Cornelia de Lange-Syndrom Panel",
+      "name" : "Genomic study with the Cornelia de Lange panel (NIPBL case)",
+      "description" : "Genomic study for the Cornelia de Lange syndrome panel of patient 2. The investigation behind report 2 of the NIPBL case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
     },
     {
@@ -1887,8 +2097,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-trurisk-panel"
       },
-      "name" : "Genomic Study TruRisk Panel v3",
-      "description" : "Genomische Studie für TruRisk Panel v3",
+      "name" : "Genomic study with the TruRisk panel v3 (BRCA1 case)",
+      "description" : "Genomic study with the TruRisk panel v3 for hereditary breast and ovarian cancer. The investigation behind the report of the BRCA1 case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
     },
     {
@@ -1903,57 +2113,73 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-molgen-genomic-study-tso500"
       },
-      "name" : "Genomic Study TSO500 NSCLC",
-      "description" : "Komprehensives Tumor-Profiling mit TSO500 bei nicht-kleinzelligem Lungenkarzinom (NSCLC)",
+      "name" : "Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case)",
+      "description" : "Comprehensive tumor profiling with the TSO500 panel in a non-small cell lung carcinoma (NSCLC). It groups the library preparation and the sequencing of the TSO500 case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "Procedure"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-genotyp-1.html"
+        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-comprehensive-wes.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-molgen-genotyp-1"
+        "reference" : "Procedure/mii-exa-molgen-genomic-study-comprehensive-wes"
       },
-      "name" : "Genotyp BRAF",
-      "description" : "Beispiel für Genotyp BRAF Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
+      "name" : "Genomic study: whole exome sequencing (WES case)",
+      "description" : "Genomic study of the WES case with full technical documentation. It groups three analyses: library preparation, sequencing and bioinformatics.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "Device"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-genotyp-brca1.html"
+        "valueUri" : "Device-mii-exa-molgen-device-sequencer.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-molgen-genotyp-brca1"
+        "reference" : "Device/mii-exa-molgen-device-sequencer"
       },
-      "name" : "Genotyp BRCA1",
-      "description" : "Beispiel für Genotyp BRCA1 Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
+      "name" : "Illumina MiSeq sequencer (BRAF and SRCC cases)",
+      "description" : "Sequencing device Illumina MiSeq. Part of the transaction bundles of the BRAF case and the SRCC case.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "Device"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-genotyp-2.html"
+        "valueUri" : "Device-mii-exa-molgen-device-sequencer-nextseq.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-molgen-genotyp-2"
+        "reference" : "Device/mii-exa-molgen-device-sequencer-nextseq"
       },
-      "name" : "Genotyp NIPBL",
-      "description" : "Beispiel für Genotyp NIPBL Gen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
+      "name" : "Illumina NextSeq sequencer (BRCA1 case)",
+      "description" : "Sequencing device Illumina NextSeq. Part of the transaction bundle of the BRCA1 case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Device"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Device-mii-exa-molgen-device-sequencer-2.html"
+      }],
+      "reference" : {
+        "reference" : "Device/mii-exa-molgen-device-sequencer-2"
+      },
+      "name" : "Illumina NovaSeq 6000 sequencer (NIPBL case)",
+      "description" : "Sequencing device Illumina NovaSeq 6000. Part of the clinical transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1967,8 +2193,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Device/mii-exa-molgen-device-illumina-novaseq"
       },
-      "name" : "Illumina NovaSeq 6000 Sequencer",
-      "description" : "Beispiel für Sequenziergerät",
+      "name" : "Illumina NovaSeq 6000 sequencer (WES and TSO500 cases)",
+      "description" : "Sequencing device Illumina NovaSeq 6000 with its technical details. Used by the sequencing analyses of the WES case and the TSO500 case.",
       "exampleBoolean" : true
     },
     {
@@ -1983,8 +2209,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Device/mii-exa-molgen-device-thermofisher-ionchef"
       },
-      "name" : "Ion Chef System",
-      "description" : "Library Preparation System",
+      "name" : "Ion Chef library preparation system (WES case)",
+      "description" : "Library preparation system Ion Chef. The device of the library preparation analysis of the WES case.",
       "exampleBoolean" : true
     },
     {
@@ -1999,8 +2225,73 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-variante-comprehensive-pathogenic"
       },
-      "name" : "KMT2A Pathogenic Variant from WES",
+      "name" : "KMT2A variant c.3463C>T (WES case)",
+      "description" : "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Practitioner"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Practitioner-mii-exa-molgen-practitioner-lab.html"
+      }],
+      "reference" : {
+        "reference" : "Practitioner/mii-exa-molgen-practitioner-lab"
+      },
+      "name" : "Laboratory physician (shared by five cases)",
+      "description" : "Dr. Daniel Schmidt, the laboratory physician who performs the analyses and reports. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Task"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Task-mii-exa-molgen-medikationsempfehlung-1.html"
+      }],
+      "reference" : {
+        "reference" : "Task/mii-exa-molgen-medikationsempfehlung-1"
+      },
+      "name" : "Medication recommendation for the BRAF variant (BRAF case)",
+      "description" : "Medication recommendation derived from the BRAF variant. Report 1 of the BRAF case references it as a recommended action.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Task"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Task-mii-exa-molgen-medikationsempfehlung-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "Task/mii-exa-molgen-medikationsempfehlung-fgfr2-fusion"
+      },
+      "name" : "Medication recommendation: FGFR inhibitor (FGFR2 fusion case)",
+      "description" : "Medication recommendation of a highly selective FGFR inhibitor therapy, justified by the therapeutic implication of the FGFR2 fusion case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-mikrosatelliteninstabilitaet-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-mikrosatelliteninstabilitaet-1"
+      },
+      "name" : "Microsatellite instability in a tumor specimen (BRAF case)",
+      "description" : "Microsatellite instability determined in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet"
     },
     {
       "extension" : [{
@@ -2015,23 +2306,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "CapabilityStatement/mii-cps-molgen-capabilitystatement"
       },
       "name" : "MII CPS MolGen CapabilityStatement",
-      "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MolGen der Medizininformatik-Initiative zu implementieren.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-molgen-verwandtschaftsgrad"
-      },
-      "name" : "MII EX Mol Gen Verwandtschaftsgrad",
-      "description" : "Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.",
+      "description" : "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Molecular Genetics Report (MolGen) module of the Medical Informatics Initiative.",
       "exampleBoolean" : false
     },
     {
@@ -2047,7 +2322,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-ex-molgen-empfohlene-massnahme"
       },
       "name" : "MII EX MolGen Empfohlene Maßnahme",
-      "description" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.",
+      "description" : "This extension refers to a proposed action that is recommended on the basis of the results of the report.",
       "exampleBoolean" : false
     },
     {
@@ -2063,7 +2338,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-ex-molgen-familiare-linie"
       },
       "name" : "MII EX MolGen Familiare Linie",
-      "description" : "Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen.",
+      "description" : "This extension states the family line between the patient and a family member.",
       "exampleBoolean" : false
     },
     {
@@ -2079,7 +2354,23 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-ex-molgen-risk-assessment-einflussfaktor"
       },
       "name" : "MII EX MolGen RiskAssessment Einflussfaktor",
-      "description" : "Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben.",
+      "description" : "This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-ex-molgen-verwandtschaftsgrad"
+      },
+      "name" : "MII EX MolGen Verwandtschaftsgrad",
+      "description" : "This extension states the degree of relationship between the patient and a family member.",
       "exampleBoolean" : false
     },
     {
@@ -2095,7 +2386,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-ex-molgen-verwandtschaftsverhaeltnis"
       },
       "name" : "MII EX MolGen Verwandtschaftsverhaeltnis",
-      "description" : "Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.",
+      "description" : "This extension states the type of relationship between the patient and a family member.",
       "exampleBoolean" : false
     },
     {
@@ -2111,7 +2402,23 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/LogicalModelMolGen"
       },
       "name" : "MII LM MolGen LogicalModel",
-      "description" : "LogicalModel des MII Moduls Molekulargenetischer Befundbericht",
+      "description" : "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Parameters"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Parameters-mii-param-molgen-manifest.html"
+      }],
+      "reference" : {
+        "reference" : "Parameters/mii-param-molgen-manifest"
+      },
+      "name" : "MII MolGen Expansion Parameters Manifest",
+      "description" : "Manifest of the expansion parameters of this guide. It pins the code system versions the value sets are expanded against, and the ImplementationGuide resource points to it.",
       "exampleBoolean" : false
     },
     {
@@ -2127,7 +2434,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-anforderung-genetischer-test"
       },
       "name" : "MII PR MolGen Anforderung genetischer Test",
-      "description" : "Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.",
+      "description" : "The laboratory order or request that triggers the genetic test.",
       "exampleBoolean" : false
     },
     {
@@ -2143,7 +2450,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-diagnostische-implikation"
       },
       "name" : "MII PR MolGen Diagnostische Implikation",
-      "description" : "Dieses Profil beschreibt den Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit.",
+      "description" : "This profile describes the association between one or more genotypes, haplotypes or variants and the evidence for or against a particular disease.",
       "exampleBoolean" : false
     },
     {
@@ -2159,7 +2466,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-empfohlene-folgemassnahme"
       },
       "name" : "MII PR MolGen Empfohlene Folgemaßnahme",
-      "description" : "Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.",
+      "description" : "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings.",
       "exampleBoolean" : false
     },
     {
@@ -2175,7 +2482,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-familienanamnese"
       },
       "name" : "MII PR MolGen Familienanamnese",
-      "description" : "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen.",
+      "description" : "This profile describes the family history of a patient in the context of genetic analyses.",
       "exampleBoolean" : false
     },
     {
@@ -2191,7 +2498,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-genomic-study"
       },
       "name" : "MII PR MolGen Genomic Study",
-      "description" : "Genomic Study ist ein Profil, dass die Durchführung von übergeorndenten molekulargenetischen Untersuchungen (Studies) beschreibt. Einzelne Assays werden dann als GenomicStudyAnalysis abgebildet. Es ist vom GenomicStudy-Profils aus dem Genomics Reporting IG abgeleitet .",
+      "description" : "Genomic Study is a profile that describes the performance of an overarching molecular genetic investigation (study). The individual assays are represented as GenomicStudyAnalysis. It is derived from the GenomicStudy profile of the Genomics Reporting IG.",
       "exampleBoolean" : false
     },
     {
@@ -2207,7 +2514,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-genomic-study-analysis"
       },
       "name" : "MII PR MolGen Genomic Study Analysis",
-      "description" : "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden.",
+      "description" : "Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings.",
       "exampleBoolean" : false
     },
     {
@@ -2223,7 +2530,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-genotyp"
       },
       "name" : "MII PR MolGen Genotyp",
-      "description" : "Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.",
+      "description" : "This profile describes the determination of a specific genotype on the basis of one or more variants or haplotypes.",
       "exampleBoolean" : false
     },
     {
@@ -2239,7 +2546,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-medikationsempfehlung"
       },
       "name" : "MII PR MolGen Medikationsempfehlung",
-      "description" : "Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen.",
+      "description" : "This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results.",
       "exampleBoolean" : false
     },
     {
@@ -2255,7 +2562,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-mikrosatelliteninstabilitaet"
       },
       "name" : "MII PR MolGen Mikrosatelliteninstabilität",
-      "description" : "Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert. Das Profil basiert auf dem CG STU3 MolecularBiomarker-Profil",
+      "description" : "Microsatellite instability (MSI) is a condition of genetic hypermutability (a predisposition to mutation) that results from impaired DNA mismatch repair (MMR). The profile is based on the Molecular Biomarker profile of Clinical Genomics Reporting STU3.",
       "exampleBoolean" : false
     },
     {
@@ -2271,7 +2578,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
       },
       "name" : "MII PR MolGen Molekulare Konsequenz",
-      "description" : "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene.",
+      "description" : "This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level.",
       "exampleBoolean" : false
     },
     {
@@ -2287,7 +2594,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-molekularer-biomarker"
       },
       "name" : "MII PR MolGen Molekularer Biomarker",
-      "description" : "Dieses Profil beschreibt molekulare Biomarker, z.B. genübergreifende Biomarker wie Tumormutationslast (TMB) oder Mikrosatelliteninstabilität (MSI). Es ist ein abstraktes Profil, konkrete Biomarker-Profile erben davon.",
+      "description" : "This profile describes molecular biomarkers, for example biomarkers that span several genes such as tumor mutational burden (TMB) or microsatellite instability (MSI). It is an abstract profile from which the concrete biomarker profiles derive.",
       "exampleBoolean" : false
     },
     {
@@ -2303,7 +2610,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-molekulargenetischer-befundbericht"
       },
       "name" : "MII PR MolGen Molekulargenetischer Befundbericht",
-      "description" : "Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden.",
+      "description" : "The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis.",
       "exampleBoolean" : false
     },
     {
@@ -2319,7 +2626,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-mutationslast"
       },
       "name" : "MII PR MolGen Mutationslast",
-      "description" : "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.",
+      "description" : "This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden).",
       "exampleBoolean" : false
     },
     {
@@ -2335,7 +2642,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-polygener-risiko-score"
       },
       "name" : "MII PR MolGen Polygener Risiko Score",
-      "description" : "Profil für Polygenen Risiko Score",
+      "description" : "This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants.",
       "exampleBoolean" : false
     },
     {
@@ -2351,7 +2658,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-therapeutische-implikation"
       },
       "name" : "MII PR MolGen Therapeutische Implikation",
-      "description" : "Dieses Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.",
+      "description" : "This profile describes the possible influence of genetic characteristics on a drug or non-drug therapy.",
       "exampleBoolean" : false
     },
     {
@@ -2367,731 +2674,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-molgen-variante"
       },
       "name" : "MII PR MolGen Variante",
-      "description" : "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-molgen-verwandtschaftsgrad.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-molgen-verwandtschaftsgrad"
-      },
-      "name" : "MII VS Mol Gen Verwandtschaftsgrad",
-      "description" : "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-molgen-familiaere-linie.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-molgen-familiaere-linie"
-      },
-      "name" : "MII VS MolGen Familiäre Linie",
-      "description" : "ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-molgen-family-member-snomed.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-molgen-family-member-snomed"
-      },
-      "name" : "MII VS MolGen Family Member SNOMED",
-      "description" : "The ValueSet contains codes for related family member types from SNOMED CT.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis"
-      },
-      "name" : "MII VS MolGen Verwandtschaftsverhaeltnis",
-      "description" : "ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-befund-bundle-1-braf.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-befund-bundle-1-braf"
-      },
-      "name" : "mii-exa-befund-bundle-1-braf",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-2-nipbl-clinical.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-befund-bundle-befund-2-nipbl-clinical"
-      },
-      "name" : "mii-exa-befund-bundle-befund-2-nipbl-clinical",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-befund-bundle-befund-fgfr2-fusion"
-      },
-      "name" : "mii-exa-befund-bundle-befund-fgfr2-fusion",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-befund-bundle-befund-srcc"
-      },
-      "name" : "mii-exa-befund-bundle-befund-srcc",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-anforderung-fgfr2-fusion",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-srcc"
-      },
-      "name" : "mii-exa-molgen-anforderung-srcc",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-befundbericht-fgfr2-fusion",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-srcc"
-      },
-      "name" : "mii-exa-molgen-befundbericht-srcc",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-molgen-bundle-befund-2-nipbl.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-molgen-bundle-befund-2-nipbl"
-      },
-      "name" : "mii-exa-molgen-bundle-befund-2-nipbl",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Condition-mii-exa-molgen-bundle-befund-2-nipbl-condition-lab.html"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab"
-      },
-      "name" : "mii-exa-molgen-bundle-befund-2-nipbl-condition-lab",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/mii-exa-molgen-bundle-fam-his-breast-ovar-can"
-      },
-      "name" : "mii-exa-molgen-bundle-fam-his-breast-ovar-can",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ChargeItem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-21.html"
-      }],
-      "reference" : {
-        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-21"
-      },
-      "name" : "mii-exa-molgen-chargeitem-ebm-21",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ChargeItem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-22.html"
-      }],
-      "reference" : {
-        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-22"
-      },
-      "name" : "mii-exa-molgen-chargeitem-ebm-22",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ChargeItem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-23.html"
-      }],
-      "reference" : {
-        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-23"
-      },
-      "name" : "mii-exa-molgen-chargeitem-ebm-23",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ChargeItem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ChargeItem-mii-exa-molgen-chargeitem-ebm-24.html"
-      }],
-      "reference" : {
-        "reference" : "ChargeItem/mii-exa-molgen-chargeitem-ebm-24"
-      },
-      "name" : "mii-exa-molgen-chargeitem-ebm-24",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Condition-mii-exa-molgen-condition-nipbl-clinical.html"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-molgen-condition-nipbl-clinical"
-      },
-      "name" : "mii-exa-molgen-condition-nipbl-clinical",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Device"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Device-mii-exa-molgen-device-sequencer.html"
-      }],
-      "reference" : {
-        "reference" : "Device/mii-exa-molgen-device-sequencer"
-      },
-      "name" : "mii-exa-molgen-device-sequencer",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Device"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Device-mii-exa-molgen-device-sequencer-2.html"
-      }],
-      "reference" : {
-        "reference" : "Device/mii-exa-molgen-device-sequencer-2"
-      },
-      "name" : "mii-exa-molgen-device-sequencer-2",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Device"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Device-mii-exa-molgen-device-sequencer-nextseq.html"
-      }],
-      "reference" : {
-        "reference" : "Device/mii-exa-molgen-device-sequencer-nextseq"
-      },
-      "name" : "mii-exa-molgen-device-sequencer-nextseq",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-diagnostische-implikation-fgfr2-fusion",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-srcc-ctnna1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-srcc-ctnna1"
-      },
-      "name" : "mii-exa-molgen-diagnostische-implikation-srcc-ctnna1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "FamilyMemberHistory"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-1.html"
-      }],
-      "reference" : {
-        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-1"
-      },
-      "name" : "mii-exa-molgen-family-member-history-1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "FamilyMemberHistory"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-2.html"
-      }],
-      "reference" : {
-        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-2"
-      },
-      "name" : "mii-exa-molgen-family-member-history-2",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "FamilyMemberHistory"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "FamilyMemberHistory-mii-exa-molgen-family-member-history-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "FamilyMemberHistory/mii-exa-molgen-family-member-history-srcc"
-      },
-      "name" : "mii-exa-molgen-family-member-history-srcc",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Task"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Task-mii-exa-molgen-medikationsempfehlung-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Task/mii-exa-molgen-medikationsempfehlung-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-medikationsempfehlung-fgfr2-fusion",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-mii-exa-molgen-patient.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/mii-exa-molgen-patient"
-      },
-      "name" : "mii-exa-molgen-patient",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-mii-exa-molgen-patient-2.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/mii-exa-molgen-patient-2"
-      },
-      "name" : "mii-exa-molgen-patient-2",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-mii-exa-molgen-patient-brca1.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/mii-exa-molgen-patient-brca1"
-      },
-      "name" : "mii-exa-molgen-patient-brca1",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-mii-exa-molgen-patient-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/mii-exa-molgen-patient-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-patient-fgfr2-fusion",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-mii-exa-molgen-patient-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/mii-exa-molgen-patient-srcc"
-      },
-      "name" : "mii-exa-molgen-patient-srcc",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-1"
-      },
-      "name" : "mii-exa-molgen-phenotypic-feature-1",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-2.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-2"
-      },
-      "name" : "mii-exa-molgen-phenotypic-feature-2",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-3.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-3"
-      },
-      "name" : "mii-exa-molgen-phenotypic-feature-3",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-4.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-4"
-      },
-      "name" : "mii-exa-molgen-phenotypic-feature-4",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Practitioner"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Practitioner-mii-exa-molgen-practitioner-lab.html"
-      }],
-      "reference" : {
-        "reference" : "Practitioner/mii-exa-molgen-practitioner-lab"
-      },
-      "name" : "mii-exa-molgen-practitioner-lab",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Practitioner"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Practitioner-mii-exa-molgen-practitioner-physician.html"
-      }],
-      "reference" : {
-        "reference" : "Practitioner/mii-exa-molgen-practitioner-physician"
-      },
-      "name" : "mii-exa-molgen-practitioner-physician",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-molgen-specimen-1.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-molgen-specimen-1"
-      },
-      "name" : "mii-exa-molgen-specimen-1",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-molgen-specimen-2.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-molgen-specimen-2"
-      },
-      "name" : "mii-exa-molgen-specimen-2",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-molgen-specimen-brca1.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-molgen-specimen-brca1"
-      },
-      "name" : "mii-exa-molgen-specimen-brca1",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-molgen-specimen-srcc.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-molgen-specimen-srcc"
-      },
-      "name" : "mii-exa-molgen-specimen-srcc",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-molgen-specimen-srcc-2.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-molgen-specimen-srcc-2"
-      },
-      "name" : "mii-exa-molgen-specimen-srcc-2",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-therapeutische-implikation-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-therapeutische-implikation-fgfr2-fusion"
-      },
-      "name" : "mii-exa-molgen-therapeutische-implikation-fgfr2-fusion",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-variante-srcc-ctnna1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-variante-srcc-ctnna1"
-      },
-      "name" : "mii-exa-molgen-variante-srcc-ctnna1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Parameters"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Parameters-mii-param-molgen-manifest.html"
-      }],
-      "reference" : {
-        "reference" : "Parameters/mii-param-molgen-manifest"
-      },
-      "name" : "mii-param-molgen-manifest",
+      "description" : "This profile allows a complete description of the variant found, using properties from a wide range of test methods.",
       "exampleBoolean" : false
     },
     {
@@ -3106,7 +2689,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-diagnostic-report-genomic-study"
       },
-      "name" : "mii-sp-molgen-diagnostic-report-genomic-study",
+      "name" : "MII SP MolGen DiagnosticReport Genomic Study",
       "description" : "Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.",
       "exampleBoolean" : false
     },
@@ -3122,7 +2705,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-diagnostic-report-recommended-action"
       },
-      "name" : "mii-sp-molgen-diagnostic-report-recommended-action",
+      "name" : "MII SP MolGen DiagnosticReport Recommended Action",
       "description" : "Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result.",
       "exampleBoolean" : false
     },
@@ -3138,7 +2721,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-genomic-study-analysis-device"
       },
-      "name" : "mii-sp-molgen-genomic-study-analysis-device",
+      "name" : "MII SP MolGen GenomicStudyAnalysis Device",
       "description" : "Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure.",
       "exampleBoolean" : false
     },
@@ -3154,7 +2737,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-genomic-study-analysis-method"
       },
-      "name" : "mii-sp-molgen-genomic-study-analysis-method",
+      "name" : "MII SP MolGen GenomicStudyAnalysis Method Type",
       "description" : "Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches.",
       "exampleBoolean" : false
     },
@@ -3170,7 +2753,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-genomic-study-analysis-regions-studied"
       },
-      "name" : "mii-sp-molgen-genomic-study-analysis-regions-studied",
+      "name" : "MII SP MolGen GenomicStudyAnalysis Regions Studied",
       "description" : "Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions.",
       "exampleBoolean" : false
     },
@@ -3186,8 +2769,72 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "SearchParameter/mii-sp-molgen-genomic-study-analysis-specimen"
       },
-      "name" : "mii-sp-molgen-genomic-study-analysis-specimen",
+      "name" : "MII SP MolGen GenomicStudyAnalysis Specimen",
       "description" : "Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-molgen-familiaere-linie.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-molgen-familiaere-linie"
+      },
+      "name" : "MII VS MolGen Familiäre Linie",
+      "description" : "Value set for the family line between the patient and a family member.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-molgen-family-member-snomed.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-molgen-family-member-snomed"
+      },
+      "name" : "MII VS MolGen Family Member SNOMED",
+      "description" : "Value set with the SNOMED CT codes for the types of related family members.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-molgen-verwandtschaftsgrad.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-molgen-verwandtschaftsgrad"
+      },
+      "name" : "MII VS MolGen Verwandtschaftsgrad",
+      "description" : "Value set for the degree of relationship between the patient and a family member.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-molgen-verwandtschaftsverhaeltnis.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis"
+      },
+      "name" : "MII VS MolGen Verwandtschaftsverhaeltnis",
+      "description" : "Value set for the type of relationship between the patient and a family member.",
       "exampleBoolean" : false
     },
     {
@@ -3197,14 +2844,14 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-mikrosatelliteninstabilitaet-1.html"
+        "valueUri" : "Observation-mii-exa-molgen-molekulare-konsequenz-1.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-molgen-mikrosatelliteninstabilitaet-1"
+        "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-1"
       },
-      "name" : "Mikrosatelliteninstabilität",
-      "description" : "Beispiel für Mikrosatelliteninstabilität in Tumorprobe.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet"
+      "name" : "Molecular consequence of the BRAF variant (BRAF case)",
+      "description" : "Molecular consequence derived from the BRAF variant of the BRAF case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
     },
     {
       "extension" : [{
@@ -3218,121 +2865,9 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-brca1"
       },
-      "name" : "Molekulare Konsequenz BRCA1 Variante",
-      "description" : "Beispiel für molekulare Konsequenz abgeleitet von SNP im BRCA1.",
+      "name" : "Molecular consequence of the BRCA1 variant (BRCA1 case)",
+      "description" : "Molecular consequence derived from the BRCA1 variant of the BRCA1 case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-1.html"
-      }],
-      "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-1"
-      },
-      "name" : "Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom",
-      "description" : "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorektalem Adenokarzniom.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-1.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-1"
-      },
-      "name" : "Molekulargentischer Befund 1: BRAF mutiert colorektales Adenokarzinom",
-      "description" : "Beispiel für molekulargenetischen Befund BRAF mutiert bei colorektalem Adenokarzniom.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-2.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-2"
-      },
-      "name" : "Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang",
-      "description" : "Beispiel für molekulargenetischen Befund Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-tumorboard-3.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3"
-      },
-      "name" : "Molekulargentischer Befund 3: Tumorboard Genfusion",
-      "description" : "Beispiel für molekulargenetischen Befund Tumorboard Genfusion.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DiagnosticReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.html"
-      }],
-      "reference" : {
-        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-trurisk-panel"
-      },
-      "name" : "Molekulargentischer Befund Familiäre Belastung für Brust- und Eierstockkrebs",
-      "description" : "Beispiel für molekulargenetischen Befund einer BRCA1 Variante bei Familiärer Belastung für Brust- und Eierstockkrebs.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-variante-2.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-variante-2"
-      },
-      "name" : "NIPBL Variante",
-      "description" : "Beispiel für genetische Variante im NIPBL Gen an Hand von WGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-diagnostische-implikation-2.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-diagnostische-implikation-2"
-      },
-      "name" : "NIPBL Variante Diagnostische Implikation",
-      "description" : "Beispiel für diagnostische Implikation abgeleitet von genetischer Variante im NIPBL Gen an Hand von WGS.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"
     },
     {
       "extension" : [{
@@ -3346,9 +2881,57 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-2"
       },
-      "name" : "NIPBL Variante Molekulare Konsequenz",
-      "description" : "Beispiel für molekulare Konsequenz abgeleitet von genetischer Variante im NIPBL Gen an Hand von WGS.",
+      "name" : "Molecular consequence of the NIPBL variant (NIPBL case)",
+      "description" : "Molecular consequence derived from the NIPBL variant of the NIPBL case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-molekulare-konsequenz-cnv-4.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-molekulare-konsequenz-cnv-4"
+      },
+      "name" : "Molecular consequence of the SMO copy number variant (standalone, patient 2)",
+      "description" : "Molecular consequence derived from the SMO copy number variant. Belongs to the standalone CNV example.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-genotyp-2.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-genotyp-2"
+      },
+      "name" : "NIPBL genotype (NIPBL case)",
+      "description" : "Genotype of the NIPBL gene, derived from the NIPBL variant of the NIPBL case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-variante-2.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-variante-2"
+      },
+      "name" : "NIPBL variant (NIPBL case)",
+      "description" : "Variant in the NIPBL gene, found by whole genome sequencing in patient 2. The central finding of the NIPBL case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {
       "extension" : [{
@@ -3362,8 +2945,152 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Practitioner/mii-exa-molgen-practitioner-ordering"
       },
-      "name" : "Ordering Practitioner",
-      "description" : "Anfordernder Arzt",
+      "name" : "Ordering physician (WES case)",
+      "description" : "The physician who orders the whole exome sequencing of the WES case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-mii-exa-molgen-patient.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/mii-exa-molgen-patient"
+      },
+      "name" : "Patient 1 (BRAF case)",
+      "description" : "Patient 1 (female, born 1968), the patient of the BRAF case: a colorectal adenocarcinoma with a BRAF variant. The WES and TSO500 examples, the biomarker examples and five family history examples also refer to this patient.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-mii-exa-molgen-patient-2.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/mii-exa-molgen-patient-2"
+      },
+      "name" : "Patient 2 (NIPBL case)",
+      "description" : "Patient 2 (female, born 2021), the patient of the NIPBL case: molecular genetic diagnosis of a Cornelia de Lange syndrome. The SMO copy number variant examples also refer to this patient.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-mii-exa-molgen-patient-brca1.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/mii-exa-molgen-patient-brca1"
+      },
+      "name" : "Patient 3 (BRCA1 case)",
+      "description" : "Patient 3 (female, born 1973), the patient of the BRCA1 case: genetic testing because of a family history of breast and ovarian cancer.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-mii-exa-molgen-patient-srcc.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/mii-exa-molgen-patient-srcc"
+      },
+      "name" : "Patient 4 (SRCC case)",
+      "description" : "Patient 4 (male, born 1986), the patient of the SRCC case: a signet ring cell carcinoma of the stomach with a CTNNA1 variant.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-mii-exa-molgen-patient-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/mii-exa-molgen-patient-fgfr2-fusion"
+      },
+      "name" : "Patient 5 (FGFR2 fusion case)",
+      "description" : "Patient 5 (female, born 1964), the patient of the FGFR2 fusion case: an intrahepatic bile duct carcinoma with an FGFR2 fusion.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-1"
+      },
+      "name" : "Phenotypic feature: long eyelashes (NIPBL case)",
+      "description" : "Clinical observation of patient 2 coded with the Human Phenotype Ontology: long eyelashes (HP:0000527), present. Part of the clinical transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-3.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-3"
+      },
+      "name" : "Phenotypic feature: microcephaly (NIPBL case)",
+      "description" : "Clinical observation of patient 2 coded with the Human Phenotype Ontology: microcephaly (HP:0000252), present. Part of the clinical transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-4.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-4"
+      },
+      "name" : "Phenotypic feature: muscular dystrophy (NIPBL case)",
+      "description" : "Clinical observation of patient 2 coded with the Human Phenotype Ontology: muscular dystrophy (HP:0003560), present. Part of the clinical transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-phenotypic-feature-2.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-phenotypic-feature-2"
+      },
+      "name" : "Phenotypic feature: small for gestational age (NIPBL case)",
+      "description" : "Clinical observation of patient 2 coded with the Human Phenotype Ontology: small for gestational age (HP:0001518), present. Part of the clinical transaction bundle of the NIPBL case.",
       "exampleBoolean" : true
     },
     {
@@ -3378,105 +3105,265 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "RiskAssessment/mii-exa-molgen-prs-brca1"
       },
-      "name" : "Polygener Risiko Score BRCA1 Variante",
-      "description" : "Beispiel für Polygenen Risiko Score bei Variante BRCA1",
+      "name" : "Polygenic risk score with a BRCA1 variant (BRCA1 case)",
+      "description" : "Polygenic risk score calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "DeviceDefinition"
+        "valueString" : "Task"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "DeviceDefinition-mii-exa-molgen-devicedef-tso500.html"
+        "valueUri" : "Task-mii-exa-molgen-folgemassnahme-1.html"
       }],
       "reference" : {
-        "reference" : "DeviceDefinition/mii-exa-molgen-devicedef-tso500"
+        "reference" : "Task/mii-exa-molgen-folgemassnahme-1"
       },
-      "name" : "TruSight Oncology 500 v2 Panel (DeviceDefinition)",
-      "description" : "Katalogeintrag des TSO500 v2 Capture Panels: 523 Gene für SNV/Indel, 59 Gene für CNV, 23 Gene für DNA-Rearrangements, 55 Gene für RNA-Fusionen und Splice-Varianten; integrierte Biomarker TMB, MSI und HRD; Panelgröße 1,94 Mb",
+      "name" : "Recommended follow-up for the BRAF variant (BRAF case)",
+      "description" : "Follow-up action recommended on the basis of the BRAF variant. Report 1 of the BRAF case references it as a recommended action.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Task"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Task-mii-exa-molgen-folgemassnahme-brca1.html"
+      }],
+      "reference" : {
+        "reference" : "Task/mii-exa-molgen-folgemassnahme-brca1"
+      },
+      "name" : "Recommended follow-up for the BRCA1 variant (BRCA1 case)",
+      "description" : "Follow-up action recommended on the basis of the BRCA1 variant. Part of the transaction bundle of the BRCA1 case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-1.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-1"
+      },
+      "name" : "Report 1: BRAF-mutated colorectal adenocarcinoma (BRAF case)",
+      "description" : "Molecular genetic report on a BRAF-mutated colorectal adenocarcinoma. The central resource of the BRAF case: it references the request, the specimen, the variant, the genotype, the implications and the recommended actions.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-2.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-2"
+      },
+      "name" : "Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case)",
+      "description" : "Molecular genetic report with the diagnosis of a Cornelia de Lange syndrome with autosomal dominant inheritance. The central resource of the NIPBL case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-tumorboard-3.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3"
+      },
+      "name" : "Report 3: tumor board report (resources of the BRAF case)",
+      "description" : "Molecular genetic report for a molecular tumor board. It reuses the request, the specimen, the variant, the implications and the recommended actions of the BRAF case and adds the family history of the mother as supporting information; its conclusion text names an FGFR2 fusion.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-trurisk-panel"
+      },
+      "name" : "Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case)",
+      "description" : "Molecular genetic report on a BRCA1 variant in a patient with a family history of breast and ovarian cancer. The central resource of the BRCA1 case; it also references the recommended follow-up and the polygenic risk score.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-fgfr2-fusion"
+      },
+      "name" : "Report: FGFR2 fusion in intrahepatic bile duct carcinoma (FGFR2 fusion case)",
+      "description" : "Molecular genetic report on the detection of an FGFR2 fusion, with the recommendation of an FGFR inhibitor therapy. The central resource of the FGFR2 fusion case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-srcc.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-srcc"
+      },
+      "name" : "Report: pathogenic CTNNA1 variant in gastric signet ring cell carcinoma (SRCC case)",
+      "description" : "Molecular genetic report on the detection of a pathogenic variant in the CTNNA1 gene. The central resource of the SRCC case; it is based on two blood specimens.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DiagnosticReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html"
+      }],
+      "reference" : {
+        "reference" : "DiagnosticReport/mii-exa-molgen-befundbericht-comprehensive-wes"
+      },
+      "name" : "Report: whole exome sequencing with full technical documentation (WES case)",
+      "description" : "Molecular genetic report of the WES case with detailed technical information. The central resource of the WES case.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-1.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-1"
+      },
+      "name" : "Request for BRAF testing (BRAF case)",
+      "description" : "Request for genetic testing for a variant in the BRAF gene by NGS. The request that report 1 of the BRAF case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-2.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-2"
+      },
+      "name" : "Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)",
+      "description" : "Request for genetic testing for a pathogenic variant in the NIPBL gene. The request that report 2 of the NIPBL case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-srcc.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-srcc"
+      },
+      "name" : "Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case)",
+      "description" : "Request for a molecular genetic examination of the relevant genes because of a diffuse signet ring cell carcinoma of the stomach and a mother who died of breast cancer. The request that the report of the SRCC case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-trurisk-panel"
+      },
+      "name" : "Request for testing for hereditary breast and ovarian cancer (BRCA1 case)",
+      "description" : "Request for genetic testing because of a family history of breast and ovarian cancer. The request that the report of the BRCA1 case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-fgfr2-fusion"
+      },
+      "name" : "Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case)",
+      "description" : "Request for testing for therapy-relevant genetic alterations in an intrahepatic bile duct carcinoma. The request that the report of the FGFR2 fusion case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-molgen-anforderung-wes.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-molgen-anforderung-wes"
+      },
+      "name" : "Request for whole exome sequencing (WES case)",
+      "description" : "Request for whole exome sequencing because of an unexplained developmental delay with dysmorphic features. The request that the report of the WES case answers.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Practitioner"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Practitioner-mii-exa-molgen-practitioner-physician.html"
+      }],
+      "reference" : {
+        "reference" : "Practitioner/mii-exa-molgen-practitioner-physician"
+      },
+      "name" : "Requesting physician (shared by five cases)",
+      "description" : "Dr. Linda Rubens, the treating physician who requests the genetic tests. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases.",
       "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-tso500-libprep.html"
-      }],
-      "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-tso500-libprep"
-      },
-      "name" : "TSO500 Library Preparation",
-      "description" : "Library Preparation und Hybrid-Capture-Target-Enrichment mit dem TSO500 Panel",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-tso500-sequencing.html"
-      }],
-      "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-tso500-sequencing"
-      },
-      "name" : "TSO500 Sequencing on NovaSeq 6000",
-      "description" : "Paired-end Sequenzierung der TSO500-Library auf Illumina NovaSeq 6000",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Device"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Device-mii-exa-molgen-device-tso500-lot.html"
-      }],
-      "reference" : {
-        "reference" : "Device/mii-exa-molgen-device-tso500-lot"
-      },
-      "name" : "TSO500 v2 Kit Lot 20240518",
-      "description" : "Konkrete Kit-Charge des TSO500 v2 Panels im Labor, verweist auf den Katalog-Eintrag in der DeviceDefinition",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-variante-brca1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-variante-brca1"
-      },
-      "name" : "Variante BRCA1",
-      "description" : "Beispiel für genetische Variante BRCA1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-molgen-variante-fgfr2-fusion.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-molgen-variante-fgfr2-fusion"
-      },
-      "name" : "Variante FGFR2-DBP Fusion",
-      "description" : "Beispiel für genetische Variante FGFR2-DBP Fusion.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {
       "extension" : [{
@@ -3490,57 +3377,217 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-variante-cnv-4"
       },
-      "name" : "Variante SMO CNV",
-      "description" : "Beispiel für genetische Copy Number Variante SMO Gen.",
+      "name" : "SMO copy number variant (standalone, patient 2)",
+      "description" : "Copy number variant in the SMO gene. A standalone example of how a CNV is recorded; it refers to patient 2 and belongs to no report or bundle.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
+        "valueString" : "Condition"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-bioinformatics.html"
+        "valueUri" : "Condition-mii-exa-molgen-bundle-befund-2-nipbl-condition-lab.html"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-bioinformatics"
+        "reference" : "Condition/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab"
       },
-      "name" : "WES Bioinformatics Analysis",
-      "description" : "Bioinformatische Auswertung für Whole Exome Sequencing",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+      "name" : "Suspected diagnosis Cornelia de Lange syndrome (NIPBL case, laboratory view)",
+      "description" : "Diagnosis of patient 2 in the laboratory view: ICD-10-GM Q87.1 with the diagnostic certainty suspected (V), and OMIM 122470. Referenced by report 2 and part of the laboratory transaction bundle of the NIPBL case.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
+        "valueString" : "Observation"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-library-prep.html"
+        "valueUri" : "Observation-mii-exa-molgen-therapeutische-implikation-1.html"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-library-prep"
+        "reference" : "Observation/mii-exa-molgen-therapeutische-implikation-1"
       },
-      "name" : "WES Library Preparation Analysis",
-      "description" : "Library Preparation für Whole Exome Sequencing",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+      "name" : "Therapeutic implication of the BRAF variant (BRAF case)",
+      "description" : "Therapeutic implication derived from the BRAF variant of the BRAF case. A result of report 1 and the reason for the medication recommendation.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Procedure"
+        "valueString" : "Observation"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-molgen-genomic-study-analysis-wes-sequencing.html"
+        "valueUri" : "Observation-mii-exa-molgen-therapeutische-implikation-fgfr2-fusion.html"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-molgen-genomic-study-analysis-wes-sequencing"
+        "reference" : "Observation/mii-exa-molgen-therapeutische-implikation-fgfr2-fusion"
       },
-      "name" : "WES Sequencing Analysis",
-      "description" : "Sequenzierung für Whole Exome Sequencing mit detaillierten Metriken",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"
+      "name" : "Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)",
+      "description" : "Therapeutic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case and the reason for the medication recommendation.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-befund-bundle-1-braf.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-befund-bundle-1-braf"
+      },
+      "name" : "Transaction bundle of the BRAF case",
+      "description" : "Transaction bundle that submits the BRAF case in one request: report 1 with its request, patient 1, the colon tissue specimen, the BRAF variant, the genotype, the diagnostic and therapeutic implication, both recommended actions, the family history of the mother, tumor mutational burden, microsatellite instability, the sequencer and both practitioners.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-molgen-bundle-fam-his-breast-ovar-can"
+      },
+      "name" : "Transaction bundle of the BRCA1 case",
+      "description" : "Transaction bundle that submits the BRCA1 case in one request: the report with its request, patient 3, the breast tissue specimen, the BRCA1 variant, the diagnostic implication, the recommended follow-up, the polygenic risk score, the sequencer and both practitioners.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-befund-bundle-befund-fgfr2-fusion"
+      },
+      "name" : "Transaction bundle of the FGFR2 fusion case",
+      "description" : "Transaction bundle that submits the FGFR2 fusion case in one request: the report with its request, patient 5, the FGFR2-DBP fusion, the diagnostic and therapeutic implication, the medication recommendation and both practitioners.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-2-nipbl-clinical.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-befund-bundle-befund-2-nipbl-clinical"
+      },
+      "name" : "Transaction bundle of the NIPBL case, clinical view",
+      "description" : "Transaction bundle that submits the NIPBL case as the clinic holds it: the content of the laboratory view with the confirmed diagnosis instead of the suspected one, plus the four phenotypic features and the sequencer.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-molgen-bundle-befund-2-nipbl.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-molgen-bundle-befund-2-nipbl"
+      },
+      "name" : "Transaction bundle of the NIPBL case, laboratory view",
+      "description" : "Transaction bundle that submits the NIPBL case as the laboratory holds it: report 2 with its request, patient 2, the blood specimen, the NIPBL variant, the diagnostic implication, the suspected diagnosis, four billing items and both practitioners.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-befund-bundle-befund-srcc.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-befund-bundle-befund-srcc"
+      },
+      "name" : "Transaction bundle of the SRCC case",
+      "description" : "Transaction bundle that submits the SRCC case in one request: the report with its request, patient 4, both blood specimens, the CTNNA1 variant, the diagnostic implication, the sequencer and both practitioners.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-mii-exa-molgen-bundle-comprehensive-wes.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/mii-exa-molgen-bundle-comprehensive-wes"
+      },
+      "name" : "Transaction bundle of the WES case",
+      "description" : "Transaction bundle for a complete whole exome sequencing analysis with detailed information on devices, kits, metrics and bioinformatics: the report of the WES case with all resources it depends on.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DeviceDefinition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DeviceDefinition-mii-exa-molgen-devicedef-tso500.html"
+      }],
+      "reference" : {
+        "reference" : "DeviceDefinition/mii-exa-molgen-devicedef-tso500"
+      },
+      "name" : "TruSight Oncology 500 v2 panel, catalog entry (TSO500 case)",
+      "description" : "Catalog entry of the TSO500 v2 capture panel as a DeviceDefinition: 523 genes for SNVs and indels, 59 genes for CNVs, 23 genes for DNA rearrangements and 55 genes for RNA fusions and splice variants. The kit lot of the TSO500 case points to it.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Device"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Device-mii-exa-molgen-device-tso500-lot.html"
+      }],
+      "reference" : {
+        "reference" : "Device/mii-exa-molgen-device-tso500-lot"
+      },
+      "name" : "TSO500 v2 kit lot 20240518 (TSO500 case)",
+      "description" : "The concrete kit lot of the TSO500 v2 panel used in the laboratory. It points to the catalog entry in the DeviceDefinition and is the device of the library preparation of the TSO500 case.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-molgen-mutationslast-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-molgen-mutationslast-1"
+      },
+      "name" : "Tumor mutational burden in a tumor specimen (BRAF case)",
+      "description" : "Tumor mutational burden measured in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case and a biomarker result of report 3.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast"
     }],
     "page" : {
       "nameUrl" : "toc.html",
@@ -3756,6 +3803,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
             {
               "url" : "content",
               "valueString" : "ValueSets"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        },
+        "generation" : "markdown"
+      },
+      {
+        "nameUrl" : "code-systems.html",
+        "title" : "Code Systems",
+        "_title" : {
+          "extension" : [{
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "de"
+            },
+            {
+              "url" : "content",
+              "valueString" : "CodeSystems"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]

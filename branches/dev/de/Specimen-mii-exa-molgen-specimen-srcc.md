@@ -1,6 +1,6 @@
-# mii-exa-molgen-specimen-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# EDTA blood specimen 1 (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Specimen: mii-exa-molgen-specimen-srcc
+## Beispiel Specimen: EDTA blood specimen 1 (SRCC case)
 
 -------
 

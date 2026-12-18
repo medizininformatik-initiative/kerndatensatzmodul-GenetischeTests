@@ -1,6 +1,6 @@
-# Anforderung BRAF Genetische Testung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for BRAF testing (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example ServiceRequest: Anforderung BRAF Genetische Testung
+## Example ServiceRequest: Request for BRAF testing (BRAF case)
 
 -------
 

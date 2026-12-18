@@ -158,7 +158,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen."/>
+  <description value="This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

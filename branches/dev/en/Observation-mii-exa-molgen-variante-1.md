@@ -1,6 +1,6 @@
-# BRAF Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# BRAF variant c.1799T>A (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: BRAF Variante
+## Example Observation: BRAF variant c.1799T>A (BRAF case)
 
 -------
 

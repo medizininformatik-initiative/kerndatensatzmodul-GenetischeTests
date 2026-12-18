@@ -1,6 +1,6 @@
-# mii-exa-molgen-phenotypic-feature-3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Phenotypic feature: microcephaly (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: mii-exa-molgen-phenotypic-feature-3
+## Beispiel Observation: Phenotypic feature: microcephaly (NIPBL case)
 
 -------
 

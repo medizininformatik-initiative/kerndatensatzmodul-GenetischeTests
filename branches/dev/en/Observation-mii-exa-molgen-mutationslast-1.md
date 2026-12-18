@@ -1,6 +1,6 @@
-# Beispiel Mutationslast in Tumorprobe - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Tumor mutational burden in a tumor specimen (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Beispiel Mutationslast in Tumorprobe
+## Example Observation: Tumor mutational burden in a tumor specimen (BRAF case)
 
 -------
 

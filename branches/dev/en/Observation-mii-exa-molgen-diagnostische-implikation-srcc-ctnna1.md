@@ -1,6 +1,6 @@
-# mii-exa-molgen-diagnostische-implikation-srcc-ctnna1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the CTNNA1 variant (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: mii-exa-molgen-diagnostische-implikation-srcc-ctnna1
+## Example Observation: Diagnostic implication of the CTNNA1 variant (SRCC case)
 
 -------
 

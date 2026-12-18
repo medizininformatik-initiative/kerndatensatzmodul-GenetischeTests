@@ -1,6 +1,6 @@
-# WES Library Preparation Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis: library preparation (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: WES Library Preparation Analysis
+## Example Procedure: Genomic study analysis: library preparation (WES case)
 
 -------
 

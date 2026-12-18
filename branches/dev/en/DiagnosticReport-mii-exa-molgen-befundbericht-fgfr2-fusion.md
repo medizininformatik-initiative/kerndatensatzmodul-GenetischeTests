@@ -1,6 +1,6 @@
-# mii-exa-molgen-befundbericht-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report: FGFR2 fusion in intrahepatic bile duct carcinoma (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example DiagnosticReport: mii-exa-molgen-befundbericht-fgfr2-fusion
+## Example DiagnosticReport: Report: FGFR2 fusion in intrahepatic bile duct carcinoma (FGFR2 fusion case)
 
 -------
 

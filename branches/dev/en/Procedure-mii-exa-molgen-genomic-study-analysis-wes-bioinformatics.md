@@ -1,6 +1,6 @@
-# WES Bioinformatics Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis: bioinformatics (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: WES Bioinformatics Analysis
+## Example Procedure: Genomic study analysis: bioinformatics (WES case)
 
 -------
 

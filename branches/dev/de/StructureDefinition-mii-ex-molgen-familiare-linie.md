@@ -218,7 +218,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen.",
+  "description" : "This extension states the family line between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -241,7 +254,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MolGen Familiare Linie",
-      "definition" : "Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen."
+      "definition" : "This extension states the family line between the patient and a family member."
     },
     {
       "id" : "Extension.extension",

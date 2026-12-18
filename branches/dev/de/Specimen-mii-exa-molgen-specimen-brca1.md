@@ -1,6 +1,6 @@
-# mii-exa-molgen-specimen-brca1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Breast tissue specimen (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Specimen: mii-exa-molgen-specimen-brca1
+## Beispiel Specimen: Breast tissue specimen (BRCA1 case)
 
 -------
 

@@ -1,6 +1,6 @@
-# Genomic Study Analysis BRAF - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis of the BRAF region (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: Genomic Study Analysis BRAF
+## Example Procedure: Genomic study analysis of the BRAF region (BRAF case)
 
 -------
 

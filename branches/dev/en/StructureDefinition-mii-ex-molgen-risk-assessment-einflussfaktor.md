@@ -189,7 +189,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-ris
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben.",
+  "description" : "This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -212,7 +225,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-ris
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MolGen RiskAssessment Einflussfaktor",
-      "definition" : "Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben."
+      "definition" : "This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation."
     },
     {
       "id" : "Extension.extension",

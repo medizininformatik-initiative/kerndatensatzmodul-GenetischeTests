@@ -130,7 +130,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions."/>
+  <description value="Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Findet Analysen, die ein bestimmtes Gen oder eine bestimmte genomische Region tatsächlich untersucht haben. Das unterscheidet eine nicht gefundene Variante von einer nie untersuchten Region: Ohne diesen Parameter kann eine Abfrage beides nicht auseinanderhalten. Der Wert steht in der Sub-Extension studied von genomic-study-analysis-regions."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

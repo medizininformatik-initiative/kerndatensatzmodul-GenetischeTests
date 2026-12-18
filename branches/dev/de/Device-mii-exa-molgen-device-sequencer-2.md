@@ -1,6 +1,6 @@
-# mii-exa-molgen-device-sequencer-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Illumina NovaSeq 6000 sequencer (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Device: mii-exa-molgen-device-sequencer-2
+## Beispiel Device: Illumina NovaSeq 6000 sequencer (NIPBL case)
 
 -------
 

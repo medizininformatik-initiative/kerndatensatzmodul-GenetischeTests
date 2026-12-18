@@ -1,6 +1,6 @@
-# EDTA Blood Sample - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# EDTA blood specimen (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Specimen: EDTA Blood Sample
+## Beispiel Specimen: EDTA blood specimen (WES case)
 
 -------
 

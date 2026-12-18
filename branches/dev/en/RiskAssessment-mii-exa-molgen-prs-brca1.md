@@ -1,6 +1,6 @@
-# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Polygenic risk score with a BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example RiskAssessment: Polygener Risiko Score BRCA1 Variante
+## Example RiskAssessment: Polygenic risk score with a BRCA1 variant (BRCA1 case)
 
 -------
 

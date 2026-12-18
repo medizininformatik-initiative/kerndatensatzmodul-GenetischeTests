@@ -185,7 +185,20 @@
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "The ValueSet contains codes for related family member types from SNOMED CT.",
+  "description" : "Value set with the SNOMED CT codes for the types of related family members.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet mit den SNOMED-CT-Codes für die Arten verwandter Familienangehöriger."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

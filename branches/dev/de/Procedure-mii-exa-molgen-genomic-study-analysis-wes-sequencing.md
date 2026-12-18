@@ -1,6 +1,6 @@
-# WES Sequencing Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis: sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Procedure: WES Sequencing Analysis
+## Beispiel Procedure: Genomic study analysis: sequencing (WES case)
 
 -------
 

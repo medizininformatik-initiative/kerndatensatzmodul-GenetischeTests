@@ -1,6 +1,6 @@
-# Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example DiagnosticReport: Molekulargentischer Befund 2: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom autosomal dominanter Erbgang
+## Example DiagnosticReport: Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case)
 
 -------
 

@@ -1,6 +1,6 @@
-# Genomic Study TSO500 NSCLC - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: Genomic Study TSO500 NSCLC
+## Example Procedure: Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case)
 
 -------
 

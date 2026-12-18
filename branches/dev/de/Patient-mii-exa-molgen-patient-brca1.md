@@ -1,6 +1,6 @@
-# mii-exa-molgen-patient-brca1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Patient 3 (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Patient: mii-exa-molgen-patient-brca1
+## Beispiel Patient: Patient 3 (BRCA1 case)
 
 -------
 

@@ -1,6 +1,6 @@
-# BRAF Empfohlene Folgemaßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Recommended follow-up for the BRAF variant (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Task: BRAF Empfohlene Folgemaßnahme
+## Example Task: Recommended follow-up for the BRAF variant (BRAF case)
 
 -------
 

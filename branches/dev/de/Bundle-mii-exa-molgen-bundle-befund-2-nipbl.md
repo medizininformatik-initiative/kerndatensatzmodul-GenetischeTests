@@ -1,6 +1,6 @@
-# mii-exa-molgen-bundle-befund-2-nipbl - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Transaction bundle of the NIPBL case, laboratory view - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Bundle: mii-exa-molgen-bundle-befund-2-nipbl
+## Beispiel Bundle: Transaction bundle of the NIPBL case, laboratory view
 
 
 

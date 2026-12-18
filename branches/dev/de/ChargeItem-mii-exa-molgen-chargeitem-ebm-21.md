@@ -1,6 +1,6 @@
-# mii-exa-molgen-chargeitem-ebm-21 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Billing item EBM 11513: postnatal mutation search (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel ChargeItem: mii-exa-molgen-chargeitem-ebm-21
+## Beispiel ChargeItem: Billing item EBM 11513: postnatal mutation search (NIPBL case)
 
 -------
 

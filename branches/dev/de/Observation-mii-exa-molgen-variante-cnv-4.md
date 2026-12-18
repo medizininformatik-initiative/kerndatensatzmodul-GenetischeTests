@@ -1,6 +1,6 @@
-# Variante SMO CNV - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# SMO copy number variant (standalone, patient 2) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: Variante SMO CNV
+## Beispiel Observation: SMO copy number variant (standalone, patient 2)
 
 -------
 

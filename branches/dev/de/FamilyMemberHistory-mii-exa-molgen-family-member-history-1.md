@@ -1,6 +1,6 @@
-# mii-exa-molgen-family-member-history-1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: mother with BRAF-mutated melanoma (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel FamilyMemberHistory: mii-exa-molgen-family-member-history-1
+## Beispiel FamilyMemberHistory: Family history: mother with BRAF-mutated melanoma (patient 1)
 
 -------
 

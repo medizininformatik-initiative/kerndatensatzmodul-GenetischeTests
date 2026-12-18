@@ -1,6 +1,6 @@
-# Family History - Mother with Myocardial Infarction - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: mother with myocardial infarction (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel FamilyMemberHistory: Family History - Mother with Myocardial Infarction
+## Beispiel FamilyMemberHistory: Family history: mother with myocardial infarction (patient 1)
 
 -------
 

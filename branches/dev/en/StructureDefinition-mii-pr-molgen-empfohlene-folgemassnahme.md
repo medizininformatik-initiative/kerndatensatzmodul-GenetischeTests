@@ -227,7 +227,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.",
+  "description" : "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

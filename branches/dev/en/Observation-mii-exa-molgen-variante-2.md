@@ -1,6 +1,6 @@
-# NIPBL Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# NIPBL variant (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: NIPBL Variante
+## Example Observation: NIPBL variant (NIPBL case)
 
 -------
 

@@ -1,6 +1,6 @@
-# NIPBL Variante Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the NIPBL variant (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: NIPBL Variante Diagnostische Implikation
+## Example Observation: Diagnostic implication of the NIPBL variant (NIPBL case)
 
 -------
 

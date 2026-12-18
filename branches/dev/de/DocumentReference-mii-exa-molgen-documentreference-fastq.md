@@ -1,6 +1,6 @@
-# FASTQ Sequencing Files - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# FASTQ sequencing files (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel DocumentReference: FASTQ Sequencing Files
+## Beispiel DocumentReference: FASTQ sequencing files (WES case)
 
 -------
 

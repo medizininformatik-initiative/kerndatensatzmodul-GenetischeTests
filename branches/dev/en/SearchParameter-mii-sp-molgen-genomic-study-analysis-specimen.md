@@ -1,6 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-specimen - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen GenomicStudyAnalysis Specimen - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-specimen 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Specimen 
 
 
 
@@ -155,6 +155,19 @@
     }]
   }],
   "description" : "Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen, die an einer bestimmten Probe durchgeführt wurden. Die Probe steht in der Extension genomic-study-analysis-specimen, der Basis-Suchparameter Procedure.specimen erreicht sie daher nicht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

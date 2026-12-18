@@ -1,6 +1,6 @@
-# Genotyp NIPBL - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# NIPBL genotype (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: Genotyp NIPBL
+## Example Observation: NIPBL genotype (NIPBL case)
 
 -------
 

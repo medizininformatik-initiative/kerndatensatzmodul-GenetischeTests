@@ -1,6 +1,6 @@
-# mii-exa-molgen-family-member-history-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Family history: paternal grandmother (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel FamilyMemberHistory: mii-exa-molgen-family-member-history-2
+## Beispiel FamilyMemberHistory: Family history: paternal grandmother (patient 1)
 
 -------
 

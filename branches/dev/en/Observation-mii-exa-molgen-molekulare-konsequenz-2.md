@@ -1,6 +1,6 @@
-# NIPBL Variante Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Molecular consequence of the NIPBL variant (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Observation: NIPBL Variante Molekulare Konsequenz
+## Example Observation: Molecular consequence of the NIPBL variant (NIPBL case)
 
 -------
 

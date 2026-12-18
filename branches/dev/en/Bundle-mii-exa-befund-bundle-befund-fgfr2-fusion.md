@@ -1,6 +1,6 @@
-# mii-exa-befund-bundle-befund-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Transaction bundle of the FGFR2 fusion case - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Bundle: mii-exa-befund-bundle-befund-fgfr2-fusion
+## Example Bundle: Transaction bundle of the FGFR2 fusion case
 
 
 

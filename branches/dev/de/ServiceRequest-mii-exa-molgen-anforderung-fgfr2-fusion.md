@@ -1,6 +1,6 @@
-# mii-exa-molgen-anforderung-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel ServiceRequest: mii-exa-molgen-anforderung-fgfr2-fusion
+## Beispiel ServiceRequest: Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case)
 
 -------
 

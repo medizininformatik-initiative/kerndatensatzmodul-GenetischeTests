@@ -169,7 +169,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst."/>
+  <description value="The laboratory order or request that triggers the genetic test.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

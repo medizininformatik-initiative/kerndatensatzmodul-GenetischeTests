@@ -1,6 +1,6 @@
-# TSO500 Library Preparation - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Genomic study analysis: TSO500 library preparation (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Procedure: TSO500 Library Preparation
+## Example Procedure: Genomic study analysis: TSO500 library preparation (TSO500 case)
 
 -------
 

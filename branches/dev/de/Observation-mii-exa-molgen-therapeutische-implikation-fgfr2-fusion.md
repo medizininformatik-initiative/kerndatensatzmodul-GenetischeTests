@@ -1,6 +1,6 @@
-# mii-exa-molgen-therapeutische-implikation-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Observation: mii-exa-molgen-therapeutische-implikation-fgfr2-fusion
+## Beispiel Observation: Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)
 
 -------
 

@@ -1,6 +1,6 @@
-# mii-exa-molgen-patient-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Patient 4 (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Patient: mii-exa-molgen-patient-srcc
+## Example Patient: Patient 4 (SRCC case)
 
 -------
 

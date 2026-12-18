@@ -1,6 +1,6 @@
-# Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel ServiceRequest: Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom
+## Beispiel ServiceRequest: Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)
 
 -------
 

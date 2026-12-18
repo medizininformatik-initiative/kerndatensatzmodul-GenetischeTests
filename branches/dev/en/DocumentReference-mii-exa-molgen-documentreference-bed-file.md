@@ -1,6 +1,6 @@
-# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# BED file with the target regions (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example DocumentReference: BED File for Target Regions
+## Example DocumentReference: BED file with the target regions (WES case)
 
 -------
 

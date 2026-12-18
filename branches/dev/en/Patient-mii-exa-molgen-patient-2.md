@@ -1,6 +1,6 @@
-# mii-exa-molgen-patient-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Patient 2 (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Example Patient: mii-exa-molgen-patient-2
+## Example Patient: Patient 2 (NIPBL case)
 
 -------
 

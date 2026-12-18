@@ -1,6 +1,6 @@
-# mii-exa-molgen-bundle-fam-his-breast-ovar-can - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Transaction bundle of the BRCA1 case - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Bundle: mii-exa-molgen-bundle-fam-his-breast-ovar-can
+## Beispiel Bundle: Transaction bundle of the BRCA1 case
 
 
 

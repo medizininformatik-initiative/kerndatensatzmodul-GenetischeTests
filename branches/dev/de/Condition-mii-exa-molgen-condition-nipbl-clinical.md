@@ -1,6 +1,6 @@
-# mii-exa-molgen-condition-nipbl-clinical - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Confirmed diagnosis Cornelia de Lange syndrome (NIPBL case, clinical view) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
 
-## Beispiel Condition: mii-exa-molgen-condition-nipbl-clinical
+## Beispiel Condition: Confirmed diagnosis Cornelia de Lange syndrome (NIPBL case, clinical view)
 
 -------
 
