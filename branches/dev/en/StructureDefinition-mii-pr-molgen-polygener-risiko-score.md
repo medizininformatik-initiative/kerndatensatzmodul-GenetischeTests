@@ -1,4 +1,4 @@
-# MII PR MolGen Polygener Risiko Score - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Polygener Risiko Score - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Resource Profile: MII PR MolGen Polygener Risiko Score 
 
@@ -71,7 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -188,7 +188,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_PolygenerRisikoScore",
   "title" : "MII PR MolGen Polygener Risiko Score",
   "status" : "active",

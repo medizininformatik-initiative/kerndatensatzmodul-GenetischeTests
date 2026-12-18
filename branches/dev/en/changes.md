@@ -1,4 +1,4 @@
-# Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Changelog
 
@@ -41,9 +41,17 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 -------
 
-#### Version 2027.0.0
+#### Version 2027.0.1
 
 **Date:** 2026-12-18 · **Release**
+
+The published form of the 2027 release. It carries the content of 2027.0.0 unchanged: no profile, extension, value set, search parameter, logical model or example differs, apart from the version each artifact carries (`2027.0.1`).
+
+Version 2027.0.0 was tagged and released on GitHub on the same day, but could not be formally published: the IG Publisher rejects narrative source files that begin with an HTML comment, which the profile introductions did. The comments moved to the end of those files; the rendered pages are unchanged. What the 2027 release changes against 2027.0.0-ballot.1 is described under 2027.0.0 below.
+
+#### Version 2027.0.0
+
+**Date:** 2026-12-18 · **Release** (not formally published, see 2027.0.1)
 
 The release of the 2027 line. It moves the module onto the released versions of the MII modules it builds on, takes the core Specimen profile from the Base package instead of the Biobank package, and carries the logical model that was brought in line with Clinical Genomics Reporting STU3. **No constraint or binding of a profile, extension, value set or search parameter of this module changes against 2027.0.0-ballot.1.** The descriptions of the artifacts are now English, with the German text as a translation.
 

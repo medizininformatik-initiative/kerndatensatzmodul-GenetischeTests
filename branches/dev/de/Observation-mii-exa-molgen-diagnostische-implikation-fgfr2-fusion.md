@@ -1,4 +1,4 @@
-# Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel Observation: Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profils: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
+Profils: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.1, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
 
 **status**: Final
 
@@ -40,7 +40,7 @@ Profils: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-mo
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-diagnostische-implikation-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"]
   },
   "status" : "final",

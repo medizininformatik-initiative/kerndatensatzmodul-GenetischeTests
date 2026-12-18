@@ -1,4 +1,4 @@
-# Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example Observation: Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md) version: 2027.0.0, [Therapeutic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-therapeutic-implication.html) version: 3.0.0
+Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md) version: 2027.0.1, [Therapeutic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-therapeutic-implication.html) version: 3.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-therapeutische-implikation-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation|2027.0.0",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation|2027.0.1",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/therapeutic-implication|3.0.0"]
   },
   "status" : "final",

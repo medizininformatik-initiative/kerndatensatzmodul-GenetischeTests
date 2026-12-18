@@ -1,4 +1,4 @@
-# TruSight Oncology 500 v2 panel, catalog entry (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# TruSight Oncology 500 v2 panel, catalog entry (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Beispiel DeviceDefinition: TruSight Oncology 500 v2 panel, catalog entry (TSO500 case)
 

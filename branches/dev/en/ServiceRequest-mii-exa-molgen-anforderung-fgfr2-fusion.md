@@ -1,4 +1,4 @@
-# Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Example ServiceRequest: Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0
+Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.1
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/PRK4QE59A
 
@@ -37,7 +37,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.1"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

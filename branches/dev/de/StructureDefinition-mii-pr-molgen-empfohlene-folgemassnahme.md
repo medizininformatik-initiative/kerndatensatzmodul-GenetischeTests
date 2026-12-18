@@ -1,4 +1,4 @@
-# MII PR MolGen Empfohlene Folgemaßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Empfohlene Folgemaßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Ressourcenprofil: MII PR MolGen Empfohlene Folgemaßnahme 
 
@@ -115,7 +115,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -232,7 +232,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_EmpfohleneFolgemassnahme",
   "title" : "MII PR MolGen Empfohlene Folgemaßnahme",
   "status" : "active",

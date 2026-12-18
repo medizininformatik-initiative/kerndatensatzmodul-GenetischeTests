@@ -1,4 +1,4 @@
-# MII PR MolGen Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Resource Profile: MII PR MolGen Medikationsempfehlung 
 
@@ -72,7 +72,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -189,7 +189,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_Medikationsempfehlung",
   "title" : "MII PR MolGen Medikationsempfehlung",
   "status" : "active",

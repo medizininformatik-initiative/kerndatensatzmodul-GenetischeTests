@@ -1,4 +1,4 @@
-# MII PR MolGen Molekularer Biomarker - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Molekularer Biomarker - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Resource Profile: MII PR MolGen Molekularer Biomarker 
 
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -155,7 +155,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekularer-biomarker",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_MolekularerBiomarker",
   "title" : "MII PR MolGen Molekularer Biomarker",
   "status" : "active",

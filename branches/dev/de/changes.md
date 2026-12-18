@@ -1,4 +1,4 @@
-# Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Änderungshistorie
 
@@ -43,9 +43,17 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 
 -------
 
-#### Version 2027.0.0
+#### Version 2027.0.1
 
 **Datum:** 2026-12-18 · **Release**
+
+Die publizierte Fassung des 2027er-Release. Sie enthält den Inhalt von 2027.0.0 unverändert: Kein Profil, keine Extension, kein ValueSet, kein SearchParameter, weder das Logical Model noch ein Beispiel weicht ab, abgesehen von der Version, die jedes Artefakt trägt (`2027.0.1`).
+
+Version 2027.0.0 wurde am selben Tag getaggt und auf GitHub veröffentlicht, ließ sich aber nicht formal publizieren: Der IG Publisher weist Narrativ-Quelldateien zurück, die mit einem HTML-Kommentar beginnen, und das taten die Einführungstexte der Profile. Die Kommentare stehen jetzt am Ende dieser Dateien; die gerenderten Seiten sind unverändert. Was das 2027er-Release gegenüber 2027.0.0-ballot.1 ändert, steht unten unter 2027.0.0.
+
+#### Version 2027.0.0
+
+**Datum:** 2026-12-18 · **Release** (nicht formal publiziert, siehe 2027.0.1)
 
 Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3 angeglichene Logical Model. **Kein Constraint und kein Binding eines Profils, einer Extension, eines ValueSets oder eines SearchParameters dieses Moduls ändert sich gegenüber 2027.0.0-ballot.1.** Die Beschreibungen der Artefakte sind jetzt englisch, der deutsche Text bleibt als Übersetzung erhalten.
 

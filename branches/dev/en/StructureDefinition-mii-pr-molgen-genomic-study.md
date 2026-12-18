@@ -1,4 +1,4 @@
-# MII PR MolGen Genomic Study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII PR MolGen Genomic Study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## Resource Profile: MII PR MolGen Genomic Study 
 
@@ -81,7 +81,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -198,7 +198,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_PR_MolGen_GenomicStudy",
   "title" : "MII PR MolGen Genomic Study",
   "status" : "active",

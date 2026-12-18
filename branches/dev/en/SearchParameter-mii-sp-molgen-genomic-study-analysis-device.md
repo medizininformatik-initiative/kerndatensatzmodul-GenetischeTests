@@ -1,4 +1,4 @@
-# MII SP MolGen GenomicStudyAnalysis Device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0
+# MII SP MolGen GenomicStudyAnalysis Device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
 
 ## SearchParameter: MII SP MolGen GenomicStudyAnalysis Device 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -124,7 +124,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Device",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_Device",
   "status" : "active",
   "experimental" : false,
