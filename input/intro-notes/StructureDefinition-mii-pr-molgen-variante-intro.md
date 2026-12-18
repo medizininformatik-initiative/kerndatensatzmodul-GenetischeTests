@@ -1,8 +1,4 @@
-<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
-     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
-     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
-
----
+***
 
 ### Description
 
@@ -120,3 +116,7 @@ Example 4: Variant BRCA1
 - [`mii-exa-molgen-device-sequencer-2`](Device-mii-exa-molgen-device-sequencer-2.html) — Example of the Device referenced in example 2 above
 - [`mii-exa-molgen-variante-cnv-4`](Observation-mii-exa-molgen-variante-cnv-4.html) — Example 3: Copy number variant in the SMO gene
 - [`mii-exa-molgen-variante-brca1`](Observation-mii-exa-molgen-variante-brca1.html) — Example 4: Variant BRCA1
+
+<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
+     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
+     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
