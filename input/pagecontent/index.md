@@ -25,7 +25,7 @@ standardized secondary use of routine clinical data for medical research.
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-12-17 |
+| Date        | 2026-12-18 |
 | Version     | 2027.0.0 |
 | Status      | active        |
 | Realm       | DE            |

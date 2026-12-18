@@ -38,7 +38,7 @@ Usage: #definition
 * title = "MII CPS MolGen CapabilityStatement"
 * status = #active
 * experimental = false
-* date = "2024-11-08"
+* date = "2026-12-18"
 * insert Version
 * publisher = "Medizininformatik-Initiative"
 * contact.telecom.system = #url
