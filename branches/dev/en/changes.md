@@ -21,7 +21,7 @@ The version sections group their entries **by topic** — by the profile or area
 
 **Security is the exception.** Changes with a security or data-protection impact always get their own block under that name — they have to be findable without reading through topical sections. There have been none so far.
 
-##### Breaking changes MUST be reported and explained
+#### Breaking changes MUST be reported and explained
 
 A version section that contains a breaking change is not complete until it answers, explicitly and in this changelog:
 

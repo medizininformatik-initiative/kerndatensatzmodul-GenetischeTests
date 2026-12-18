@@ -324,15 +324,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!-- German mirror of input/pagecontent/ImplementationGuide-mii-ig-molgen.md —
-     both files must say the same thing. ALL generated fragments (cross-version
-     analysis included) are language-selected via lang-fragment: the pinned
-     publisher writes _includes/<name>-<lang>.xhtml plus a bare default-language
-     alias, and no .html variant — kerndatensatz-basis' .html include names
-     belong to a different publisher version, do not copy them here.
-     FILE NAME CARRIES THE IG ID — rename together with the English page and
-     the IG-level .po catalogue (docs/recipes/create-a-new-module.md step 4). -->
 <p>Diese ImplementationGuide-Ressource definiert die technischen Details dieser
 Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.</p>
 
@@ -559,6 +550,732 @@ CRMI-Manifest pinnt, verlinkt hier zusätzlich die generierte
 <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> und die Seite Metadata Overview, sofern das Modul sie
 behält).</p>
 
+<table class="grid">
+  <tr>
+    <th>Parameter</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>SNOMED CT[DE rel. null 0274]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>LOINC[2.83]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>geneId[20250704]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>Human Phenotype Ontology[20250303]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>sequenceontology.org[20241118]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>icd-10-gm[2026]</td>
+  </tr>
+  <tr>
+    <td>system-version</td>
+    <td>
+      <a href="http://terminology.hl7.org/7.5.0/CodeSystem-artifact-version-policy-codes.html">Artifact Version Policy Codes v3.0.0</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablevalueset.html">CRMI Publishable ValueSet</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html">CRMI Computable ValueSet</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablesearchparameter.html">CRMI Shareable SearchParameter</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablesearchparameter.html">CRMI Publishable SearchParameter</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecapabilitystatement.html">CRMI Shareable CapabilityStatement</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecapabilitystatement.html">CRMI Publishable CapabilityStatement</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/servicerequest.html">ServiceRequest</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1">http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1">http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1">http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1">http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/ServiceRequest-based-on|4.0.1">http://hl7.org/fhir/SearchParameter/ServiceRequest-based-on|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1">http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1">http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/ServiceRequest-requester|4.0.1">http://hl7.org/fhir/SearchParameter/ServiceRequest-requester|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-servicerequest-reasoncode.html">MII_SP_Meta_ServiceRequest_ReasonCode</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-servicerequest-reasonreference.html">MII_SP_Meta_ServiceRequest_ReasonReference</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/diagnosticreport.html">DiagnosticReport</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1">http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1">http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-results-interpreter|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-results-interpreter|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/DiagnosticReport-media|4.0.1">http://hl7.org/fhir/SearchParameter/DiagnosticReport-media|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-diagnostic-report-genomic-study.html">SP_MII_MolGen_DiagnosticReport_GenomicStudy</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-diagnostic-report-recommended-action.html">SP_MII_MolGen_DiagnosticReport_RecommendedAction</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/observation.html">Observation</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-haplotype.html">Haplotype</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-sequence-phase-relationship.html">Sequence Phase Relationship</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-code-value-string|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-code-value-string|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-derived-from|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-derived-from|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-focus|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-focus|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-has-member|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-has-member|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1">http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-part-of|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-part-of|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1">http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-performer|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-performer|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-value-date|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-value-date|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Observation-value-string|4.0.1">http://hl7.org/fhir/SearchParameter/Observation-value-string|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/procedure.html">Procedure</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Procedure-status|4.0.1">http://hl7.org/fhir/SearchParameter/Procedure-status|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Procedure-performer|4.0.1">http://hl7.org/fhir/SearchParameter/Procedure-performer|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-genomic-study-analysis-device.html">SP_MII_MolGen_GenomicStudyAnalysis_Device</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-genomic-study-analysis-method.html">SP_MII_MolGen_GenomicStudyAnalysis_MethodType</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-genomic-study-analysis-regions-studied.html">SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="SearchParameter-mii-sp-molgen-genomic-study-analysis-specimen.html">SP_MII_MolGen_GenomicStudyAnalysis_Specimen</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/riskassessment.html">RiskAssessment</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/RiskAssessment-subject|4.0.1">http://hl7.org/fhir/SearchParameter/RiskAssessment-subject|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/RiskAssessment-performer|4.0.1">http://hl7.org/fhir/SearchParameter/RiskAssessment-performer|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/task.html">Task</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-based-on|4.0.1">http://hl7.org/fhir/SearchParameter/Task-based-on|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-code|4.0.1">http://hl7.org/fhir/SearchParameter/Task-code|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-encounter|4.0.1">http://hl7.org/fhir/SearchParameter/Task-encounter|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-focus|4.0.1">http://hl7.org/fhir/SearchParameter/Task-focus|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-intent|4.0.1">http://hl7.org/fhir/SearchParameter/Task-intent|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-patient|4.0.1">http://hl7.org/fhir/SearchParameter/Task-patient|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-performer|4.0.1">http://hl7.org/fhir/SearchParameter/Task-performer|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-requester|4.0.1">http://hl7.org/fhir/SearchParameter/Task-requester|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-status|4.0.1">http://hl7.org/fhir/SearchParameter/Task-status|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/Task-subject|4.0.1">http://hl7.org/fhir/SearchParameter/Task-subject|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-reasoncode.html">MII_SP_Meta_Task_ReasonCode</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-reasonreference.html">MII_SP_Meta_Task_ReasonReference</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-for.html">MII_SP_Meta_Task_For</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/familymemberhistory.html">FamilyMemberHistory</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-relationship|4.0.1">http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-relationship|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-sex|4.0.1">http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-sex|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-status|4.0.1">http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-status|4.0.1</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.html">MII_SP_Meta_FamilyMemberHistory_ReasonCode</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.html">MII_SP_Meta_FamilyMemberHistory_ReasonReference</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.html">MII PR MolGen Anforderung genetischer Test</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-mutationslast.html">MII PR MolGen Mutationslast</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.html">MII PR MolGen Empfohlene Folgemaßnahme</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-variante.html">MII PR MolGen Variante</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-diagnostische-implikation.html">MII PR MolGen Diagnostische Implikation</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-medikationsempfehlung.html">MII PR MolGen Medikationsempfehlung</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-molekulare-konsequenz.html">MII PR MolGen Molekulare Konsequenz</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-therapeutische-implikation.html">MII PR MolGen Therapeutische Implikation</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.html">MII PR MolGen Molekulargenetischer Befundbericht</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-genomic-study.html">MII PR MolGen Genomic Study</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-familienanamnese.html">MII PR MolGen Familienanamnese</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-genomic-study-analysis.html">MII PR MolGen Genomic Study Analysis</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-genotyp.html">MII PR MolGen Genotyp</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-mikrosatelliteninstabilitaet.html">MII PR MolGen Mikrosatelliteninstabilität</a>
+    </td>
+  </tr>
+  <tr>
+    <td>default-canonical-version</td>
+    <td>
+      <a href="StructureDefinition-mii-pr-molgen-polygener-risiko-score.html">MII PR MolGen Polygener Risiko Score</a>
+    </td>
+  </tr>
+</table>
+<!--$$5$$-->
+
+<!-- markdownlint-disable MD041 -->
+<!-- German mirror of input/pagecontent/ImplementationGuide-mii-ig-molgen.md —
+     both files must say the same thing. ALL generated fragments (cross-version
+     analysis included) are language-selected via lang-fragment: the pinned
+     publisher writes _includes/<name>-<lang>.xhtml plus a bare default-language
+     alias, and no .html variant — kerndatensatz-basis' .html include names
+     belong to a different publisher version, do not copy them here.
+     FILE NAME CARRIES THE IG ID — rename together with the English page and
+     the IG-level .po catalogue (docs/recipes/create-a-new-module.md step 4). -->
+
 
 
 
@@ -587,8 +1304,8 @@ behält).</p>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:58:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 10:09:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

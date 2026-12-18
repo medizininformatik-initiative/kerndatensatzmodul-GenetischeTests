@@ -23,7 +23,7 @@ Die Versionsabschnitte gruppieren ihre Einträge **thematisch** — nach betroff
 
 **Sicherheit ist davon ausgenommen.** Änderungen mit Auswirkung auf Sicherheit oder Datenschutz bekommen immer einen eigenen, so benannten Block — sie müssen auffindbar sein, ohne dass man thematische Abschnitte danach durchsucht. Bisher gab es keine.
 
-##### Breaking Changes MÜSSEN berichtet und erläutert werden
+#### Breaking Changes MÜSSEN berichtet und erläutert werden
 
 Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn er ausdrücklich und in diesem Changelog beantwortet:
 

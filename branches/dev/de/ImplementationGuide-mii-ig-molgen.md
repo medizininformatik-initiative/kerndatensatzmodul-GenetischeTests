@@ -120,6 +120,247 @@ This publication includes IP covered under the following statements.
 
 Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Operation übergeben werden können, um zu steuern, wie das ValueSet expandiert wird — also wie die vollständige Liste der Codes aus der ValueSet-Definition erzeugt wird. Die für diesen IG verwendeten [IG-Parameter](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html) sind in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-GenetischeTests/blob/main/sushi-config.yaml) (`parameters:`) deklariert. Ein Modul, das seine Expansionsparameter über ein CRMI-Manifest pinnt, verlinkt hier zusätzlich die generierte `Parameters`-Ressource (siehe die auskommentierten Manifest-Blöcke in `sushi-config.yaml` und die Seite Metadata Overview, sofern das Modul sie behält).
 
+* Parameter: system-version
+  * Value: SNOMED CT[DE rel. null 0274]
+* Parameter: system-version
+  * Value: LOINC[2.83]
+* Parameter: system-version
+  * Value: geneId[20250704]
+* Parameter: system-version
+  * Value: Human Phenotype Ontology[20250303]
+* Parameter: system-version
+  * Value: sequenceontology.org[20241118]
+* Parameter: system-version
+  * Value: icd-10-gm[2026]
+* Parameter: system-version
+  * Value: [Artifact Version Policy Codes v3.0.0](http://terminology.hl7.org/7.5.0/CodeSystem-artifact-version-policy-codes.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Computable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable SearchParameter](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablesearchparameter.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable SearchParameter](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablesearchparameter.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecapabilitystatement.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecapabilitystatement.html)
+* Parameter: default-canonical-version
+  * Value: [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-based-on|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-based-on|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-requester|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-requester|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_ServiceRequest_ReasonCode](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-servicerequest-reasoncode.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_ServiceRequest_ReasonReference](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-servicerequest-reasonreference.html)
+* Parameter: default-canonical-version
+  * Value: [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-results-interpreter|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-results-interpreter|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-media|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-media|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_DiagnosticReport_GenomicStudy](SearchParameter-mii-sp-molgen-diagnostic-report-genomic-study.md)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_DiagnosticReport_RecommendedAction](SearchParameter-mii-sp-molgen-diagnostic-report-recommended-action.md)
+* Parameter: default-canonical-version
+  * Value: [Observation](http://hl7.org/fhir/R4/observation.html)
+* Parameter: default-canonical-version
+  * Value: [Haplotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-haplotype.html)
+* Parameter: default-canonical-version
+  * Value: [Sequence Phase Relationship](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-sequence-phase-relationship.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-string|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-string|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-derived-from|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-derived-from|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-focus|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-focus|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-has-member|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-has-member|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-part-of|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-part-of|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-performer|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-date|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-date|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-string|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-string|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [Procedure](http://hl7.org/fhir/R4/procedure.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Procedure-status|4.0.1](http://hl7.org/fhir/SearchParameter/Procedure-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Procedure-performer|4.0.1](http://hl7.org/fhir/SearchParameter/Procedure-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_GenomicStudyAnalysis_Device](SearchParameter-mii-sp-molgen-genomic-study-analysis-device.md)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_GenomicStudyAnalysis_MethodType](SearchParameter-mii-sp-molgen-genomic-study-analysis-method.md)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied](SearchParameter-mii-sp-molgen-genomic-study-analysis-regions-studied.md)
+* Parameter: default-canonical-version
+  * Value: [SP_MII_MolGen_GenomicStudyAnalysis_Specimen](SearchParameter-mii-sp-molgen-genomic-study-analysis-specimen.md)
+* Parameter: default-canonical-version
+  * Value: [RiskAssessment](http://hl7.org/fhir/R4/riskassessment.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/RiskAssessment-subject|4.0.1](http://hl7.org/fhir/SearchParameter/RiskAssessment-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/RiskAssessment-performer|4.0.1](http://hl7.org/fhir/SearchParameter/RiskAssessment-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [Task](http://hl7.org/fhir/R4/task.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-based-on|4.0.1](http://hl7.org/fhir/SearchParameter/Task-based-on|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-code|4.0.1](http://hl7.org/fhir/SearchParameter/Task-code|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-encounter|4.0.1](http://hl7.org/fhir/SearchParameter/Task-encounter|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-focus|4.0.1](http://hl7.org/fhir/SearchParameter/Task-focus|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-intent|4.0.1](http://hl7.org/fhir/SearchParameter/Task-intent|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-patient|4.0.1](http://hl7.org/fhir/SearchParameter/Task-patient|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-performer|4.0.1](http://hl7.org/fhir/SearchParameter/Task-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-requester|4.0.1](http://hl7.org/fhir/SearchParameter/Task-requester|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-status|4.0.1](http://hl7.org/fhir/SearchParameter/Task-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Task-subject|4.0.1](http://hl7.org/fhir/SearchParameter/Task-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Task_ReasonCode](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-reasoncode.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Task_ReasonReference](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-reasonreference.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Task_For](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-task-for.html)
+* Parameter: default-canonical-version
+  * Value: [FamilyMemberHistory](http://hl7.org/fhir/R4/familymemberhistory.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-relationship|4.0.1](http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-relationship|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-sex|4.0.1](http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-sex|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-status|4.0.1](http://hl7.org/fhir/SearchParameter/FamilyMemberHistory-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_FamilyMemberHistory_ReasonCode](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_FamilyMemberHistory_ReasonReference](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Mutationslast](StructureDefinition-mii-pr-molgen-mutationslast.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Empfohlene Folgemaßnahme](StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Medikationsempfehlung](StructureDefinition-mii-pr-molgen-medikationsempfehlung.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Genotyp](StructureDefinition-mii-pr-molgen-genotyp.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Mikrosatelliteninstabilität](StructureDefinition-mii-pr-molgen-mikrosatelliteninstabilitaet.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md)
+
 
 
 ## Resource Content
