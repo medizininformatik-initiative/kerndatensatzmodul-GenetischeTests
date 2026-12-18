@@ -1,0 +1,2443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="mii-ig-molgen"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-molgen</b></p><a name="mii-ig-molgen"> </a><a name="hcmii-ig-molgen"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_MolGen</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen</pre><div><p>FHIR profiles for molecular genetic findings - variants, molecular consequences, diagnostic and therapeutic implications, molecular biomarkers and the genomic study that produced them - as part of the MII core data set.</p>
+</div></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
+    <valueDate value="2026-01-02"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
+    <valueCode value="shareable"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
+    <valueCode value="publishable"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <code value="package"/>
+        <display value="Package"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+    <extension url="packageId">
+      <valueId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
+    </extension>
+    <extension url="version">
+      <valueString value="2027.0.0"/>
+    </extension>
+    <extension url="uri">
+      <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"/>
+    </extension>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
+    <valuePeriod>
+      <start value="2027"/>
+    </valuePeriod>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-author">
+    <valueContactDetail>
+      <telecom>
+        <system value="email"/>
+        <value value="thomas.debertshaeuser@charite.de"/>
+      </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-editor">
+    <valueContactDetail>
+      <name value="Taskforce Core Data Set"/>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-reviewer">
+    <valueContactDetail>
+      <name value="Interoperability Working Group"/>
+      <telecom>
+        <system value="url"/>
+        <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
+      </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-reviewer">
+    <valueContactDetail>
+      <name value="National Steering Committee"/>
+      <telecom>
+        <system value="url"/>
+        <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
+      </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-endorser">
+    <valueContactDetail>
+      <name value="Interoperability Working Group"/>
+      <telecom>
+        <system value="url"/>
+        <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
+      </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-endorser">
+    <valueContactDetail>
+      <name value="National Steering Committee"/>
+      <telecom>
+        <system value="url"/>
+        <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
+      </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters">
+    <valueReference>
+      <reference value="Parameters/mii-param-molgen-manifest"/>
+    </valueReference>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+    </valueCoding>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-usage">
+    <valueMarkdown value="Use this ImplementationGuide resource as a computable definition of all the parts of the corresponding module of the Medical Informatics Initiative core data set."/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-purpose">
+    <valueMarkdown value="Provide the computable publication unit for the MII Core Dataset Molecular Genetics Report module, enabling implementers to discover, validate, version, and apply the specification consistently."/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-topic">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"/>
+        <code value="C17457"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen"/>
+  <version value="2027.0.0"/>
+  <name value="MII_IG_MolGen"/>
+  <title value="MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-17"/>
+  <publisher value="Medizininformatik-Initiative"/>
+  <contact>
+    <name value="Medizininformatik-Initiative"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="info@medizininformatik-initiative.de"/>
+    </telecom>
+  </contact>
+  <description value="FHIR profiles for molecular genetic findings - variants, molecular consequences, diagnostic and therapeutic implications, molecular biomarkers and the genomic study that produced them - as part of the MII core data set."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <packageId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
+  <license value="CC-BY-4.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7_fhir_uv_genomics_reporting">
+    <uri value="http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting"/>
+    <packageId value="hl7.fhir.uv.genomics-reporting"/>
+    <version value="3.0.0"/>
+  </dependsOn>
+  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_meta">
+    <uri value="https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta"/>
+    <packageId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
+    <version value="2027.0.0"/>
+  </dependsOn>
+  <dependsOn id="de_basisprofil_r4">
+    <uri value="http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4"/>
+    <packageId value="de.basisprofil.r4"/>
+    <version value="1.6.0"/>
+  </dependsOn>
+  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
+    <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
+    <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
+    <version value="2027.0.0"/>
+  </dependsOn>
+  <dependsOn id="hl7_terminology_r4">
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_uv_crmi">
+    <uri value="http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi"/>
+    <packageId value="hl7.fhir.uv.crmi"/>
+    <version value="3.0.0-ballot"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_uv_extensions_r4">
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
+      <valueReference>
+        <reference value="Parameters/expansion-parameters"/>
+      </valueReference>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2021+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Release"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="en"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="de"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="translation-sources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/translations/de"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludexml"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludejson"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludettl"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludemap"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="logging"/>
+      </extension>
+      <extension url="value">
+        <valueString value="init"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="logging"/>
+      </extension>
+      <extension url="value">
+        <valueString value="progress"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="logging"/>
+      </extension>
+      <extension url="value">
+        <valueString value="context"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="logging"/>
+      </extension>
+      <extension url="value">
+        <valueString value="html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="logging"/>
+      </extension>
+      <extension url="value">
+        <valueString value="tx"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="pin-canonicals"/>
+      </extension>
+      <extension url="value">
+        <valueString value="pin-all"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-expansion-params"/>
+      </extension>
+      <extension url="value">
+        <valueString value="../../input/resources/Parameters-expansion-manifest.json"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="pin-manifest"/>
+      </extension>
+      <extension url="value">
+        <valueString value="mii-param-molgen-manifest"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/v3"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/v3/cda"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/CapabilityStatement/metadata"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-GenomicStudy"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-RecommendedAction"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Device"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-MethodType"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-RegionsStudied"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Specimen"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/risk-assessment-einflussfaktor"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="wantGen-ttl"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="wantGen-ttl-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="PlanDefinition"/>
+      </extension>
+      <reference>
+        <reference value="PlanDefinition/mii-exa-molgen-protocol-agilent-sureselect"/>
+      </reference>
+      <name value="Agilent SureSelect Human All Exon V7 protocol (WES case)"/>
+      <description value="Target enrichment protocol for whole exome sequencing that covers 35.8 Mb of the human exome. The protocol followed in the library preparation of the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mii-exa-molgen-documentreference-bed-file"/>
+      </reference>
+      <name value="BED file with the target regions (WES case)"/>
+      <description value="BED file with the target regions of the exome kit used in the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ChargeItem"/>
+      </extension>
+      <reference>
+        <reference value="ChargeItem/mii-exa-molgen-chargeitem-ebm-24"/>
+      </reference>
+      <name value="Billing item EBM 11301: basic fee for in-vitro diagnostics (NIPBL case)"/>
+      <description value="Billing item of the NIPBL case under the German EBM fee schedule, code 11301: basic fee for human genetic in-vitro diagnostics on a submitted specimen."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ChargeItem"/>
+      </extension>
+      <reference>
+        <reference value="ChargeItem/mii-exa-molgen-chargeitem-ebm-23"/>
+      </reference>
+      <name value="Billing item EBM 11302: surcharge for complex genetic analyses (NIPBL case)"/>
+      <description value="Billing item of the NIPBL case under the German EBM fee schedule, code 11302: surcharge for overheads and the scientific medical assessment of complex genetic analyses."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ChargeItem"/>
+      </extension>
+      <reference>
+        <reference value="ChargeItem/mii-exa-molgen-chargeitem-ebm-22"/>
+      </reference>
+      <name value="Billing item EBM 11512: deletion and duplication analysis (NIPBL case)"/>
+      <description value="Billing item of the NIPBL case under the German EBM fee schedule, code 11512: targeted detection or exclusion of large deletions and duplications."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ChargeItem"/>
+      </extension>
+      <reference>
+        <reference value="ChargeItem/mii-exa-molgen-chargeitem-ebm-21"/>
+      </reference>
+      <name value="Billing item EBM 11513: postnatal mutation search (NIPBL case)"/>
+      <description value="Billing item of the NIPBL case under the German EBM fee schedule, code 11513: postnatal search for a constitutional genomic mutation."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-genotyp-1"/>
+      </reference>
+      <name value="BRAF genotype (BRAF case)"/>
+      <description value="Genotype of the BRAF gene, derived from the BRAF variant of the BRAF case. A result of report 1."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-1"/>
+      </reference>
+      <name value="BRAF variant c.1799T&gt;A (BRAF case)"/>
+      <description value="Variant NM_004333.6:c.1799T&gt;A, p.(Val600Glu), in the BRAF gene, found by NGS in the colon tissue of patient 1. The central finding of the BRAF case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-genotyp-brca1"/>
+      </reference>
+      <name value="BRCA1 genotype (BRCA1 case)"/>
+      <description value="Genotype of the BRCA1 gene, derived from the BRCA1 variant of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-brca1"/>
+      </reference>
+      <name value="BRCA1 variant (BRCA1 case)"/>
+      <description value="Variant in the BRCA1 gene, found by sequencing in the breast tissue specimen of patient 3. The central finding of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-brca1"/>
+      </reference>
+      <name value="Breast tissue specimen (BRCA1 case)"/>
+      <description value="Tissue specimen from the breast of patient 3, collected on 2022-11-01. The material examined in the BRCA1 case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-1"/>
+      </reference>
+      <name value="Colon tissue specimen (BRAF case)"/>
+      <description value="Tissue specimen from the colon of patient 1, collected on 2022-03-24. The material examined in the BRAF case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-molgen-condition-nipbl-clinical"/>
+      </reference>
+      <name value="Confirmed diagnosis Cornelia de Lange syndrome (NIPBL case, clinical view)"/>
+      <description value="Diagnosis of patient 2 in the clinical view: ICD-10-GM Q87.1 with the diagnostic certainty confirmed (G), and OMIM 122470. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Media"/>
+      </extension>
+      <reference>
+        <reference value="Media/mii-exa-molgen-media-coverage-plot"/>
+      </reference>
+      <name value="Coverage plot (WES case)"/>
+      <description value="Graphical representation of the sequencing coverage achieved in the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-srcc-ctnna1"/>
+      </reference>
+      <name value="CTNNA1 variant c.1030del (SRCC case)"/>
+      <description value="Variant NM_001903.5:c.1030del in the CTNNA1 gene, found in the blood of patient 4. The central finding of the SRCC case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-1"/>
+      </reference>
+      <name value="Diagnostic implication of the BRAF variant (BRAF case)"/>
+      <description value="Diagnostic implication derived from the BRAF variant of the BRAF case. A result of report 1."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-brca1"/>
+      </reference>
+      <name value="Diagnostic implication of the BRCA1 variant (BRCA1 case)"/>
+      <description value="Diagnostic implication derived from the BRCA1 variant of the BRCA1 case. A result of the report of this case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-srcc-ctnna1"/>
+      </reference>
+      <name value="Diagnostic implication of the CTNNA1 variant (SRCC case)"/>
+      <description value="Diagnostic implication derived from the CTNNA1 variant of the SRCC case. A result of the report of this case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-fgfr2-fusion"/>
+      </reference>
+      <name value="Diagnostic implication of the FGFR2 fusion (FGFR2 fusion case)"/>
+      <description value="Diagnostic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-comprehensive"/>
+      </reference>
+      <name value="Diagnostic implication of the KMT2A variant (WES case)"/>
+      <description value="Diagnostic implication derived from the KMT2A variant of the WES case: clinical significance pathogenic, with the level of evidence."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-2"/>
+      </reference>
+      <name value="Diagnostic implication of the NIPBL variant (NIPBL case)"/>
+      <description value="Diagnostic implication derived from the NIPBL variant of the NIPBL case. A result of report 2."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-diagnostische-implikation-cnv-4"/>
+      </reference>
+      <name value="Diagnostic implication of the SMO copy number variant (standalone, patient 2)"/>
+      <description value="Diagnostic implication derived from the SMO copy number variant. Belongs to the standalone CNV example."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-dna-library"/>
+      </reference>
+      <name value="DNA library (WES case)"/>
+      <description value="DNA library prepared for sequencing from the blood specimen of the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-2"/>
+      </reference>
+      <name value="EDTA blood specimen (NIPBL case)"/>
+      <description value="EDTA blood specimen of patient 2, collected on 2021-11-23. The material examined in the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-blood-edta"/>
+      </reference>
+      <name value="EDTA blood specimen (WES case)"/>
+      <description value="EDTA blood specimen for DNA extraction. The starting material of the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-srcc"/>
+      </reference>
+      <name value="EDTA blood specimen 1 (SRCC case)"/>
+      <description value="First EDTA blood specimen of patient 4 (identifier 00070024), collected on 2022-11-30. The specimen the request and the variant of the SRCC case refer to."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-srcc-2"/>
+      </reference>
+      <name value="EDTA blood specimen 2 (SRCC case)"/>
+      <description value="Second EDTA blood specimen of patient 4 (identifier 00070025), collected on 2022-11-30. Shows a report that is based on two specimens."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-diabetes"/>
+      </reference>
+      <name value="Family history: father with type 2 diabetes (patient 1)"/>
+      <description value="Family history of patient 1: the father with type 2 diabetes mellitus (ICD-10-GM E11.9), with age at onset. Shows a non-oncological family history."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-1"/>
+      </reference>
+      <name value="Family history: mother with BRAF-mutated melanoma (patient 1)"/>
+      <description value="Family history of patient 1: the mother, who died of a malignant melanoma with a BRAF V600E mutation. Report 3 references it as supporting information."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-srcc"/>
+      </reference>
+      <name value="Family history: mother with breast cancer (SRCC case)"/>
+      <description value="Family history of patient 4: the mother, who died of a malignant neoplasm of the breast. One of the reasons for the request of the SRCC case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-mi"/>
+      </reference>
+      <name value="Family history: mother with myocardial infarction (patient 1)"/>
+      <description value="Family history of patient 1: the mother with an ST-elevation myocardial infarction (ICD-10-GM I21.2). Shows a non-oncological family history."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-2"/>
+      </reference>
+      <name value="Family history: paternal grandmother (patient 1)"/>
+      <description value="Family history of patient 1: the deceased paternal grandmother. Shows the three relationship extensions of this module: degree of relationship, type of relationship and family line."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="FamilyMemberHistory"/>
+      </extension>
+      <reference>
+        <reference value="FamilyMemberHistory/mii-exa-molgen-family-member-history-retinal"/>
+      </reference>
+      <name value="Family history: sister with retinal disorder (patient 1)"/>
+      <description value="Family history of patient 1: the sister with a retinal disorder (ICD-10-GM H35.8). Shows a non-oncological family history."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mii-exa-molgen-documentreference-fastq"/>
+      </reference>
+      <name value="FASTQ sequencing files (WES case)"/>
+      <description value="Raw sequencing data files of the WES case in FASTQ format."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-molgen-specimen-ffpe-tumor"/>
+      </reference>
+      <name value="FFPE tumor tissue from the lung (TSO500 case)"/>
+      <description value="Formalin-fixed, paraffin-embedded tumor tissue from the lung. The starting material of the TSO500 v2 analysis of a non-small cell lung carcinoma."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-fgfr2-fusion"/>
+      </reference>
+      <name value="FGFR2-DBP fusion (FGFR2 fusion case)"/>
+      <description value="Gene fusion FGFR2-DBP, found in patient 5. The central finding of the FGFR2 fusion case and an example of a structural variant."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-braf"/>
+      </reference>
+      <name value="Genomic study analysis of the BRAF region (BRAF case)"/>
+      <description value="NGS analysis of the BRAF region. The analysis that belongs to the genomic study of the BRAF case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-cornelia-de-lange"/>
+      </reference>
+      <name value="Genomic study analysis of the Cornelia de Lange panel (NIPBL case)"/>
+      <description value="NGS analysis of the Cornelia de Lange syndrome panel. The analysis that belongs to the genomic study of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-trurisk-panel"/>
+      </reference>
+      <name value="Genomic study analysis of the TruRisk panel v3 (BRCA1 case)"/>
+      <description value="NGS analysis of the TruRisk panel v3 for hereditary breast and ovarian cancer. The analysis that belongs to the genomic study of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-wes-bioinformatics"/>
+      </reference>
+      <name value="Genomic study analysis: bioinformatics (WES case)"/>
+      <description value="Bioinformatic evaluation of the whole exome sequencing data. The third of the three analyses of the WES case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-wes-library-prep"/>
+      </reference>
+      <name value="Genomic study analysis: library preparation (WES case)"/>
+      <description value="Library preparation for whole exome sequencing. The first of the three analyses of the WES case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-wes-sequencing"/>
+      </reference>
+      <name value="Genomic study analysis: sequencing (WES case)"/>
+      <description value="Sequencing for whole exome sequencing, with detailed run metrics. The second of the three analyses of the WES case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-tso500-libprep"/>
+      </reference>
+      <name value="Genomic study analysis: TSO500 library preparation (TSO500 case)"/>
+      <description value="Library preparation and hybrid capture target enrichment with the TSO500 panel. The first of the two analyses of the TSO500 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-analysis-tso500-sequencing"/>
+      </reference>
+      <name value="Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case)"/>
+      <description value="Paired-end sequencing of the TSO500 library on an Illumina NovaSeq 6000. The second of the two analyses of the TSO500 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-1"/>
+      </reference>
+      <name value="Genomic study of the colorectal adenocarcinoma (BRAF case)"/>
+      <description value="Genomic study behind report 1 of the BRAF case: the molecular genetic investigation of the colorectal adenocarcinoma of patient 1. Its analysis is the genomic study analysis of the BRAF region."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-cornelia-de-lange"/>
+      </reference>
+      <name value="Genomic study with the Cornelia de Lange panel (NIPBL case)"/>
+      <description value="Genomic study for the Cornelia de Lange syndrome panel of patient 2. The investigation behind report 2 of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-trurisk-panel"/>
+      </reference>
+      <name value="Genomic study with the TruRisk panel v3 (BRCA1 case)"/>
+      <description value="Genomic study with the TruRisk panel v3 for hereditary breast and ovarian cancer. The investigation behind the report of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-tso500"/>
+      </reference>
+      <name value="Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case)"/>
+      <description value="Comprehensive tumor profiling with the TSO500 panel in a non-small cell lung carcinoma (NSCLC). It groups the library preparation and the sequencing of the TSO500 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/mii-exa-molgen-genomic-study-comprehensive-wes"/>
+      </reference>
+      <name value="Genomic study: whole exome sequencing (WES case)"/>
+      <description value="Genomic study of the WES case with full technical documentation. It groups three analyses: library preparation, sequencing and bioinformatics."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-sequencer"/>
+      </reference>
+      <name value="Illumina MiSeq sequencer (BRAF and SRCC cases)"/>
+      <description value="Sequencing device Illumina MiSeq. Part of the transaction bundles of the BRAF case and the SRCC case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-sequencer-nextseq"/>
+      </reference>
+      <name value="Illumina NextSeq sequencer (BRCA1 case)"/>
+      <description value="Sequencing device Illumina NextSeq. Part of the transaction bundle of the BRCA1 case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-sequencer-2"/>
+      </reference>
+      <name value="Illumina NovaSeq 6000 sequencer (NIPBL case)"/>
+      <description value="Sequencing device Illumina NovaSeq 6000. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-illumina-novaseq"/>
+      </reference>
+      <name value="Illumina NovaSeq 6000 sequencer (WES and TSO500 cases)"/>
+      <description value="Sequencing device Illumina NovaSeq 6000 with its technical details. Used by the sequencing analyses of the WES case and the TSO500 case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-thermofisher-ionchef"/>
+      </reference>
+      <name value="Ion Chef library preparation system (WES case)"/>
+      <description value="Library preparation system Ion Chef. The device of the library preparation analysis of the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-comprehensive-pathogenic"/>
+      </reference>
+      <name value="KMT2A variant c.3463C&gt;T (WES case)"/>
+      <description value="Variant NM_001197104.2:c.3463C&gt;T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/mii-exa-molgen-practitioner-lab"/>
+      </reference>
+      <name value="Laboratory physician (shared by five cases)"/>
+      <description value="Dr. Daniel Schmidt, the laboratory physician who performs the analyses and reports. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/mii-exa-molgen-medikationsempfehlung-1"/>
+      </reference>
+      <name value="Medication recommendation for the BRAF variant (BRAF case)"/>
+      <description value="Medication recommendation derived from the BRAF variant. Report 1 of the BRAF case references it as a recommended action."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/mii-exa-molgen-medikationsempfehlung-fgfr2-fusion"/>
+      </reference>
+      <name value="Medication recommendation: FGFR inhibitor (FGFR2 fusion case)"/>
+      <description value="Medication recommendation of a highly selective FGFR inhibitor therapy, justified by the therapeutic implication of the FGFR2 fusion case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-mikrosatelliteninstabilitaet-1"/>
+      </reference>
+      <name value="Microsatellite instability in a tumor specimen (BRAF case)"/>
+      <description value="Microsatellite instability determined in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CapabilityStatement"/>
+      </extension>
+      <reference>
+        <reference value="CapabilityStatement/mii-cps-molgen-capabilitystatement"/>
+      </reference>
+      <name value="MII CPS MolGen CapabilityStatement"/>
+      <description value="This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Molecular Genetics Report (MolGen) module of the Medical Informatics Initiative."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-ex-molgen-empfohlene-massnahme"/>
+      </reference>
+      <name value="MII EX MolGen Empfohlene Maßnahme"/>
+      <description value="This extension refers to a proposed action that is recommended on the basis of the results of the report."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-ex-molgen-familiare-linie"/>
+      </reference>
+      <name value="MII EX MolGen Familiare Linie"/>
+      <description value="This extension states the family line between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-ex-molgen-risk-assessment-einflussfaktor"/>
+      </reference>
+      <name value="MII EX MolGen RiskAssessment Einflussfaktor"/>
+      <description value="This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-ex-molgen-verwandtschaftsgrad"/>
+      </reference>
+      <name value="MII EX MolGen Verwandtschaftsgrad"/>
+      <description value="This extension states the degree of relationship between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-ex-molgen-verwandtschaftsverhaeltnis"/>
+      </reference>
+      <name value="MII EX MolGen Verwandtschaftsverhaeltnis"/>
+      <description value="This extension states the type of relationship between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/LogicalModelMolGen"/>
+      </reference>
+      <name value="MII LM MolGen LogicalModel"/>
+      <description value="Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Parameters"/>
+      </extension>
+      <reference>
+        <reference value="Parameters/mii-param-molgen-manifest"/>
+      </reference>
+      <name value="MII MolGen Expansion Parameters Manifest"/>
+      <description value="Manifest of the expansion parameters of this guide. It pins the code system versions the value sets are expanded against, and the ImplementationGuide resource points to it."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-anforderung-genetischer-test"/>
+      </reference>
+      <name value="MII PR MolGen Anforderung genetischer Test"/>
+      <description value="The laboratory order or request that triggers the genetic test."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-diagnostische-implikation"/>
+      </reference>
+      <name value="MII PR MolGen Diagnostische Implikation"/>
+      <description value="This profile describes the association between one or more genotypes, haplotypes or variants and the evidence for or against a particular disease."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-empfohlene-folgemassnahme"/>
+      </reference>
+      <name value="MII PR MolGen Empfohlene Folgemaßnahme"/>
+      <description value="This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-familienanamnese"/>
+      </reference>
+      <name value="MII PR MolGen Familienanamnese"/>
+      <description value="This profile describes the family history of a patient in the context of genetic analyses."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-genomic-study"/>
+      </reference>
+      <name value="MII PR MolGen Genomic Study"/>
+      <description value="Genomic Study is a profile that describes the performance of an overarching molecular genetic investigation (study). The individual assays are represented as GenomicStudyAnalysis. It is derived from the GenomicStudy profile of the Genomics Reporting IG."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-genomic-study-analysis"/>
+      </reference>
+      <name value="MII PR MolGen Genomic Study Analysis"/>
+      <description value="Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-genotyp"/>
+      </reference>
+      <name value="MII PR MolGen Genotyp"/>
+      <description value="This profile describes the determination of a specific genotype on the basis of one or more variants or haplotypes."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-medikationsempfehlung"/>
+      </reference>
+      <name value="MII PR MolGen Medikationsempfehlung"/>
+      <description value="This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-mikrosatelliteninstabilitaet"/>
+      </reference>
+      <name value="MII PR MolGen Mikrosatelliteninstabilität"/>
+      <description value="Microsatellite instability (MSI) is a condition of genetic hypermutability (a predisposition to mutation) that results from impaired DNA mismatch repair (MMR). The profile is based on the Molecular Biomarker profile of Clinical Genomics Reporting STU3."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-molekulare-konsequenz"/>
+      </reference>
+      <name value="MII PR MolGen Molekulare Konsequenz"/>
+      <description value="This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-molekularer-biomarker"/>
+      </reference>
+      <name value="MII PR MolGen Molekularer Biomarker"/>
+      <description value="This profile describes molecular biomarkers, for example biomarkers that span several genes such as tumor mutational burden (TMB) or microsatellite instability (MSI). It is an abstract profile from which the concrete biomarker profiles derive."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-molekulargenetischer-befundbericht"/>
+      </reference>
+      <name value="MII PR MolGen Molekulargenetischer Befundbericht"/>
+      <description value="The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-mutationslast"/>
+      </reference>
+      <name value="MII PR MolGen Mutationslast"/>
+      <description value="This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-polygener-risiko-score"/>
+      </reference>
+      <name value="MII PR MolGen Polygener Risiko Score"/>
+      <description value="This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-therapeutische-implikation"/>
+      </reference>
+      <name value="MII PR MolGen Therapeutische Implikation"/>
+      <description value="This profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-molgen-variante"/>
+      </reference>
+      <name value="MII PR MolGen Variante"/>
+      <description value="This profile allows a complete description of the variant found, using properties from a wide range of test methods."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-diagnostic-report-genomic-study"/>
+      </reference>
+      <name value="MII SP MolGen DiagnosticReport Genomic Study"/>
+      <description value="Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-diagnostic-report-recommended-action"/>
+      </reference>
+      <name value="MII SP MolGen DiagnosticReport Recommended Action"/>
+      <description value="Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-genomic-study-analysis-device"/>
+      </reference>
+      <name value="MII SP MolGen GenomicStudyAnalysis Device"/>
+      <description value="Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-genomic-study-analysis-method"/>
+      </reference>
+      <name value="MII SP MolGen GenomicStudyAnalysis Method Type"/>
+      <description value="Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-genomic-study-analysis-regions-studied"/>
+      </reference>
+      <name value="MII SP MolGen GenomicStudyAnalysis Regions Studied"/>
+      <description value="Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-molgen-genomic-study-analysis-specimen"/>
+      </reference>
+      <name value="MII SP MolGen GenomicStudyAnalysis Specimen"/>
+      <description value="Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-molgen-familiaere-linie"/>
+      </reference>
+      <name value="MII VS MolGen Familiäre Linie"/>
+      <description value="Value set for the family line between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-molgen-family-member-snomed"/>
+      </reference>
+      <name value="MII VS MolGen Family Member SNOMED"/>
+      <description value="Value set with the SNOMED CT codes for the types of related family members."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-molgen-verwandtschaftsgrad"/>
+      </reference>
+      <name value="MII VS MolGen Verwandtschaftsgrad"/>
+      <description value="Value set for the degree of relationship between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis"/>
+      </reference>
+      <name value="MII VS MolGen Verwandtschaftsverhaeltnis"/>
+      <description value="Value set for the type of relationship between the patient and a family member."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-molekulare-konsequenz-1"/>
+      </reference>
+      <name value="Molecular consequence of the BRAF variant (BRAF case)"/>
+      <description value="Molecular consequence derived from the BRAF variant of the BRAF case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-molekulare-konsequenz-brca1"/>
+      </reference>
+      <name value="Molecular consequence of the BRCA1 variant (BRCA1 case)"/>
+      <description value="Molecular consequence derived from the BRCA1 variant of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-molekulare-konsequenz-2"/>
+      </reference>
+      <name value="Molecular consequence of the NIPBL variant (NIPBL case)"/>
+      <description value="Molecular consequence derived from the NIPBL variant of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-molekulare-konsequenz-cnv-4"/>
+      </reference>
+      <name value="Molecular consequence of the SMO copy number variant (standalone, patient 2)"/>
+      <description value="Molecular consequence derived from the SMO copy number variant. Belongs to the standalone CNV example."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-genotyp-2"/>
+      </reference>
+      <name value="NIPBL genotype (NIPBL case)"/>
+      <description value="Genotype of the NIPBL gene, derived from the NIPBL variant of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-2"/>
+      </reference>
+      <name value="NIPBL variant (NIPBL case)"/>
+      <description value="Variant in the NIPBL gene, found by whole genome sequencing in patient 2. The central finding of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/mii-exa-molgen-practitioner-ordering"/>
+      </reference>
+      <name value="Ordering physician (WES case)"/>
+      <description value="The physician who orders the whole exome sequencing of the WES case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/mii-exa-molgen-patient"/>
+      </reference>
+      <name value="Patient 1 (BRAF case)"/>
+      <description value="Patient 1 (female, born 1968), the patient of the BRAF case: a colorectal adenocarcinoma with a BRAF variant. The WES and TSO500 examples, the biomarker examples and five family history examples also refer to this patient."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/mii-exa-molgen-patient-2"/>
+      </reference>
+      <name value="Patient 2 (NIPBL case)"/>
+      <description value="Patient 2 (female, born 2021), the patient of the NIPBL case: molecular genetic diagnosis of a Cornelia de Lange syndrome. The SMO copy number variant examples also refer to this patient."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/mii-exa-molgen-patient-brca1"/>
+      </reference>
+      <name value="Patient 3 (BRCA1 case)"/>
+      <description value="Patient 3 (female, born 1973), the patient of the BRCA1 case: genetic testing because of a family history of breast and ovarian cancer."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/mii-exa-molgen-patient-srcc"/>
+      </reference>
+      <name value="Patient 4 (SRCC case)"/>
+      <description value="Patient 4 (male, born 1986), the patient of the SRCC case: a signet ring cell carcinoma of the stomach with a CTNNA1 variant."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/mii-exa-molgen-patient-fgfr2-fusion"/>
+      </reference>
+      <name value="Patient 5 (FGFR2 fusion case)"/>
+      <description value="Patient 5 (female, born 1964), the patient of the FGFR2 fusion case: an intrahepatic bile duct carcinoma with an FGFR2 fusion."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-phenotypic-feature-1"/>
+      </reference>
+      <name value="Phenotypic feature: long eyelashes (NIPBL case)"/>
+      <description value="Clinical observation of patient 2 coded with the Human Phenotype Ontology: long eyelashes (HP:0000527), present. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-phenotypic-feature-3"/>
+      </reference>
+      <name value="Phenotypic feature: microcephaly (NIPBL case)"/>
+      <description value="Clinical observation of patient 2 coded with the Human Phenotype Ontology: microcephaly (HP:0000252), present. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-phenotypic-feature-4"/>
+      </reference>
+      <name value="Phenotypic feature: muscular dystrophy (NIPBL case)"/>
+      <description value="Clinical observation of patient 2 coded with the Human Phenotype Ontology: muscular dystrophy (HP:0003560), present. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-phenotypic-feature-2"/>
+      </reference>
+      <name value="Phenotypic feature: small for gestational age (NIPBL case)"/>
+      <description value="Clinical observation of patient 2 coded with the Human Phenotype Ontology: small for gestational age (HP:0001518), present. Part of the clinical transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="RiskAssessment"/>
+      </extension>
+      <reference>
+        <reference value="RiskAssessment/mii-exa-molgen-prs-brca1"/>
+      </reference>
+      <name value="Polygenic risk score with a BRCA1 variant (BRCA1 case)"/>
+      <description value="Polygenic risk score of patient 3, calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/mii-exa-molgen-folgemassnahme-1"/>
+      </reference>
+      <name value="Recommended follow-up for the BRAF variant (BRAF case)"/>
+      <description value="Follow-up action recommended on the basis of the BRAF variant. Report 1 of the BRAF case references it as a recommended action."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/mii-exa-molgen-folgemassnahme-brca1"/>
+      </reference>
+      <name value="Recommended follow-up for the BRCA1 variant (BRCA1 case)"/>
+      <description value="Follow-up action recommended on the basis of the BRCA1 variant. Part of the transaction bundle of the BRCA1 case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-1"/>
+      </reference>
+      <name value="Report 1: BRAF-mutated colorectal adenocarcinoma (BRAF case)"/>
+      <description value="Molecular genetic report on a BRAF-mutated colorectal adenocarcinoma. The central resource of the BRAF case: it references the request, the specimen, the variant, the genotype, the implications and the recommended actions."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-2"/>
+      </reference>
+      <name value="Report 2: Cornelia de Lange syndrome, autosomal dominant (NIPBL case)"/>
+      <description value="Molecular genetic report with the diagnosis of a Cornelia de Lange syndrome with autosomal dominant inheritance. The central resource of the NIPBL case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3"/>
+      </reference>
+      <name value="Report 3: tumor board report (BRAF case)"/>
+      <description value="Molecular genetic report of the BRAF case for a molecular tumor board. It reuses the request, the specimen, the variant, the genotype, the implications and the recommended actions of the case and adds tumor mutational burden as a biomarker result and the family history of the mother as supporting information."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-trurisk-panel"/>
+      </reference>
+      <name value="Report: BRCA1 variant with a family history of breast and ovarian cancer (BRCA1 case)"/>
+      <description value="Molecular genetic report on a BRCA1 variant in a patient with a family history of breast and ovarian cancer. The central resource of the BRCA1 case; it also references the recommended follow-up and the polygenic risk score."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-fgfr2-fusion"/>
+      </reference>
+      <name value="Report: FGFR2 fusion in intrahepatic bile duct carcinoma (FGFR2 fusion case)"/>
+      <description value="Molecular genetic report on the detection of an FGFR2 fusion, with the recommendation of an FGFR inhibitor therapy. The central resource of the FGFR2 fusion case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-srcc"/>
+      </reference>
+      <name value="Report: pathogenic CTNNA1 variant in gastric signet ring cell carcinoma (SRCC case)"/>
+      <description value="Molecular genetic report on the detection of a pathogenic variant in the CTNNA1 gene. The central resource of the SRCC case; it is based on two blood specimens."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/mii-exa-molgen-befundbericht-comprehensive-wes"/>
+      </reference>
+      <name value="Report: whole exome sequencing with full technical documentation (WES case)"/>
+      <description value="Molecular genetic report of the WES case with detailed technical information. The central resource of the WES case."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-1"/>
+      </reference>
+      <name value="Request for BRAF testing (BRAF case)"/>
+      <description value="Request for genetic testing for a variant in the BRAF gene by NGS. The request that report 1 of the BRAF case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-2"/>
+      </reference>
+      <name value="Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)"/>
+      <description value="Request for genetic testing for a pathogenic variant in the NIPBL gene. The request that report 2 of the NIPBL case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-srcc"/>
+      </reference>
+      <name value="Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case)"/>
+      <description value="Request for a molecular genetic examination of the relevant genes because of a diffuse signet ring cell carcinoma of the stomach and a mother who died of breast cancer. The request that the report of the SRCC case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-trurisk-panel"/>
+      </reference>
+      <name value="Request for testing for hereditary breast and ovarian cancer (BRCA1 case)"/>
+      <description value="Request for genetic testing because of a family history of breast and ovarian cancer. The request that the report of the BRCA1 case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-fgfr2-fusion"/>
+      </reference>
+      <name value="Request for therapy-relevant alterations in intrahepatic bile duct carcinoma (FGFR2 fusion case)"/>
+      <description value="Request for testing for therapy-relevant genetic alterations in an intrahepatic bile duct carcinoma. The request that the report of the FGFR2 fusion case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-molgen-anforderung-wes"/>
+      </reference>
+      <name value="Request for whole exome sequencing (WES case)"/>
+      <description value="Request for whole exome sequencing because of an unexplained developmental delay with dysmorphic features. The request that the report of the WES case answers."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/mii-exa-molgen-practitioner-physician"/>
+      </reference>
+      <name value="Requesting physician (shared by five cases)"/>
+      <description value="Dr. Linda Rubens, the treating physician who requests the genetic tests. Part of the transaction bundles of the BRAF, NIPBL, BRCA1, SRCC and FGFR2 fusion cases."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-variante-cnv-4"/>
+      </reference>
+      <name value="SMO copy number variant (standalone, patient 2)"/>
+      <description value="Copy number variant in the SMO gene. A standalone example of how a CNV is recorded; it refers to patient 2 and belongs to no report or bundle."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-molgen-bundle-befund-2-nipbl-condition-lab"/>
+      </reference>
+      <name value="Suspected diagnosis Cornelia de Lange syndrome (NIPBL case, laboratory view)"/>
+      <description value="Diagnosis of patient 2 in the laboratory view: ICD-10-GM Q87.1 with the diagnostic certainty suspected (V), and OMIM 122470. Referenced by report 2 and part of the laboratory transaction bundle of the NIPBL case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-therapeutische-implikation-1"/>
+      </reference>
+      <name value="Therapeutic implication of the BRAF variant (BRAF case)"/>
+      <description value="Therapeutic implication derived from the BRAF variant of the BRAF case. A result of report 1 and the reason for the medication recommendation."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-therapeutische-implikation-fgfr2-fusion"/>
+      </reference>
+      <name value="Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)"/>
+      <description value="Therapeutic implication derived from the FGFR2-DBP fusion. A result of the report of the FGFR2 fusion case and the reason for the medication recommendation."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-befund-bundle-1-braf"/>
+      </reference>
+      <name value="Transaction bundle of the BRAF case"/>
+      <description value="Transaction bundle that submits the BRAF case in one request: report 1 with its request, patient 1, the colon tissue specimen, the BRAF variant, the genotype, the diagnostic and therapeutic implication, both recommended actions, the family history of the mother, tumor mutational burden, microsatellite instability, the sequencer and both practitioners."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-molgen-bundle-fam-his-breast-ovar-can"/>
+      </reference>
+      <name value="Transaction bundle of the BRCA1 case"/>
+      <description value="Transaction bundle that submits the BRCA1 case in one request: the report with its request, patient 3, the breast tissue specimen, the BRCA1 variant, the diagnostic implication, the recommended follow-up, the polygenic risk score, the sequencer and both practitioners."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-befund-bundle-befund-fgfr2-fusion"/>
+      </reference>
+      <name value="Transaction bundle of the FGFR2 fusion case"/>
+      <description value="Transaction bundle that submits the FGFR2 fusion case in one request: the report with its request, patient 5, the FGFR2-DBP fusion, the diagnostic and therapeutic implication, the medication recommendation and both practitioners."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-befund-bundle-befund-2-nipbl-clinical"/>
+      </reference>
+      <name value="Transaction bundle of the NIPBL case, clinical view"/>
+      <description value="Transaction bundle that submits the NIPBL case as the clinic holds it: the content of the laboratory view with the confirmed diagnosis instead of the suspected one, plus the four phenotypic features and the sequencer."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-molgen-bundle-befund-2-nipbl"/>
+      </reference>
+      <name value="Transaction bundle of the NIPBL case, laboratory view"/>
+      <description value="Transaction bundle that submits the NIPBL case as the laboratory holds it: report 2 with its request, patient 2, the blood specimen, the NIPBL variant, the diagnostic implication, the suspected diagnosis, four billing items and both practitioners."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-befund-bundle-befund-srcc"/>
+      </reference>
+      <name value="Transaction bundle of the SRCC case"/>
+      <description value="Transaction bundle that submits the SRCC case in one request: the report with its request, patient 4, both blood specimens, the CTNNA1 variant, the diagnostic implication, the sequencer and both practitioners."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/mii-exa-molgen-bundle-comprehensive-wes"/>
+      </reference>
+      <name value="Transaction bundle of the WES case"/>
+      <description value="Transaction bundle for a complete whole exome sequencing analysis with detailed information on devices, kits, metrics and bioinformatics: the report of the WES case with all resources it depends on."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DeviceDefinition"/>
+      </extension>
+      <reference>
+        <reference value="DeviceDefinition/mii-exa-molgen-devicedef-tso500"/>
+      </reference>
+      <name value="TruSight Oncology 500 v2 panel, catalog entry (TSO500 case)"/>
+      <description value="Catalog entry of the TSO500 v2 capture panel as a DeviceDefinition: 523 genes for SNVs and indels, 59 genes for CNVs, 23 genes for DNA rearrangements and 55 genes for RNA fusions and splice variants. The kit lot of the TSO500 case points to it."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-molgen-device-tso500-lot"/>
+      </reference>
+      <name value="TSO500 v2 kit lot 20240518 (TSO500 case)"/>
+      <description value="The concrete kit lot of the TSO500 v2 panel used in the laboratory. It points to the catalog entry in the DeviceDefinition and is the device of the library preparation of the TSO500 case."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-molgen-mutationslast-1"/>
+      </reference>
+      <name value="Tumor mutational burden in a tumor specimen (BRAF case)"/>
+      <description value="Tumor mutational burden measured in the tumor specimen of patient 1. Part of the transaction bundle of the BRAF case and a biomarker result of report 3."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="Home"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="guidance.html"/>
+        <title value="Guidance"/>
+        <generation value="markdown"/>
+        <page>
+          <nameUrl value="implementer-guidance.html"/>
+          <title value="Guidance for Implementers"/>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="uml-diagrams.html"/>
+          <title value="UML Diagrams"/>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="stu2-to-stu3.html"/>
+          <title value="Migration STU2 to STU3"/>
+          <generation value="markdown"/>
+        </page>
+      </page>
+      <page>
+        <nameUrl value="security-and-privacy.html"/>
+        <title value="Security and Privacy"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="profiles.html"/>
+        <title value="Profiles"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="extensions.html"/>
+        <title value="Extensions"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="capability-statements.html"/>
+        <title value="Capability Statements"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="search-parameters.html"/>
+        <title value="Search Parameters"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="logical-models.html"/>
+        <title value="Logical Models"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="value-sets.html"/>
+        <title value="Value Sets"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="code-systems.html"/>
+        <title value="Code Systems"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="examples.html"/>
+        <title value="Examples"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="downloads.html"/>
+        <title value="Downloads"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="changes.html"/>
+        <title value="Changelog"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="metadata.html"/>
+        <title value="Metadata Overview"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="version-history.html"/>
+        <title value="Versioning"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="ImplementationGuide-mii-ig-molgen.html"/>
+        <title value="MII ImplementationGuide Resource"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="translationinfo.html"/>
+        <title value="Translation Information"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/predefined-resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/intro-notes"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/assets"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>
