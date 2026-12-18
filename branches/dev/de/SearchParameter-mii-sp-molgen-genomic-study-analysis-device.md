@@ -175,6 +175,7 @@
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the device they were run on.",
   "code" : "device",
   "base" : ["Procedure"],
   "type" : "reference",

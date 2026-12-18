@@ -511,6 +511,25 @@ Policy for v2027. Base 2027.0.0 pins the same edition in its value sets.</p>
 publishable profiles of <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 3.0.0-ballot require it; under 2.0.0 it was
 optional.</p>
 
+<h5 id="artifact-metadata-as-in-the-base-module">Artifact metadata as in the Base module</h5>
+
+<p>The artifacts carry the same metadata as those of <code class="language-plaintext highlighter-rouge">kerndatensatz.base</code> 2027.0.0, measured
+against that package:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">jurisdiction</code> (Germany) and a <code class="language-plaintext highlighter-rouge">purpose</code> on every profile, extension, value set and
+search parameter, on the logical model and the CapabilityStatement.</li>
+  <li>The SNOMED CT copyright statement on the four value sets, which draw from SNOMED CT only.</li>
+  <li><code class="language-plaintext highlighter-rouge">publisher</code> and <code class="language-plaintext highlighter-rouge">contact</code> on the logical model.</li>
+  <li>License, package source, version algorithm and effective period on the
+CapabilityStatement.</li>
+  <li>The ImplementationGuide resource cites the module's main publication
+(<a href="https://doi.org/10.1093/jamia/ocad061">doi:10.1093/jamia/ocad061</a>) as a related artifact.</li>
+</ul>
+
+<p>The CRMI profiles claimed are unchanged; they are those of <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code>
+3.0.0-ballot, the version Meta and Base 2027.0.0 depend on. A released 3.0.0 does not exist yet.</p>
+
 <h5 id="specimen-the-core-profile-now-comes-from-the-base-package">Specimen: the core profile now comes from the Base package</h5>
 
 <p>This module uses exactly one artifact of the Biobank module: the core Specimen profile
@@ -1570,7 +1589,7 @@ slice to CodeableConcept).</li>
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 11:35:00 +0000">
+  <span title="2026-12-18 11:46:00 +0000">
     2026-12-18
   </span>
 

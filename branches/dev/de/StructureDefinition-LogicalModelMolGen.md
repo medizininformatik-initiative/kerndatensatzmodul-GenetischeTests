@@ -234,6 +234,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Define the information model for molecular genetic reports independently of a concrete FHIR resource representation.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "FHIR",

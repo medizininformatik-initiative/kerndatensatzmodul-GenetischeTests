@@ -132,6 +132,9 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
       "ImplementationGuide"
     ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact": [
+      "ImplementationGuide"
+    ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
       "CapabilityStatement",
       "ImplementationGuide",
@@ -154,6 +157,7 @@
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "SearchParameter",
       "StructureDefinition",
@@ -218,6 +222,7 @@
       "Observation"
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
+      "CapabilityStatement.meta",
       "ImplementationGuide",
       "SearchParameter.meta",
       "StructureDefinition.meta",
@@ -231,6 +236,7 @@
       "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -291,6 +297,7 @@
       "StructureDefinition.snapshot.element.type.profile"
     ],
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
+      "CapabilityStatement.meta",
       "SearchParameter.meta",
       "StructureDefinition.meta",
       "ValueSet.meta"

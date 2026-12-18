@@ -246,6 +246,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

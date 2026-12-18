@@ -175,6 +175,7 @@
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the specimen they were performed on.",
   "code" : "specimen",
   "base" : ["Procedure"],
   "type" : "reference",

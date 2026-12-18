@@ -474,6 +474,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact",
+    "valueRelatedArtifact" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/cqf-publicationDate",
+        "valueDate" : "2023-05-19"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/cqf-publicationStatus",
+        "valueCode" : "active"
+      }],
+      "type" : "citation",
+      "citation" : "Stellmach, C., Sass, J., Auber, B. et al. Creation of a structured molecular genomics report for Germany as a local adaption of HL7's Genomic Reporting Implementation Guide. J Am Med Inform Assoc 30(6), 1179–1189 (2023). https://doi.org/10.1093/jamia/ocad061",
+      "url" : "https://doi.org/10.1093/jamia/ocad061"
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters",
     "valueReference" : {
       "reference" : "Parameters/mii-param-molgen-manifest"

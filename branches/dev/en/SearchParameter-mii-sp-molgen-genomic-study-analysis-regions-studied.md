@@ -175,6 +175,7 @@
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the gene or genomic region they examined.",
   "code" : "regions-studied",
   "base" : ["Procedure"],
   "type" : "token",

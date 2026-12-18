@@ -245,6 +245,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the exchange of the molecular consequence of a genetic variant in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

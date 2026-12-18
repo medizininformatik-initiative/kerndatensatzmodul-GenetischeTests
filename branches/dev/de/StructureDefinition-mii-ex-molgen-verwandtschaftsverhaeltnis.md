@@ -239,6 +239,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent the type of relationship between the patient and a family member in a family history.",
   "fhirVersion" : "4.0.1",
   "kind" : "complex-type",
   "abstract" : false,

@@ -250,6 +250,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-fam
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR FamilyMemberHistory resource for the exchange of family history data in the context of genetic analyses in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

@@ -210,6 +210,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-fam
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent the family line between the patient and a family member in a family history.",
   "fhirVersion" : "4.0.1",
   "kind" : "complex-type",
   "abstract" : false,

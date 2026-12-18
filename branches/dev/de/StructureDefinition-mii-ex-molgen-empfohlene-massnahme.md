@@ -230,6 +230,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent the reference from a molecular genetic report to an action that is recommended on the basis of its results.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

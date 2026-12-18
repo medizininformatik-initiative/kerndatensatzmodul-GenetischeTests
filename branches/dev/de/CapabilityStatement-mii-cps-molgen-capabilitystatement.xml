@@ -3,6 +3,20 @@
 <CapabilityStatement xmlns="http://hl7.org/fhir">
   <id value="mii-cps-molgen-capabilitystatement"/>
   <meta>
+    <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+      <valueCode value="CC-BY-4.0"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2027.0.0"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"/>
+      </extension>
+    </extension>
     <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement"/>
     <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement"/>
   </meta>
@@ -89,6 +103,18 @@
       </telecom>
     </valueContactDetail>
   </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
+    <valuePeriod>
+      <start value="2027"/>
+    </valuePeriod>
+  </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/CapabilityStatement/metadata"/>
   <version value="2027.0.0"/>
   <name value="MII_CPS_MolGen_CapabilityStatement"/>
@@ -116,6 +142,7 @@
       <display value="Germany"/>
     </coding>
   </jurisdiction>
+  <purpose value="Define the minimum capabilities a system must support to implement and claim conformance to the MII Molecular Genetics Report module."/>
   <kind value="requirements"/>
   <fhirVersion value="4.0.1"/>
   <format value="xml"/>

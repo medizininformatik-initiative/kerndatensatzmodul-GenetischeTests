@@ -207,6 +207,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource as the common base of the molecular biomarker profiles in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

@@ -210,6 +210,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-ris
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent further decisive factors that influence the risk calculation of a risk assessment prediction.",
   "fhirVersion" : "4.0.1",
   "kind" : "complex-type",
   "abstract" : false,

@@ -209,6 +209,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-molgen-emp
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent the reference from a molecular genetic report to an action that is recommended on the basis of its results.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

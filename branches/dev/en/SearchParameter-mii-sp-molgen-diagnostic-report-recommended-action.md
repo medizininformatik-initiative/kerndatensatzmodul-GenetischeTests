@@ -175,6 +175,7 @@
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for molecular genetic reports by the follow-up action they recommend.",
   "code" : "recommended-action",
   "base" : ["DiagnosticReport"],
   "type" : "reference",
