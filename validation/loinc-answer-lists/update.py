@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Regenerate the expanded LOINC answer-list ValueSets in this folder.
 
-Each file is the implicit LOINC ValueSet http://loinc.org/vs/<LL code>: the
-definition (a LIST filter on LOINC) together with its expansion, as returned
-by a terminology server that implements the filter. The expansion records the
+Each file is the LOINC ValueSet http://loinc.org/vs/<LL code> with the codes
+of its expansion, as returned by a terminology server that implements the
+LIST filter the list is defined by. compose enumerates those codes, the
+filter is recorded as rules text, and the expansion is kept as returned. The expansion records the
 LOINC version it was made against (expansion.parameter used-codesystem).
 
 Usage:  python3 validation/loinc-answer-lists/update.py [LOINC version]
@@ -82,14 +83,21 @@ def main():
             "date": e["timestamp"][:10],
             "publisher": "Regenstrief Institute, Inc.",
             "description": (
-                f"LOINC answer list {ll} ({title}). The value set is defined by the LIST filter on LOINC; "
-                f"the expansion in this resource was produced by evaluating that filter against LOINC {version} "
+                f"LOINC answer list {ll} ({title}). LOINC defines the list by the filter LIST = {ll}; "
+                f"the codes in this resource were produced by evaluating that filter against LOINC {version} "
                 f"on {e['timestamp'][:10]} ({TX}). It is supplied to the validator only and is not part of the "
                 "package of this module."
             ),
             "copyright": COPYRIGHT,
+            # The definition LOINC gives the list is the filter LIST = <LL code>. A
+            # validator hands a compose with a filter to the terminology server,
+            # which is where the evaluation fails, supplied expansion or not
+            # (measured, PR #110). The compose therefore enumerates the codes of
+            # the expansion; the filter it stands for is recorded as rules text.
+            "extension": [{"url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+                           "valueMarkdown": f"All codes of LOINC with the filter LIST = {ll}, evaluated against LOINC {version}."}],
             "compose": {"include": [{"system": "http://loinc.org", "version": version,
-                                     "filter": [{"property": "LIST", "op": "=", "value": ll}]}]},
+                                     "concept": [{"code": c["code"], "display": c["display"]} for c in e["contains"]]}]},
             "expansion": {
                 "identifier": e["identifier"],
                 "timestamp": e["timestamp"],

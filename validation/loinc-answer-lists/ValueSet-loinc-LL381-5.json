@@ -9,26 +9,47 @@
   "experimental": false,
   "date": "2026-12-18",
   "publisher": "Regenstrief Institute, Inc.",
-  "description": "LOINC answer list LL381-5 (MG_5_Genetic variant allelic state). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "description": "LOINC answer list LL381-5 (MG_5_Genetic variant allelic state). LOINC defines the list by the filter LIST = LL381-5; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
   "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL381-5, evaluated against LOINC 2.83."
+    }
+  ],
   "compose": {
     "include": [
       {
         "system": "http://loinc.org",
         "version": "2.83",
-        "filter": [
+        "concept": [
           {
-            "property": "LIST",
-            "op": "=",
-            "value": "LL381-5"
+            "code": "LA6703-8",
+            "display": "Heteroplasmic"
+          },
+          {
+            "code": "LA6704-6",
+            "display": "Homoplasmic"
+          },
+          {
+            "code": "LA6705-3",
+            "display": "Homozygous"
+          },
+          {
+            "code": "LA6706-1",
+            "display": "Heterozygous"
+          },
+          {
+            "code": "LA6707-9",
+            "display": "Hemizygous"
           }
         ]
       }
     ]
   },
   "expansion": {
-    "identifier": "urn:uuid:20622f78-e0bd-4d02-b727-1c5bc41de310",
-    "timestamp": "2026-12-18T11:51:58.791Z",
+    "identifier": "urn:uuid:567cb5f5-f9dc-4349-94b4-6e331d5b5b41",
+    "timestamp": "2026-12-18T12:00:06.998Z",
     "total": 5,
     "parameter": [
       {

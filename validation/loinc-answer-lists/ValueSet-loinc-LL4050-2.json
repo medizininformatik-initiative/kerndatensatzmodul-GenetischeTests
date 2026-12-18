@@ -9,26 +9,43 @@
   "experimental": false,
   "date": "2026-12-18",
   "publisher": "Regenstrief Institute, Inc.",
-  "description": "LOINC answer list LL4050-2 (Basis for allelic phase). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "description": "LOINC answer list LL4050-2 (Basis for allelic phase). LOINC defines the list by the filter LIST = LL4050-2; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
   "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL4050-2, evaluated against LOINC 2.83."
+    }
+  ],
   "compose": {
     "include": [
       {
         "system": "http://loinc.org",
         "version": "2.83",
-        "filter": [
+        "concept": [
           {
-            "property": "LIST",
-            "op": "=",
-            "value": "LL4050-2"
+            "code": "LA26426-9",
+            "display": "Directly measured"
+          },
+          {
+            "code": "LA26427-7",
+            "display": "Family DNA"
+          },
+          {
+            "code": "LA26428-5",
+            "display": "Family history"
+          },
+          {
+            "code": "LA26429-3",
+            "display": "Inferred from population data"
           }
         ]
       }
     ]
   },
   "expansion": {
-    "identifier": "urn:uuid:927c7189-3c62-4e96-84f7-0e9e1da99035",
-    "timestamp": "2026-12-18T11:52:00.985Z",
+    "identifier": "urn:uuid:d5ef9c78-7395-4baa-a65e-1c6465b052e0",
+    "timestamp": "2026-12-18T12:00:09.549Z",
     "total": 4,
     "parameter": [
       {

@@ -9,26 +9,39 @@
   "experimental": false,
   "date": "2026-12-18",
   "publisher": "Regenstrief Institute, Inc.",
-  "description": "LOINC answer list LL1037-2 (Genetic recommendation). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "description": "LOINC answer list LL1037-2 (Genetic recommendation). LOINC defines the list by the filter LIST = LL1037-2; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
   "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL1037-2, evaluated against LOINC 2.83."
+    }
+  ],
   "compose": {
     "include": [
       {
         "system": "http://loinc.org",
         "version": "2.83",
-        "filter": [
+        "concept": [
           {
-            "property": "LIST",
-            "op": "=",
-            "value": "LL1037-2"
+            "code": "LA14020-4",
+            "display": "Genetic counseling recommended"
+          },
+          {
+            "code": "LA14021-2",
+            "display": "Confirmatory testing recommended"
+          },
+          {
+            "code": "LA14022-0",
+            "display": "Additional testing recommended"
           }
         ]
       }
     ]
   },
   "expansion": {
-    "identifier": "urn:uuid:aa3457ac-d693-4f41-a1a0-f56bb67ee72d",
-    "timestamp": "2026-12-18T11:51:56.079Z",
+    "identifier": "urn:uuid:8f886d33-2ab9-4238-8604-f569833e8bc9",
+    "timestamp": "2026-12-18T12:00:04.281Z",
     "total": 3,
     "parameter": [
       {

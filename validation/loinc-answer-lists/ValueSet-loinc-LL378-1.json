@@ -9,26 +9,59 @@
   "experimental": false,
   "date": "2026-12-18",
   "publisher": "Regenstrief Institute, Inc.",
-  "description": "LOINC answer list LL378-1 (MG_2_Genetic variant source). The value set is defined by the LIST filter on LOINC; the expansion in this resource was produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "description": "LOINC answer list LL378-1 (MG_2_Genetic variant source). LOINC defines the list by the filter LIST = LL378-1; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
   "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL378-1, evaluated against LOINC 2.83."
+    }
+  ],
   "compose": {
     "include": [
       {
         "system": "http://loinc.org",
         "version": "2.83",
-        "filter": [
+        "concept": [
           {
-            "property": "LIST",
-            "op": "=",
-            "value": "LL378-1"
+            "code": "LA6683-2",
+            "display": "Germline"
+          },
+          {
+            "code": "LA6684-0",
+            "display": "Somatic"
+          },
+          {
+            "code": "LA10429-1",
+            "display": "Fetal"
+          },
+          {
+            "code": "LA18194-3",
+            "display": "Likely germline"
+          },
+          {
+            "code": "LA18195-0",
+            "display": "Likely somatic"
+          },
+          {
+            "code": "LA18196-8",
+            "display": "Likely fetal"
+          },
+          {
+            "code": "LA18197-6",
+            "display": "Unknown genomic origin"
+          },
+          {
+            "code": "LA26807-0",
+            "display": "De novo"
           }
         ]
       }
     ]
   },
   "expansion": {
-    "identifier": "urn:uuid:5aa261cd-8941-4b24-bfa5-c7dbadc07ce0",
-    "timestamp": "2026-12-18T11:51:58.247Z",
+    "identifier": "urn:uuid:fcfc1916-d567-4565-b3db-6487768dc786",
+    "timestamp": "2026-12-18T12:00:06.455Z",
     "total": 8,
     "parameter": [
       {
