@@ -1,0 +1,74 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL5323-2",
+  "url": "http://loinc.org/vs/LL5323-2",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL5323_2",
+  "title": "LOINC Answer List LL5323-2: Genomic coordinate system",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL5323-2 (Genomic coordinate system). LOINC defines the list by the filter LIST = LL5323-2; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL5323-2, evaluated against LOINC 2.83."
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "concept": [
+          {
+            "code": "LA30100-4",
+            "display": "0-based interval counting"
+          },
+          {
+            "code": "LA30101-2",
+            "display": "0-based character counting"
+          },
+          {
+            "code": "LA30102-0",
+            "display": "1-based character counting"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:dd090339-80be-413c-95b6-29d283575496",
+    "timestamp": "2026-12-18T12:00:10.094Z",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA30100-4",
+        "display": "0-based interval counting"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA30101-2",
+        "display": "0-based character counting"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA30102-0",
+        "display": "1-based character counting"
+      }
+    ]
+  }
+}

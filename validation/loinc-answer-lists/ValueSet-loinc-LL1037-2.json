@@ -1,0 +1,74 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL1037-2",
+  "url": "http://loinc.org/vs/LL1037-2",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL1037_2",
+  "title": "LOINC Answer List LL1037-2: Genetic recommendation",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL1037-2 (Genetic recommendation). LOINC defines the list by the filter LIST = LL1037-2; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL1037-2, evaluated against LOINC 2.83."
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "concept": [
+          {
+            "code": "LA14020-4",
+            "display": "Genetic counseling recommended"
+          },
+          {
+            "code": "LA14021-2",
+            "display": "Confirmatory testing recommended"
+          },
+          {
+            "code": "LA14022-0",
+            "display": "Additional testing recommended"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:8f886d33-2ab9-4238-8604-f569833e8bc9",
+    "timestamp": "2026-12-18T12:00:04.281Z",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA14020-4",
+        "display": "Genetic counseling recommended"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14021-2",
+        "display": "Confirmatory testing recommended"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA14022-0",
+        "display": "Additional testing recommended"
+      }
+    ]
+  }
+}

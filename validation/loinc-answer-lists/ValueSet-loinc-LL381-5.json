@@ -1,0 +1,92 @@
+{
+  "resourceType": "ValueSet",
+  "id": "loinc-LL381-5",
+  "url": "http://loinc.org/vs/LL381-5",
+  "version": "2.83",
+  "name": "LOINCAnswerListLL381_5",
+  "title": "LOINC Answer List LL381-5: MG_5_Genetic variant allelic state",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "Regenstrief Institute, Inc.",
+  "description": "LOINC answer list LL381-5 (MG_5_Genetic variant allelic state). LOINC defines the list by the filter LIST = LL381-5; the codes in this resource were produced by evaluating that filter against LOINC 2.83 on 2026-12-18 (https://tx.fhir.org/r4). It is supplied to the validator only and is not part of the package of this module.",
+  "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-rules-text",
+      "valueMarkdown": "All codes of LOINC with the filter LIST = LL381-5, evaluated against LOINC 2.83."
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "concept": [
+          {
+            "code": "LA6703-8",
+            "display": "Heteroplasmic"
+          },
+          {
+            "code": "LA6704-6",
+            "display": "Homoplasmic"
+          },
+          {
+            "code": "LA6705-3",
+            "display": "Homozygous"
+          },
+          {
+            "code": "LA6706-1",
+            "display": "Heterozygous"
+          },
+          {
+            "code": "LA6707-9",
+            "display": "Hemizygous"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:567cb5f5-f9dc-4349-94b4-6e331d5b5b41",
+    "timestamp": "2026-12-18T12:00:06.998Z",
+    "total": 5,
+    "parameter": [
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://loinc.org|2.83"
+      },
+      {
+        "name": "system-version",
+        "valueUri": "http://loinc.org|2.83"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA6703-8",
+        "display": "Heteroplasmic"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA6704-6",
+        "display": "Homoplasmic"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA6705-3",
+        "display": "Homozygous"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA6706-1",
+        "display": "Heterozygous"
+      },
+      {
+        "system": "http://loinc.org",
+        "code": "LA6707-9",
+        "display": "Hemizygous"
+      }
+    ]
+  }
+}
