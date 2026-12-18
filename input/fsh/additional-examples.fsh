@@ -656,7 +656,7 @@ Description: "Diagnostic implication derived from the CTNNA1 variant of the SRCC
 * component[conclusion-string].valueString = "Diese Variante wird nach den ACMG/AMP-Kriterien zusammenfasssend als pathogen bewertet entsprechend IARC Class 5."
 * component[clinical-significance].valueCodeableConcept = $LNC#LA6668-3 "Pathogenic"
 //* component[functional-effect].valueCodeableConcept = $SO#SO:0002054 "loss_of_function_variant"
-* component[predicted-phenotype].valueCodeableConcept.coding[0] = $SCT#716859000 "Hereditary diffuse carcinoma of stomach (disorder)"
+* component[predicted-phenotype].valueCodeableConcept.coding[0] = $SCT#716859000 "Hereditary diffuse carcinoma of stomach"
 /*
 Instance: mii-exa-molgen-untersuchte-region-srcc-apc
 InstanceOf: mii-pr-molgen-untersuchte-region
