@@ -214,6 +214,9 @@ GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match
 * The tumor board report `mii-exa-molgen-befundbericht-tumorboard-3` carries the results
   of the BRAF case, but its conclusion named an FGFR2 fusion; the conclusion now states
   the BRAF variant.
+* The diagnostic implication `mii-exa-molgen-diagnostische-implikation-srcc-ctnna1` carried
+  the SNOMED CT code 716859000 with its fully specified name as display; it now carries
+  the preferred term "Hereditary diffuse carcinoma of stomach".
 
 **Measured.** A build before and a build after this change differ as follows across the
 140 generated resources: 37 are byte-identical, 100 differ only in the version string
