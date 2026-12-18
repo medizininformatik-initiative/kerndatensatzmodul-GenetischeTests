@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 This profile describes the determination of a particular genotype on the basis of one or more variants or haplotypes.
 
@@ -17,7 +17,7 @@ The profile is derived from the profile [Genotype](http://hl7.org/fhir/uv/genomi
 
 ---
 
-#### Profile
+### Profile
 
 ---
 | FHIR element | Logical data set |

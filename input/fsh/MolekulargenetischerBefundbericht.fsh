@@ -281,8 +281,8 @@ Description: "Molecular genetic report with the diagnosis of a Cornelia de Lange
 Instance: mii-exa-molgen-befundbericht-tumorboard-3
 InstanceOf: mii-pr-molgen-molekulargenetischer-befundbericht
 Usage: #example
-Title: "Report 3: tumor board report (resources of the BRAF case)"
-Description: "Molecular genetic report for a molecular tumor board. It reuses the request, the specimen, the variant, the implications and the recommended actions of the BRAF case and adds the family history of the mother as supporting information; its conclusion text names an FGFR2 fusion."
+Title: "Report 3: tumor board report (BRAF case)"
+Description: "Molecular genetic report of the BRAF case for a molecular tumor board. It reuses the request, the specimen, the variant, the genotype, the implications and the recommended actions of the case and adds tumor mutational burden as a biomarker result and the family history of the mother as supporting information."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"
 * extension[genomic-study].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference"
@@ -304,7 +304,7 @@ Description: "Molecular genetic report for a molecular tumor board. It reuses th
 // result[region-studied] removed - use genomic-study extension instead
 * result[genotype] = Reference(mii-exa-molgen-genotyp-1)
 * result[biomarker] = Reference(mii-exa-molgen-mutationslast-1)
-* conclusion = "Nachweis der bekannten treibenden FGFR2-Fusion"
+* conclusion = "Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)"
 
 // 04 docx
 Instance: mii-exa-molgen-befundbericht-trurisk-panel

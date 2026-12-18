@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 Observation profile that states a relationship between one or more genotypes/haplotypes/variants and evidence for or against a particular disease, condition or tumour diagnosis.
 
@@ -15,7 +15,7 @@ The profile is derived from the profile [Diagnostic Implication](http://hl7.org/
 
 ---
 
-#### Profile
+### Profile
 
 ---
 

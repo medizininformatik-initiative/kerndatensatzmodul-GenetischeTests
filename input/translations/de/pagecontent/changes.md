@@ -207,6 +207,11 @@ STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz
   waren es einfache `Specimen`-Ressourcen) und tragen einen `status`. Ihre Probenarten
   wurden korrigiert: Die EDTA-Blutprobe war als Plasma kodiert, die DNA-Library als
   Speichel.
+* Der polygene Risiko-Score `mii-exa-molgen-prs-brca1` nannte als Subjekt die Patientin
+  des NIPBL-Falls; er nennt jetzt die Patientin des BRCA1-Falls, zu dem er gehört.
+* Der Tumorboard-Befund `mii-exa-molgen-befundbericht-tumorboard-3` enthält die
+  Ergebnisse des BRAF-Falls, seine Conclusion nannte aber eine FGFR2-Fusion; sie nennt
+  jetzt die BRAF-Variante.
 
 **Nachgemessen.** Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
 die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in

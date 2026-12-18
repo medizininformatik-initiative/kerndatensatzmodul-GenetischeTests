@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt eine Genomic Study als Procedure-Ressource zur Dokumentation der durchgeführten genomischen Untersuchung. Es ersetzt das veraltete UntersuchteRegion-Profil und folgt den Vorgaben des Clinical Genomics Reporting STU3.
 
@@ -16,11 +16,11 @@ Das Profil ist abgeleitet vom Profil [GenomicStudy](http://hl7.org/fhir/uv/genom
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Must Support Elemente
+### Must Support Elemente
 
 | FHIR-Element | Bedeutung | Logischer Datensatz |
 |---|---|---|

@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 This profile describes the molecular genetic report (molekulargenetischer Befundbericht) of the Medical Informatics Initiative.
 
@@ -20,11 +20,11 @@ A suitable [profile for ChargeItem](http://fhir.de/StructureDefinition/chargeite
 
 ---
 
-#### Profile
+### Profile
 
 ---
 
-#### Extensions
+### Extensions
 
 **Genomics Artifact**
 

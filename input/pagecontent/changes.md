@@ -192,6 +192,11 @@ GenomicStudyAnalysis). The [UML diagram](uml-diagrams.html) was redrawn to match
   `mii-exa-molgen-bundle-comprehensive-wes` now conform to `SpecimenCore` (they were
   plain `Specimen` resources) and carry `status`. Their specimen types were corrected:
   the EDTA blood sample was coded as plasma, the DNA library as saliva.
+* The polygenic risk score `mii-exa-molgen-prs-brca1` named the patient of the NIPBL case
+  as its subject; it now names the patient of the BRCA1 case, to which it belongs.
+* The tumor board report `mii-exa-molgen-befundbericht-tumorboard-3` carries the results
+  of the BRAF case, but its conclusion named an FGFR2 fusion; the conclusion now states
+  the BRAF variant.
 
 **Measured.** A build before and a build after this change differ as follows across the
 140 generated resources: 37 are byte-identical, 100 differ only in the version string

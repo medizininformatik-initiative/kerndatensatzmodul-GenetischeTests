@@ -120,10 +120,10 @@ Instance: mii-exa-molgen-prs-brca1
 InstanceOf: mii-pr-molgen-polygener-risiko-score
 Usage: #example
 Title: "Polygenic risk score with a BRCA1 variant (BRCA1 case)"
-Description: "Polygenic risk score calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle."
+Description: "Polygenic risk score of patient 3, calculated with regard to the BRCA1 variant. A result of the report of the BRCA1 case and part of its transaction bundle."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score)
 * status = #final
-* subject = Reference(mii-exa-molgen-patient-2)
+* subject = Reference(mii-exa-molgen-patient-brca1)
 * occurrenceDateTime = "2022-11-01"
 * basis = Reference(mii-exa-molgen-variante-brca1)
 * prediction.outcome = $SCT#718220008 "Hereditary breast and ovarian cancer syndrome (disorder)"
