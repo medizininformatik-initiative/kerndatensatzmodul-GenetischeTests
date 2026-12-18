@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Medication Recommendation](http://hl7.org/
 
 ---
 
-#### Profil
+### Profil
 
 ---
 

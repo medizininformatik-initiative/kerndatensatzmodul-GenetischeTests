@@ -4,7 +4,7 @@
 
 ---
 
-#### Beschreibung
+### Beschreibung
 
 Observation Profil, das einen Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit, einen Zustand oder eine Tumordiagnose angibt.
 
@@ -14,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Diagnostic Implication](http://hl7.org/fhi
 
 ---
 
-#### Profil
+### Profil
 
 ---
 

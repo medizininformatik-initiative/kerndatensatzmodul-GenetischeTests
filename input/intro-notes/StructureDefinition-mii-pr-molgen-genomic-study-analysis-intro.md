@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 This profile describes a Genomic Study Analysis as a Procedure resource for the detailed documentation of the analysis steps within a genomic investigation. It works in conjunction with the GenomicStudy profile and follows the requirements of Clinical Genomics Reporting STU3.
 
@@ -17,11 +17,11 @@ The profile is derived from the profile [GenomicStudyAnalysis](http://hl7.org/fh
 
 ---
 
-#### Profile
+### Profile
 
 ---
 
-#### Must Support elements
+### Must Support elements
 
 | FHIR element | Meaning | Logical data set |
 |---|---|---|

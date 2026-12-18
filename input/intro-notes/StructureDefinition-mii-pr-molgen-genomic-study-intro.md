@@ -4,7 +4,7 @@
 
 ---
 
-#### Description
+### Description
 
 This profile describes a Genomic Study as a Procedure resource for documenting the genomic investigation that was carried out. It replaces the deprecated UntersuchteRegion profile and follows the requirements of Clinical Genomics Reporting STU3.
 
@@ -17,11 +17,11 @@ The profile is derived from the profile [GenomicStudy](http://hl7.org/fhir/uv/ge
 
 ---
 
-#### Profile
+### Profile
 
 ---
 
-#### Must Support elements
+### Must Support elements
 
 | FHIR element | Meaning | Logical data set |
 |---|---|---|
