@@ -228,6 +228,9 @@ STU3-Elemente (die `representative-*`-Slices der Variante, Molekulare Konsequenz
 * Der Tumorboard-Befund `mii-exa-molgen-befundbericht-tumorboard-3` enthält die
   Ergebnisse des BRAF-Falls, seine Conclusion nannte aber eine FGFR2-Fusion; sie nennt
   jetzt die BRAF-Variante.
+* Die diagnostische Implikation `mii-exa-molgen-diagnostische-implikation-srcc-ctnna1`
+  trug den SNOMED-CT-Code 716859000 mit dem Fully Specified Name als Display; sie trägt
+  jetzt den bevorzugten Term „Hereditary diffuse carcinoma of stomach“.
 
 **Nachgemessen.** Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
 die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
