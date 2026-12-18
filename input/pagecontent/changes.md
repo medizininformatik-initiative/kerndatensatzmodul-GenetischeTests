@@ -134,6 +134,23 @@ Every profile, extension, logical model and value set now carries a `date`. The
 publishable profiles of `hl7.fhir.uv.crmi` 3.0.0-ballot require it; under 2.0.0 it was
 optional.
 
+##### Artifact metadata as in the Base module
+
+The artifacts carry the same metadata as those of `kerndatensatz.base` 2027.0.0, measured
+against that package:
+
+* `jurisdiction` (Germany) and a `purpose` on every profile, extension, value set and
+  search parameter, on the logical model and the CapabilityStatement.
+* The SNOMED CT copyright statement on the four value sets, which draw from SNOMED CT only.
+* `publisher` and `contact` on the logical model.
+* License, package source, version algorithm and effective period on the
+  CapabilityStatement.
+* The ImplementationGuide resource cites the module's main publication
+  ([doi:10.1093/jamia/ocad061](https://doi.org/10.1093/jamia/ocad061)) as a related artifact.
+
+The CRMI profiles claimed are unchanged; they are those of `hl7.fhir.uv.crmi`
+3.0.0-ballot, the version Meta and Base 2027.0.0 depend on. A released 3.0.0 does not exist yet.
+
 ##### Specimen: the core profile now comes from the Base package
 
 This module uses exactly one artifact of the Biobank module: the core Specimen profile

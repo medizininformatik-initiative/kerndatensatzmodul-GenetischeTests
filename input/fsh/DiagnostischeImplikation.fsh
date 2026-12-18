@@ -4,6 +4,7 @@ Id: mii-pr-molgen-diagnostische-implikation
 Title: "MII PR MolGen Diagnostische Implikation"
 Description: "This profile describes the association between one or more genotypes, haplotypes or variants and the evidence for or against a particular disease."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Zusammenhang zwischen einem oder mehreren Genotypen, Haplotypen oder Varianten und Beweisen für oder gegen eine bestimmte Krankheit.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of the diagnostic implication of a genetic finding in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

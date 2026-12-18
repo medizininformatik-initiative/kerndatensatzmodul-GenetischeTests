@@ -4,6 +4,7 @@ Id: mii-pr-molgen-polygener-risiko-score
 Title: "MII PR MolGen Polygener Risiko Score"
 Description: "This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt einen polygenen Risiko-Score, eine aus vielen genetischen Varianten berechnete Risikoschätzung für eine Erkrankung.]])
+* ^purpose = "Constrain the FHIR RiskAssessment resource for the exchange of polygenic risk scores in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -107,6 +108,7 @@ Id: mii-ex-molgen-risk-assessment-einflussfaktor
 Title: "MII EX MolGen RiskAssessment Einflussfaktor"
 Description: "This extension adds to RiskAssessment.prediction the possibility of stating further decisive factors that influence the risk calculation."
 * insert Translation(^description, de-DE, [[Die Extension erweitert RiskAssessment.prediction um die Möglichkeit, weitere ausschlaggebende Faktoren mit Einfluss auf die Risikoberechnung anzugeben.]])
+* ^purpose = "Represent further decisive factors that influence the risk calculation of a risk assessment prediction."
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version

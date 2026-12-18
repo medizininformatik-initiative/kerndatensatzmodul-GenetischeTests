@@ -187,6 +187,18 @@
       }
     ]
   },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

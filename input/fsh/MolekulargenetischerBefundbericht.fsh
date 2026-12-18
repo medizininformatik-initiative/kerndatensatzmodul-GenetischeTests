@@ -4,6 +4,7 @@ Id: mii-pr-molgen-molekulargenetischer-befundbericht
 Title: "MII PR MolGen Molekulargenetischer Befundbericht"
 Description: "The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis."
 * insert Translation(^description, de-DE, [[Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden.]])
+* ^purpose = "Constrain the FHIR DiagnosticReport resource for the consistent exchange of molecular genetic reports in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

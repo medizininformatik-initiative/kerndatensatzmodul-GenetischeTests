@@ -4,6 +4,7 @@ Id: mii-pr-molgen-familienanamnese
 Title: "MII PR MolGen Familienanamnese"
 Description: "This profile describes the family history of a patient in the context of genetic analyses."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen.]])
+* ^purpose = "Constrain the FHIR FamilyMemberHistory resource for the exchange of family history data in the context of genetic analyses in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -298,6 +299,7 @@ Id: mii-ex-molgen-verwandtschaftsgrad
 Title: "MII EX MolGen Verwandtschaftsgrad"
 Description: "This extension states the degree of relationship between the patient and a family member."
 * insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Represent the degree of relationship between the patient and a family member in a family history."
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -312,6 +314,7 @@ Id: mii-vs-molgen-verwandtschaftsgrad
 Title: "MII VS MolGen Verwandtschaftsgrad"
 Description: "Value set for the degree of relationship between the patient and a family member."
 * insert Translation(^description, de-DE, [[ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Include SNOMED CT concepts used to represent the degree of relationship between the patient and a family member."
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -324,6 +327,7 @@ Id: mii-ex-molgen-verwandtschaftsverhaeltnis
 Title: "MII EX MolGen Verwandtschaftsverhaeltnis"
 Description: "This extension states the type of relationship between the patient and a family member."
 * insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Represent the type of relationship between the patient and a family member in a family history."
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -339,6 +343,7 @@ Id: mii-vs-molgen-verwandtschaftsverhaeltnis
 Title: "MII VS MolGen Verwandtschaftsverhaeltnis"
 Description: "Value set for the type of relationship between the patient and a family member."
 * insert Translation(^description, de-DE, [[ValueSet für die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Include SNOMED CT concepts used to represent the type of relationship between the patient and a family member."
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -357,6 +362,7 @@ Id: mii-ex-molgen-familiare-linie
 Title: "MII EX MolGen Familiare Linie"
 Description: "This extension states the family line between the patient and a family member."
 * insert Translation(^description, de-DE, [[Die Extension erlaubt die Angabe der familiären Linie zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Represent the family line between the patient and a family member in a family history."
 * insert MolGenCRMIExtension
 * insert Publisher
 * insert PR_CS_VS_Version
@@ -372,6 +378,7 @@ Id: mii-vs-molgen-familiaere-linie
 Title: "MII VS MolGen Familiäre Linie"
 Description: "Value set for the family line between the patient and a family member."
 * insert Translation(^description, de-DE, [[ValueSet für die Angabe der familiären Linie zwischen Patient und Familienangehörigen.]])
+* ^purpose = "Include SNOMED CT concepts used to represent the family line between the patient and a family member."
 * insert MolGenCRMIValueSet
 * insert Publisher
 * insert PR_CS_VS_Version

@@ -135,6 +135,17 @@
       }
     }
   ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
   "contact": [
     {
       "telecom": [
@@ -172,6 +183,7 @@
       }
     ]
   },
+  "purpose": "Enable searching for genomic study analyses by the method type applied.",
   "code": "method-type",
   "type": "token",
   "expression": "Procedure.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-method-type').value"

@@ -4,6 +4,7 @@ Id: mii-pr-molgen-molekularer-biomarker
 Title: "MII PR MolGen Molekularer Biomarker"
 Description: "This profile describes molecular biomarkers, for example biomarkers that span several genes such as tumor mutational burden (TMB) or microsatellite instability (MSI). It is an abstract profile from which the concrete biomarker profiles derive."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt molekulare Biomarker, z.B. genübergreifende Biomarker wie Tumormutationslast (TMB) oder Mikrosatelliteninstabilität (MSI). Es ist ein abstraktes Profil, konkrete Biomarker-Profile erben davon.]])
+* ^purpose = "Constrain the FHIR Observation resource as the common base of the molecular biomarker profiles in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

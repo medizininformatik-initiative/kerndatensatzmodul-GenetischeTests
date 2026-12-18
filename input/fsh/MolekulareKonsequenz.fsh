@@ -4,6 +4,7 @@ Id: mii-pr-molgen-molekulare-konsequenz
 Title: "MII PR MolGen Molekulare Konsequenz"
 Description: "This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level."
 * insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene.]])
+* ^purpose = "Constrain the FHIR Observation resource for the exchange of the molecular consequence of a genetic variant in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

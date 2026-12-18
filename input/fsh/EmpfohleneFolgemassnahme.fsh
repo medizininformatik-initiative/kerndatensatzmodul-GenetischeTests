@@ -4,6 +4,7 @@ Id: mii-pr-molgen-empfohlene-folgemassnahme
 Title: "MII PR MolGen Empfohlene Folgemaßnahme"
 Description: "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings."
 * insert Translation(^description, de-DE, [[Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen.]])
+* ^purpose = "Constrain the FHIR Task resource for the exchange of follow-up actions recommended in a molecular genetic report in the MII Core Data Set."
 * insert MolGenCRMIProfile
 * insert Publisher
 * insert PR_CS_VS_Version

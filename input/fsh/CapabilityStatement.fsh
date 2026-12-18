@@ -45,6 +45,7 @@ Usage: #definition
 * contact.telecom.value = "https://www.medizininformatik-initiative.de"
 * description = "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Molecular Genetics Report (MolGen) module of the Medical Informatics Initiative."
 * insert Translation(description, de-DE, [[Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul MolGen der Medizininformatik-Initiative zu implementieren.]])
+* purpose = "Define the minimum capabilities a system must support to implement and claim conformance to the MII Molecular Genetics Report module."
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * kind = #requirements
 * fhirVersion = #4.0.1

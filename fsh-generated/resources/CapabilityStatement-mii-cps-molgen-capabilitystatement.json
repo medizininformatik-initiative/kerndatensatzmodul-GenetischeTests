@@ -5,6 +5,29 @@
     "profile": [
       "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement",
       "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement"
+    ],
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+        "valueCode": "CC-BY-4.0"
+      },
+      {
+        "extension": [
+          {
+            "url": "packageId",
+            "valueId": "de.medizininformatikinitiative.kerndatensatz.molgen"
+          },
+          {
+            "url": "version",
+            "valueString": "2027.0.0"
+          },
+          {
+            "url": "uri",
+            "valueUri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/package-source"
+      }
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/CapabilityStatement/metadata",
@@ -113,6 +136,20 @@
         "name": "National Steering Committee"
       },
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+      "valueCoding": {
+        "code": "semver",
+        "system": "http://hl7.org/fhir/version-algorithm",
+        "display": "SemVer"
+      }
+    },
+    {
+      "valuePeriod": {
+        "start": "2027"
+      },
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
     }
   ],
   "contact": [
@@ -1796,6 +1833,7 @@
       }
     ]
   },
+  "purpose": "Define the minimum capabilities a system must support to implement and claim conformance to the MII Molecular Genetics Report module.",
   "kind": "requirements",
   "fhirVersion": "4.0.1"
 }

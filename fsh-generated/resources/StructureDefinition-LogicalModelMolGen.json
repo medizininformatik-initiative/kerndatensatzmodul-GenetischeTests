@@ -158,6 +158,17 @@
   "status": "active",
   "experimental": false,
   "date": "2026-12-17",
+  "publisher": "Medizininformatik-Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
   "description": "Logical model of the MII module Molecular Genetics Report (Molekulargenetischer Befundbericht).",
   "_description": {
     "extension": [
@@ -176,6 +187,18 @@
       }
     ]
   },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Germany"
+        }
+      ]
+    }
+  ],
+  "purpose": "Define the information model for molecular genetic reports independently of a concrete FHIR resource representation.",
   "fhirVersion": "4.0.1",
   "mapping": [
     {
