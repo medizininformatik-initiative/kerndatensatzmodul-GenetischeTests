@@ -124,7 +124,7 @@ jobs:
       # bfarm.terminologien.icdo3) must be in the package cache before SUSHI, the
       # IG Publisher or the validator need them. No-op without such dependencies.
       - name: Install ZTS-only FHIR packages
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@44cdb1bf6b48ce7d4098f6077091411a55a24700 # v1.0.2
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc # v1.0.3
         with:
           accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
           packages: ${{ vars.ZTS_PACKAGES }}
