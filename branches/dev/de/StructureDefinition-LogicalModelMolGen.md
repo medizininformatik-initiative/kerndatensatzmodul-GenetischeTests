@@ -459,8 +459,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.ZuTestendeGene",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.ZuTestendeGene",
+      "id" : "LogicalModelMolGen.Anforderung.ZuTestendeGene",
+      "path" : "LogicalModelMolGen.Anforderung.ZuTestendeGene",
       "short" : "Zu testende Gene",
       "definition" : "Angabe der zu testenden Gene",
       "min" : 0,
@@ -474,8 +474,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.EinheitlicherBewertungsmassstab",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.EinheitlicherBewertungsmassstab",
+      "id" : "LogicalModelMolGen.Anforderung.EinheitlicherBewertungsmassstab",
+      "path" : "LogicalModelMolGen.Anforderung.EinheitlicherBewertungsmassstab",
       "short" : "Einheitlicher Bewertungsmaßstab",
       "definition" : "Der Einheitliche Bewertungsmaßstab definiert den Inhalt der abrechnungsfähigen vertragsärztlichen Leistungen Einheitlicher Bewertungsmaßstab (EBM): Angabe der Ziffern",
       "min" : 0,
@@ -490,8 +490,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-LogicalModel
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.Anforderungstext",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.Anforderungstext",
+      "id" : "LogicalModelMolGen.Anforderung.Anforderungstext",
+      "path" : "LogicalModelMolGen.Anforderung.Anforderungstext",
       "short" : "Anforderungstext",
       "definition" : "Freitext für die Angabe von entweder originaler, unveränderter Anforderungstext, oder alternativ: zusätzliche Anforderungen oder angeforderter Test",
       "min" : 0,
