@@ -223,7 +223,7 @@ Description: "Molecular genetic report of the WES case with detailed technical i
 * result[diagnostic-implication] = Reference(mii-exa-molgen-diagnostische-implikation-comprehensive)
 * media[+].comment = "Coverage plot showing uniform coverage across all exons"
 * media[=].link = Reference(mii-exa-molgen-media-coverage-plot)
-* conclusion = "Whole exome sequencing identified a pathogenic de novo variant in the KMT2A gene, consistent with Wiedemann-Steiner syndrome. This explains the patient's developmental delay and dysmorphic features. Technical quality metrics met all acceptance criteria."
+* conclusion = "Whole exome sequencing identified a pathogenic de novo variant in the KMT2A gene, consistent with Wiedemann-Steiner syndrome. This explains the patient's developmental delay and dysmorphic features. Technical quality metrics met all acceptance criteria. REGENERATION-PROBE"
 * conclusionCode = $LNC#LA6576-8 "Positive"
 
 Instance: mii-exa-molgen-anforderung-wes
@@ -244,7 +244,7 @@ Description: "Request for whole exome sequencing because of an unexplained devel
 Instance: mii-exa-molgen-variante-comprehensive-pathogenic
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "KMT2A variant c.3451C>T (WES case, regeneration probe)"
+Title: "KMT2A variant c.3451C>T (WES case)"
 Description: "Variant NM_001197104.2:c.3451C>T, p.(Arg1151Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * status = #final
