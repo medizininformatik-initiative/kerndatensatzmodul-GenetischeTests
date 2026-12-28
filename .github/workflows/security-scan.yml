@@ -45,7 +45,7 @@ jobs:
       # SUBDIRECTORY of google/osv-scanner-action (the repo-root action.yml has
       # no runnable definition — verified upstream at v2.3.8).
       - name: OSV-Scanner
-        uses: google/osv-scanner-action/osv-scanner-action@a2b667c3c1f146327c5e3ec33cc24173895ae77e # v2.8.0
+        uses: google/osv-scanner-action/osv-scanner-action@b063649de1d90608953d3544d68935524358a428 # v2.8.1
         # osv-scanner exits non-zero when it finds vulnerabilities (1) or when
         # the repo has no scannable package sources yet (128). Neither must
         # block the SARIF upload, so the step tolerates failure.
