@@ -258,9 +258,9 @@ Usage: #inline
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:7132 "KMT2A"
 * component[representative-coding-hgvs].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_005933.3:c.3463C>T "NM_005933.3:c.3463C>T"
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_001197104.2:c.3451C>T "NM_001197104.2:c.3451C>T"
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
-* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1155Ter) "p.(Arg1155Ter)"
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1151Ter) "p.(Arg1151Ter)"
 
 Instance: mii-exa-molgen-diagnostische-implikation-comprehensive-bundle
 InstanceOf: mii-pr-molgen-diagnostische-implikation

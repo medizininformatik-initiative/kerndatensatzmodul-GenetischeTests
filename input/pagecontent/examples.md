@@ -23,7 +23,7 @@ parentheses, and its description says what role the instance plays in it.
 | **BRCA1** | BRCA1 variant with a family history of breast and ovarian cancer, TruRisk panel; patient 3 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.html) | [bundle](Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.html) |
 | **SRCC** | Signet ring cell carcinoma of the stomach with the CTNNA1 variant c.1030del; patient 4 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-srcc.html) | [bundle](Bundle-mii-exa-befund-bundle-befund-srcc.html) |
 | **FGFR2 fusion** | Intrahepatic bile duct carcinoma with an FGFR2-DBP fusion and a medication recommendation; patient 5 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.html) | [bundle](Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.html) |
-| **WES** | Whole exome sequencing with full technical documentation (devices, kit, protocol, files, metrics) and the KMT2A variant c.3463C>T | [report](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html) | [bundle](Bundle-mii-exa-molgen-bundle-comprehensive-wes.html) |
+| **WES** | Whole exome sequencing with full technical documentation (devices, kit, protocol, files, metrics) and the KMT2A variant c.3451C>T | [report](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html) | [bundle](Bundle-mii-exa-molgen-bundle-comprehensive-wes.html) |
 | **TSO500** | Tumor profiling of a non-small cell lung carcinoma with the TruSight Oncology 500 panel: catalog entry, kit lot, specimen and analyses, without a report | [genomic study](Procedure-mii-exa-molgen-genomic-study-tso500.html) | – |
 
 Two practitioners (the laboratory physician and the requesting physician) are shared by the

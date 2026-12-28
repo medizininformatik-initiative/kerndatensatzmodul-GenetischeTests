@@ -244,8 +244,8 @@ Description: "Request for whole exome sequencing because of an unexplained devel
 Instance: mii-exa-molgen-variante-comprehensive-pathogenic
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "KMT2A variant c.3463C>T (WES case)"
-Description: "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
+Title: "KMT2A variant c.3451C>T (WES case)"
+Description: "Variant NM_001197104.2:c.3451C>T, p.(Arg1151Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * status = #final
 * category[labCategory] = $ObsCat#laboratory "Laboratory"
@@ -256,9 +256,9 @@ Description: "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gen
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:7132 "KMT2A"
 * component[representative-coding-hgvs].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_001197104.2:c.3463C>T
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_001197104.2:c.3451C>T
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
-* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1155Ter)
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1151Ter)
 * component[allelic-read-depth].code = $LNC#82121-5 "Allelic read depth"
 * component[allelic-read-depth].valueQuantity = 45 '1' "reads"
 * component[variant-confidence-status].code = $GenTbd#variant-confidence-status "Variant confidence status"
