@@ -36,14 +36,15 @@ it through the terminology ecosystem to the HL7 Germany terminology server
 ### Which systems are pinned, and which cannot be
 
 Pinned, each version read from the MII terminology server
-(`ontoserver.mii-termserv.de`) on 2026-09-04 rather than guessed:
+(`ontoserver.mii-termserv.de`) rather than guessed — first on 2026-09-04, HGNC and
+HPO again on 2026-12-28, after the server replaced their 2025 versions:
 
 | Code system | Version | Codings in this module |
 |---|---|---|
 | SNOMED CT | `…/11000274103/version/20261115` (German Edition) | 134 |
 | LOINC | `2.83` | 286 |
-| HGNC | `20250704` | 61 |
-| Human Phenotype Ontology | `20250303` | 27 |
+| HGNC | `20260707` | 61 |
+| Human Phenotype Ontology | `20260623` | 27 |
 | Sequence Ontology | `20241118` | 14 |
 | ICD-10-GM | `2026` | 16 |
 

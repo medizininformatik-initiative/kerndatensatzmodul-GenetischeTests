@@ -94,11 +94,49 @@ werden können.</p>
 
 ---
 
+#### Version 2027.0.2
+
+**Datum:** 2026-12-28 · **Release**
+
+Die publizierte Fassung des 2027er-Release. Die formale Freigabe erfolgte am 2026-12-18
+und gilt unverändert. Gegenüber 2027.0.1 korrigiert diese Version das Logical Model und
+mehrere Beispiele und erneuert zwei Terminologie-Pins; kein Profil, keine Extension, kein
+ValueSet und kein SearchParameter weicht ab, abgesehen von der Version, die jedes
+Artefakt trägt (`2027.0.2`).
+
+##### Geändert
+
+* **Logical Model:** `ZuTestendeGene`, `EinheitlicherBewertungsmassstab` und
+  `Anforderungstext` sind direkte Kinder von `Anforderung`. Sie hingen unter
+  `Anforderung.Anforderer`, das eine Referenz ist und keine Kindelemente tragen kann. Ihre
+  Pfade ändern sich von `Anforderung.Anforderer.<Name>` zu `Anforderung.<Name>`; die
+  Mappings bleiben gleich.
+* **Gepinnte Terminologieversionen:** HGNC `20260707` (bisher `20250704`) und Human
+  Phenotype Ontology `20260623` (bisher `20250303`). Der MII-Terminologieserver führt die
+  2025er-Versionen nicht mehr. Die Sequence Ontology bleibt bei `20241118`.
+
+##### Behoben
+
+* **Beispiele nannten Profile, die es nicht gibt.** 21 Beispiele trugen in
+  `meta.profile` die Canonicals `…/StructureDefinition/genomic-study`,
+  `genomic-study-analysis` und `molekulare-konsequenz` ohne das Präfix `mii-pr-molgen-`.
+  Der Validator hat die Profilprüfung für sie übersprungen. Sie nennen jetzt die
+  tatsächlichen Canonicals und validieren gegen ihre Profile.
+* **KMT2A-Variante des WES-Falls.** `c.3463C>T`, `p.(Arg1155Ter)` widersprach der
+  Referenzsequenz: An c.3463 steht ein T, und Codon 1155 ist Cystein. Das Beispiel trägt
+  jetzt `NM_001197104.2:c.3451C>T`, `p.(Arg1151Ter)`, auf dem MANE-Select-Transkript, im
+  Einzelbeispiel wie im Bundle.
+* **Zurückgezogene Codes in Beispielen:** SNOMED CT `395507008` → `1371409000`
+  (Frühgeborenes), `414152003` → `160513005` (europäische Herkunft) und der
+  Identifier-Typ `GKV` → `KVZ10` an den Krankenversichertennummern dreier Patienten.
+* **Link auf Clinical Genomics Reporting STU2** auf der Seite *STU2 nach STU3*, den die
+  Linkprüfung als nicht auflösbar gemeldet hat.
+
 #### Version 2027.0.1
 
-**Datum:** 2026-12-18 · **Release**
+**Datum:** 2026-12-18 · **Release** (nicht formal publiziert, siehe 2027.0.2)
 
-Die publizierte Fassung des 2027er-Release. Sie enthält den Inhalt von 2027.0.0
+Gedacht als publizierte Fassung des 2027er-Release. Sie enthält den Inhalt von 2027.0.0
 unverändert: Kein Profil, keine Extension, kein ValueSet, kein SearchParameter, weder das
 Logical Model noch ein Beispiel weicht ab, abgesehen von der Version, die jedes Artefakt
 trägt (`2027.0.1`).

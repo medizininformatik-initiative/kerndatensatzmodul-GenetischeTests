@@ -34,7 +34,7 @@ Instance: mii-exa-molgen-genomic-study-comprehensive-wes
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study: whole exome sequencing (WES case)"
 Description: "Genomic study of the WES case with full technical documentation. It groups three analyses: library preparation, sequencing and bioinformatics."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -48,7 +48,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-library-prep
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: library preparation (WES case)"
 Description: "Library preparation for whole exome sequencing. The first of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -64,7 +64,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-sequencing
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: sequencing (WES case)"
 Description: "Sequencing for whole exome sequencing, with detailed run metrics. The second of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -90,7 +90,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-bioinformatics
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: bioinformatics (WES case)"
 Description: "Bioinformatic evaluation of the whole exome sequencing data. The third of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[input].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-input"
@@ -244,8 +244,8 @@ Description: "Request for whole exome sequencing because of an unexplained devel
 Instance: mii-exa-molgen-variante-comprehensive-pathogenic
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "KMT2A variant c.3463C>T (WES case)"
-Description: "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
+Title: "KMT2A variant c.3451C>T (WES case)"
+Description: "Variant NM_001197104.2:c.3451C>T, p.(Arg1151Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * status = #final
 * category[labCategory] = $ObsCat#laboratory "Laboratory"
@@ -256,9 +256,9 @@ Description: "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gen
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:7132 "KMT2A"
 * component[representative-coding-hgvs].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_001197104.2:c.3463C>T
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#NM_001197104.2:c.3451C>T
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
-* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1155Ter)
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#p.(Arg1151Ter)
 * component[allelic-read-depth].code = $LNC#82121-5 "Allelic read depth"
 * component[allelic-read-depth].valueQuantity = 45 '1' "reads"
 * component[variant-confidence-status].code = $GenTbd#variant-confidence-status "Variant confidence status"

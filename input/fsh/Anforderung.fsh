@@ -146,7 +146,7 @@ Description: "Request for genetic testing for a pathogenic variant in the NIPBL 
 * authoredOn = "2022-03-16"
 * requester = Reference(mii-exa-molgen-practitioner-physician)
 * specimen = Reference(mii-exa-molgen-specimen-2)
-* reasonCode[0] = $SCT#395507008 "Premature infant (finding)"
+* reasonCode[0] = $SCT#1371409000 "Preterm infant less than 37 completed weeks gestation (finding)"
 * reasonCode[1].coding[0] = $SCT#276610007 "Low birth weight infant (disorder)"
 * reasonCode[1].coding[1] = $HPO#HP:0001518 "Small for gestational age"
 * reasonCode[2].coding[0] = $SCT#431265009 "Fetal microcephaly (disorder)"

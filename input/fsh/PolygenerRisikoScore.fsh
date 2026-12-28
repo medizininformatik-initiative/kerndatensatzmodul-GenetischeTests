@@ -130,6 +130,6 @@ Description: "Polygenic risk score of patient 3, calculated with regard to the B
 * basis = Reference(mii-exa-molgen-variante-brca1)
 * prediction.outcome = $SCT#718220008 "Hereditary breast and ovarian cancer syndrome (disorder)"
 * prediction.qualitativeRisk = RiskProbability#high "High likelihood"
-* prediction.extension[whenCodeableConcept].valueCodeableConcept = $SCT#414152003 "European (ethnic group)"
+* prediction.extension[whenCodeableConcept].valueCodeableConcept = $SCT#160513005 "European origin (finding)"
 * prediction.extension[whenCodeableConcept].valueCodeableConcept.text = "Der verwendete Polygene Risikoscore wurde bisher nur für die europäische Bevölkerung bei Brustkrebs validiert."
 

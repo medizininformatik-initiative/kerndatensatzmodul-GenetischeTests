@@ -64,7 +64,7 @@ Instance: mii-exa-molgen-genomic-study-1
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study of the colorectal adenocarcinoma (BRAF case)"
 Description: "Genomic study behind report 1 of the BRAF case: the molecular genetic investigation of the colorectal adenocarcinoma of patient 1. Its analysis is the genomic study analysis of the BRAF region."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -74,7 +74,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-braf
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis of the BRAF region (BRAF case)"
 Description: "NGS analysis of the BRAF region. The analysis that belongs to the genomic study of the BRAF case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -94,7 +94,7 @@ Instance: mii-exa-molgen-genomic-study-trurisk-panel
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study with the TruRisk panel v3 (BRCA1 case)"
 Description: "Genomic study with the TruRisk panel v3 for hereditary breast and ovarian cancer. The investigation behind the report of the BRCA1 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-brca1)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -104,7 +104,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-trurisk-panel
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis of the TruRisk panel v3 (BRCA1 case)"
 Description: "NGS analysis of the TruRisk panel v3 for hereditary breast and ovarian cancer. The analysis that belongs to the genomic study of the BRCA1 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-brca1)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -154,7 +154,7 @@ Instance: mii-exa-molgen-genomic-study-cornelia-de-lange
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study with the Cornelia de Lange panel (NIPBL case)"
 Description: "Genomic study for the Cornelia de Lange syndrome panel of patient 2. The investigation behind report 2 of the NIPBL case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-2)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -164,7 +164,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-cornelia-de-lange
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis of the Cornelia de Lange panel (NIPBL case)"
 Description: "NGS analysis of the Cornelia de Lange syndrome panel. The analysis that belongs to the genomic study of the NIPBL case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient-2)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
