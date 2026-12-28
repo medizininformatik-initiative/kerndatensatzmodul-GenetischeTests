@@ -9,11 +9,9 @@
 Publish the FHIR package to Simplifier.net using either the web interface or CLI tools.
 
 > **Simplifier project.** `medizininformatikinitiative-modulomics` is the correct
-> project — that is where this module publishes. `.claude/config.yaml` names
-> `medizininformatikinitiative-modulmolekulargenetischerbefundbericht` in
-> `simplifier.project_url` and `simplifier.guide_url`; those entries are stale or
-> refer to something else. Confirmed by the release owner on 2026-09-03. Do not
-> "correct" this command against that config without asking.
+> project — that is where this module publishes. Confirmed by the release owner on
+> 2026-09-03. The project `medizininformatikinitiative-modulmolekulargenetischerbefundbericht`,
+> which older notes name, does not exist.
 
 ### Step 1: Pick the right tarball — READ THIS FIRST
 
