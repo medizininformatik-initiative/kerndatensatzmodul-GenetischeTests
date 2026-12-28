@@ -70,7 +70,7 @@ Instance: mii-exa-molgen-genomic-study-tso500
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study: TSO500 tumor profiling in NSCLC (TSO500 case)"
 Description: "Comprehensive tumor profiling with the TSO500 panel in a non-small cell lung carcinoma (NSCLC). It groups the library preparation and the sequencing of the TSO500 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -83,7 +83,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-tso500-libprep
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: TSO500 library preparation (TSO500 case)"
 Description: "Library preparation and hybrid capture target enrichment with the TSO500 panel. The first of the two analyses of the TSO500 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -130,7 +130,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-tso500-sequencing
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: TSO500 sequencing on NovaSeq 6000 (TSO500 case)"
 Description: "Paired-end sequencing of the TSO500 library on an Illumina NovaSeq 6000. The second of the two analyses of the TSO500 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"

@@ -107,7 +107,7 @@ InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
 Title: "Molecular consequence of the BRAF variant (BRAF case)"
 Description: "Molecular consequence derived from the BRAF variant of the BRAF case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * status = #final
 * category[labCategory] = $ObsCat#laboratory "Laboratory"
@@ -124,7 +124,7 @@ InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
 Title: "Molecular consequence of the NIPBL variant (NIPBL case)"
 Description: "Molecular consequence derived from the NIPBL variant of the NIPBL case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
 * extension[workflow-relatedArtifact].valueRelatedArtifact.type = $RelArtType#citation "Citation"
@@ -153,7 +153,7 @@ InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
 Title: "Molecular consequence of the SMO copy number variant (standalone, patient 2)"
 Description: "Molecular consequence derived from the SMO copy number variant. Belongs to the standalone CNV example."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
 * extension[workflow-relatedArtifact].valueRelatedArtifact.type = $RelArtType#citation "Citation"
@@ -180,7 +180,7 @@ InstanceOf: mii-pr-molgen-molekulare-konsequenz
 Usage: #example
 Title: "Molecular consequence of the BRCA1 variant (BRCA1 case)"
 Description: "Molecular consequence derived from the BRCA1 variant of the BRCA1 case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz)
 * meta.profile[+] = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"
 * extension[workflow-relatedArtifact].url = "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact"
 * extension[workflow-relatedArtifact].valueRelatedArtifact.type = $RelArtType#citation "Citation"

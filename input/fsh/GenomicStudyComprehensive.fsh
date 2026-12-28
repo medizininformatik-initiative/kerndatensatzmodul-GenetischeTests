@@ -34,7 +34,7 @@ Instance: mii-exa-molgen-genomic-study-comprehensive-wes
 InstanceOf: mii-pr-molgen-genomic-study
 Title: "Genomic study: whole exome sequencing (WES case)"
 Description: "Genomic study of the WES case with full technical documentation. It groups three analyses: library preparation, sequencing and bioinformatics."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[+].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext"
@@ -48,7 +48,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-library-prep
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: library preparation (WES case)"
 Description: "Library preparation for whole exome sequencing. The first of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -64,7 +64,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-sequencing
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: sequencing (WES case)"
 Description: "Sequencing for whole exome sequencing, with detailed run metrics. The second of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[specimen].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen"
@@ -90,7 +90,7 @@ Instance: mii-exa-molgen-genomic-study-analysis-wes-bioinformatics
 InstanceOf: mii-pr-molgen-genomic-study-analysis
 Title: "Genomic study analysis: bioinformatics (WES case)"
 Description: "Bioinformatic evaluation of the whole exome sequencing data. The third of the three analyses of the WES case."
-* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis)
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis)
 * status = #completed
 * subject = Reference(mii-exa-molgen-patient)
 * extension[input].url = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-input"
