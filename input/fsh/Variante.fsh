@@ -49,6 +49,7 @@ Description: "This profile allows a complete description of the variant found, u
 * insert Translation(issued ^short, de-DE, Freigabedatum)
 * insert Translation(issued ^definition, de-DE, Datum und Uhrzeit der Freigabe der Beobachtung)
 
+* value[x] only CodeableConcept
 * value[x] MS
 * value[x] ^short = "Ergebniswert"
 * value[x] ^definition = "Das Ergebnis der Variantenanalyse - vorhanden oder abwesend"
