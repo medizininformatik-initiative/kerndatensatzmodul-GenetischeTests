@@ -9,7 +9,7 @@ implications, molecular biomarkers, and the genomic study that produced them.
 | --- | --- |
 | Package | `de.medizininformatikinitiative.kerndatensatz.molgen` |
 | Canonical | `https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen` |
-| Version | 2027.0.1 (MII CalVer `YYYY.n.n`) |
+| Version | 2027.0.2 (MII CalVer `YYYY.n.n`) |
 | FHIR | R4 (4.0.1) |
 
 ## Building the guide

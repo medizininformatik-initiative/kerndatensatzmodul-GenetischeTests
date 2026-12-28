@@ -20,12 +20,12 @@
 # Stand 2026-12-18: keine offenen Einträge. Die früheren Einträge A1 bis A3
 # stehen unter D, damit nachvollziehbar bleibt, warum die Zahl gesunken ist.
 #
-# AKTUELLE BASELINE (dev nach #110 und #111, 2026-12-18):
+# AKTUELLE BASELINE (dev nach #122 bis #125, 2026-12-28):
 #   HL7 Java Validator (CI, SU-TermServ):  2 Fehler  = B1
-#   IG Publisher qa.txt:                   10 Fehler = B1 (2) und 8 weitere, die
-#                                          diese Datei nicht führt (6x
-#                                          LogicalModelMolGen, 2x Link auf
-#                                          genomics-reporting/STU2).
+#   IG Publisher qa.txt:                   2 Fehler  = B1, dazu 2 Link-Fehler
+#                                          (genomics-reporting/STU2), die diese
+#                                          Datei nicht führt. Die 6 Fehler zu
+#                                          LogicalModelMolGen sind mit #122 behoben.
 
 
 ## ────────────────────────────────────────────────────────────────────────────
