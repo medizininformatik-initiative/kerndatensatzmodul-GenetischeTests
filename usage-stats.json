@@ -1,6 +1,6 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.molgen",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.2",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
@@ -20,7 +20,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsgrad",
-      "title": "MII EX Mol Gen Verwandtschaftsgrad",
+      "title": "MII EX MolGen Verwandtschaftsgrad",
       "types": [
         "Coding"
       ]
@@ -132,6 +132,9 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
       "ImplementationGuide"
     ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact": [
+      "ImplementationGuide"
+    ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
       "CapabilityStatement",
       "ImplementationGuide",
@@ -154,6 +157,7 @@
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "SearchParameter",
       "StructureDefinition",
@@ -218,6 +222,7 @@
       "Observation"
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
+      "CapabilityStatement.meta",
       "ImplementationGuide",
       "SearchParameter.meta",
       "StructureDefinition.meta",
@@ -231,6 +236,7 @@
       "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -242,18 +248,22 @@
       "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CapabilityStatement.description",
       "CapabilityStatement.publisher",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
       "ImplementationGuide.publisher",
       "ImplementationGuide.title",
+      "SearchParameter.description",
       "SearchParameter.publisher",
+      "StructureDefinition.description",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.publisher",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
+      "ValueSet.description",
       "ValueSet.publisher"
     ],
     "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact": [
@@ -271,13 +281,11 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
@@ -285,7 +293,11 @@
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
+    ],
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
+      "CapabilityStatement.meta",
       "SearchParameter.meta",
       "StructureDefinition.meta",
       "ValueSet.meta"

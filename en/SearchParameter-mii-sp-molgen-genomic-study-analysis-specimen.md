@@ -1,18 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-specimen - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen GenomicStudyAnalysis Specimen - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-molgen-genomic-study-analysis-specimen**
-
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-specimen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Specimen | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-11-08 | *Computable Name*:SP_MII_MolGen_GenomicStudyAnalysis_Specimen |
-
- 
-Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it. 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Specimen 
 
 
 
@@ -34,7 +22,7 @@ Finds analyses performed on a given specimen. The specimen sits in the genomic-s
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds analyses performed on a given specimen. The specimen sits in the genomic-s
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds analyses performed on a given specimen. The specimen sits in the genomic-s
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Specimen",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_Specimen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds analyses performed on a given specimen. The specimen sits in the genomic-s
     }]
   }],
   "description" : "Finds analyses performed on a given specimen. The specimen sits in the genomic-study-analysis-specimen extension, so the base Procedure.specimen search parameter does not reach it.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen, die an einer bestimmten Probe durchgeführt wurden. Die Probe steht in der Extension genomic-study-analysis-specimen, der Basis-Suchparameter Procedure.specimen erreicht sie daher nicht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds analyses performed on a given specimen. The specimen sits in the genomic-s
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the specimen they were performed on.",
   "code" : "specimen",
   "base" : ["Procedure"],
   "type" : "reference",

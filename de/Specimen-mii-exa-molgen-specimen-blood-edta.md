@@ -1,10 +1,6 @@
-# EDTA Blood Sample - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# EDTA blood specimen (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EDTA Blood Sample**
-
-## Beispiel Specimen: EDTA Blood Sample
+## Beispiel Specimen: EDTA blood specimen (WES case)
 
 -------
 
@@ -16,7 +12,7 @@
 
 **type**: Plasma specimen
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 ### Collections
 

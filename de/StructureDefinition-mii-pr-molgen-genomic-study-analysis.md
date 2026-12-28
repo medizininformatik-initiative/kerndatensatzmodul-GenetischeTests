@@ -1,22 +1,10 @@
-# MII PR MolGen Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Genomic Study Analysis**
+# MII PR MolGen Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Genomic Study Analysis 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_GenomicStudyAnalysis |
-
- 
-Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt eine Genomic Study Analysis als Procedure-Ressource zur detaillierten Dokumentation der Analyseschritte innerhalb einer genomischen Untersuchung. Es arbeitet in Verbindung mit dem GenomicStudy-Profil und folgt den Vorgaben des Clinical Genomics Reporting STU3.
 
@@ -28,11 +16,11 @@ Das Profil ist abgeleitet vom Profil [GenomicStudyAnalysis](http://hl7.org/fhir/
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
-#### Must Support Elemente
+### Must Support Elemente
 
 | | | |
 | :--- | :--- | :--- |
@@ -56,8 +44,8 @@ Beispiel 1: GenomicStudyAnalysis für Exom-Sequenzierung
 
 **Usages:**
 
-* Examples for this Profile: [Procedure/mii-exa-molgen-genomic-study-analysis-braf](Procedure-mii-exa-molgen-genomic-study-analysis-braf.md), [Procedure/mii-exa-molgen-genomic-study-analysis-cornelia-de-lange](Procedure-mii-exa-molgen-genomic-study-analysis-cornelia-de-lange.md), [Procedure/mii-exa-molgen-genomic-study-analysis-trurisk-panel](Procedure-mii-exa-molgen-genomic-study-analysis-trurisk-panel.md), [Procedure/mii-exa-molgen-genomic-study-analysis-tso500-libprep](Procedure-mii-exa-molgen-genomic-study-analysis-tso500-libprep.md)... Show 4 more, [Procedure/mii-exa-molgen-genomic-study-analysis-tso500-sequencing](Procedure-mii-exa-molgen-genomic-study-analysis-tso500-sequencing.md), [Procedure/mii-exa-molgen-genomic-study-analysis-wes-bioinformatics](Procedure-mii-exa-molgen-genomic-study-analysis-wes-bioinformatics.md), [Procedure/mii-exa-molgen-genomic-study-analysis-wes-library-prep](Procedure-mii-exa-molgen-genomic-study-analysis-wes-library-prep.md) and [Procedure/mii-exa-molgen-genomic-study-analysis-wes-sequencing](Procedure-mii-exa-molgen-genomic-study-analysis-wes-sequencing.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Examples for this Profil: [Procedure/mii-exa-molgen-genomic-study-analysis-braf](Procedure-mii-exa-molgen-genomic-study-analysis-braf.md), [Procedure/mii-exa-molgen-genomic-study-analysis-cornelia-de-lange](Procedure-mii-exa-molgen-genomic-study-analysis-cornelia-de-lange.md), [Procedure/mii-exa-molgen-genomic-study-analysis-trurisk-panel](Procedure-mii-exa-molgen-genomic-study-analysis-trurisk-panel.md), [Procedure/mii-exa-molgen-genomic-study-analysis-tso500-libprep](Procedure-mii-exa-molgen-genomic-study-analysis-tso500-libprep.md)... Show 4 more, [Procedure/mii-exa-molgen-genomic-study-analysis-tso500-sequencing](Procedure-mii-exa-molgen-genomic-study-analysis-tso500-sequencing.md), [Procedure/mii-exa-molgen-genomic-study-analysis-wes-bioinformatics](Procedure-mii-exa-molgen-genomic-study-analysis-wes-bioinformatics.md), [Procedure/mii-exa-molgen-genomic-study-analysis-wes-library-prep](Procedure-mii-exa-molgen-genomic-study-analysis-wes-library-prep.md) and [Procedure/mii-exa-molgen-genomic-study-analysis-wes-sequencing](Procedure-mii-exa-molgen-genomic-study-analysis-wes-sequencing.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-genomic-study-analysis.json)
 
@@ -83,10 +71,6 @@ Diese Struktur ist abgeleitet von [GenomicStudyAnalysis](http://hl7.org/fhir/uv/
 
 Diese Struktur ist abgeleitet von [GenomicStudyAnalysis](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-study-analysis.html) 
 
-** Summary **
-
-Must-Support: 9 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -104,10 +88,6 @@ Diese Struktur ist abgeleitet von [GenomicStudyAnalysis](http://hl7.org/fhir/uv/
 #### Constraints
 
 Diese Struktur ist abgeleitet von [GenomicStudyAnalysis](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-study-analysis.html) 
-
-** Summary **
-
-Must-Support: 9 elements
 
  
 
@@ -133,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -169,7 +149,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -250,12 +230,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_GenomicStudyAnalysis",
   "title" : "MII PR MolGen Genomic Study Analysis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -281,7 +261,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden.",
+  "description" : "Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -289,6 +282,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

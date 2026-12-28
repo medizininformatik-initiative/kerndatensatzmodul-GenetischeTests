@@ -1,10 +1,6 @@
-# Family History - Sister with Retinal Disorder - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Family history: sister with retinal disorder (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Family History - Sister with Retinal Disorder**
-
-## Beispiel FamilyMemberHistory: Family History - Sister with Retinal Disorder
+## Beispiel FamilyMemberHistory: Family history: sister with retinal disorder (patient 1)
 
 -------
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.2
 
 **status**: Completed
 
-**patient**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**patient**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **date**: 2024-02-20
 
@@ -44,7 +40,7 @@ Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-fami
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-molgen-family-member-history-retinal",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.2"]
   },
   "status" : "completed",
   "patient" : {

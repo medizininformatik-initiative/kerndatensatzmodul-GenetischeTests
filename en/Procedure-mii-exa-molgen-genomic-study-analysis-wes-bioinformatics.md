@@ -1,10 +1,6 @@
-# WES Bioinformatics Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Genomic study analysis: bioinformatics (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **WES Bioinformatics Analysis**
-
-## Example Procedure: WES Bioinformatics Analysis
+## Example Procedure: Genomic study analysis: bioinformatics (WES case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md), [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1)
+Profile: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.2
 
 > **Genomic Study Analysis Input**
 * type: FASTQ files
@@ -26,7 +22,7 @@ Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molg
 
 **category**: Laboratory
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 
 
@@ -37,8 +33,7 @@ Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molg
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-analysis-wes-bioinformatics",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.2"]
   },
   "extension" : [{
     "extension" : [{

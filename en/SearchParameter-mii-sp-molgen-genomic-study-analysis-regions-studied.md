@@ -1,18 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-regions-studied - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen GenomicStudyAnalysis Regions Studied - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-molgen-genomic-study-analysis-regions-studied**
-
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-regions-studied 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-RegionsStudied | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-11-08 | *Computable Name*:SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied |
-
- 
-Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions. 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Regions Studied 
 
 
 
@@ -34,7 +22,7 @@ Finds analyses that actually examined a given gene or genomic region. This is wh
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds analyses that actually examined a given gene or genomic region. This is wh
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds analyses that actually examined a given gene or genomic region. This is wh
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-RegionsStudied",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_RegionsStudied",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds analyses that actually examined a given gene or genomic region. This is wh
     }]
   }],
   "description" : "Finds analyses that actually examined a given gene or genomic region. This is what distinguishes a variant that was not found from a region that was never examined: without it a query cannot tell the two apart. The value sits in the studied sub-extension of genomic-study-analysis-regions.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen, die ein bestimmtes Gen oder eine bestimmte genomische Region tatsächlich untersucht haben. Das unterscheidet eine nicht gefundene Variante von einer nie untersuchten Region: Ohne diesen Parameter kann eine Abfrage beides nicht auseinanderhalten. Der Wert steht in der Sub-Extension studied von genomic-study-analysis-regions."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds analyses that actually examined a given gene or genomic region. This is wh
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the gene or genomic region they examined.",
   "code" : "regions-studied",
   "base" : ["Procedure"],
   "type" : "token",

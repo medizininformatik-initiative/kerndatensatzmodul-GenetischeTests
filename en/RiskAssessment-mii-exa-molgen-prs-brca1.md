@@ -1,10 +1,6 @@
-# Polygener Risiko Score BRCA1 Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Polygenic risk score with a BRCA1 variant (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Polygener Risiko Score BRCA1 Variante**
-
-## Example RiskAssessment: Polygener Risiko Score BRCA1 Variante
+## Example RiskAssessment: Polygenic risk score with a BRCA1 variant (BRCA1 case)
 
 -------
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen-polygener-risiko-score.md) version: 2027.0.2
 
 **status**: Final
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 **occurrence**: 2022-11-01
 
@@ -38,11 +34,11 @@ Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molge
   "resourceType" : "RiskAssessment",
   "id" : "mii-exa-molgen-prs-brca1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score|2027.0.2"]
   },
   "status" : "final",
   "subject" : {
-    "reference" : "Patient/mii-exa-molgen-patient-2"
+    "reference" : "Patient/mii-exa-molgen-patient-brca1"
   },
   "occurrenceDateTime" : "2022-11-01",
   "basis" : [{
@@ -54,8 +50,8 @@ Profile: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molge
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
-          "code" : "414152003",
-          "display" : "European (ethnic group)"
+          "code" : "160513005",
+          "display" : "European origin (finding)"
         }],
         "text" : "Der verwendete Polygene Risikoscore wurde bisher nur für die europäische Bevölkerung bei Brustkrebs validiert."
       }

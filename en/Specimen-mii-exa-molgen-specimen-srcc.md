@@ -1,10 +1,6 @@
-# mii-exa-molgen-specimen-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# EDTA blood specimen 1 (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-specimen-srcc**
-
-## Example Specimen: mii-exa-molgen-specimen-srcc
+## Example Specimen: EDTA blood specimen 1 (SRCC case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
+Profile: [MII PR Biobank Specimen Bioprobe Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html)
 
 **identifier**: `https://www.charite.de/fhir/sid/bioproben`/00070024
 
@@ -20,7 +16,7 @@ Profile: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kernda
 
 **type**: Blood specimen with edetic acid (specimen)
 
-**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-srcc.md)
+**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual))](Patient-mii-exa-molgen-patient-srcc.md)
 
 **receivedTime**: 2022-11-30
 

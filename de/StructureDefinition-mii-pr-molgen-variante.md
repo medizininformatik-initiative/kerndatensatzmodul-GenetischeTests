@@ -1,29 +1,17 @@
-# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Variante**
+# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Variante 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_Variante |
-
- 
-Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.
 
 * Als Nomenklatur für Observation.component:cytogenetic-location.valueCodeableConcept kann das CodeSystem Cytogenetic (chromosome) location (NCBI/NLM) verwendet werden für das bislang keine Canonical URl existiert, aber eine OID `urn:oid:2.16.840.1.113883.6.335` aus HL7 Version 2.5.1 Implementation Guide: Laboratory Results Interface.
 * Die Beschreibung komplexer Varianten, z.B. die Abbildung von 'Compound Heterozygous', erfolgt über zwei Variant Instanzen, wie [hier](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes) beschrieben
 
-#### Empfehlung zu Referenzsequenzen
+### Empfehlung zu Referenzsequenzen
 
 Für die eindeutige und interoperable Darstellung von Varianten mittels HGVS-Nomenklatur wird die Verwendung von **MANE (Matched Annotation from NCBI and EMBL-EBI)** Transkripten empfohlen:
 
@@ -55,7 +43,7 @@ Das Profil ist abgeleitet vom Profil [Variant](http://hl7.org/fhir/uv/genomics-r
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
@@ -102,9 +90,9 @@ Beispiel 4: Variante BRCA1
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md), [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md), [MII PR MolGen Molekularer Biomarker](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md), [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) and [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
-* Examples for this Profile: [Observation/mii-exa-molgen-variante-1](Observation-mii-exa-molgen-variante-1.md), [Observation/mii-exa-molgen-variante-2](Observation-mii-exa-molgen-variante-2.md), [Observation/mii-exa-molgen-variante-brca1](Observation-mii-exa-molgen-variante-brca1.md), [Observation/mii-exa-molgen-variante-cnv-4](Observation-mii-exa-molgen-variante-cnv-4.md)... Show 3 more, [Observation/mii-exa-molgen-variante-comprehensive-pathogenic](Observation-mii-exa-molgen-variante-comprehensive-pathogenic.md), [Observation/mii-exa-molgen-variante-fgfr2-fusion](Observation-mii-exa-molgen-variante-fgfr2-fusion.md) and [Observation/mii-exa-molgen-variante-srcc-ctnna1](Observation-mii-exa-molgen-variante-srcc-ctnna1.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Refer to this Profil: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md), [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md), [MII PR MolGen Molekularer Biomarker](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md), [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) and [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
+* Examples for this Profil: [Observation/mii-exa-molgen-variante-1](Observation-mii-exa-molgen-variante-1.md), [Observation/mii-exa-molgen-variante-2](Observation-mii-exa-molgen-variante-2.md), [Observation/mii-exa-molgen-variante-brca1](Observation-mii-exa-molgen-variante-brca1.md), [Observation/mii-exa-molgen-variante-cnv-4](Observation-mii-exa-molgen-variante-cnv-4.md)... Show 3 more, [Observation/mii-exa-molgen-variante-comprehensive-pathogenic](Observation-mii-exa-molgen-variante-comprehensive-pathogenic.md), [Observation/mii-exa-molgen-variante-fgfr2-fusion](Observation-mii-exa-molgen-variante-fgfr2-fusion.md) and [Observation/mii-exa-molgen-variante-srcc-ctnna1](Observation-mii-exa-molgen-variante-srcc-ctnna1.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-variante.json)
 
@@ -132,11 +120,6 @@ Diese Struktur ist abgeleitet von [Variant](http://hl7.org/fhir/uv/genomics-repo
 
 Diese Struktur ist abgeleitet von [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) 
 
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 37 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -156,11 +139,6 @@ Diese Struktur ist abgeleitet von [Variant](http://hl7.org/fhir/uv/genomics-repo
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) 
-
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 37 elements
 
  
 
@@ -186,7 +164,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -222,7 +200,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -303,12 +281,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Variante",
   "title" : "MII PR MolGen Variante",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -334,7 +312,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.",
+  "description" : "This profile allows a complete description of the variant found, using properties from a wide range of test methods.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -342,6 +333,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the consistent exchange of genetic variants in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",
@@ -1013,7 +1005,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4",
+      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -1022,7 +1014,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
           },
           {
             "url" : "content",
-            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4"
+            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]

@@ -1,20 +1,16 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Familienanamnese/Familienanamnese---FamilyMemberHistory.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Details zur Krankengeschichte von verwandten Familienmitgliedern.
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Extensions
+### Extensions
 
 Dieses Profil verwendet drei spezifische Extensions für detaillierte Verwandtschaftsinformationen:
 
@@ -53,3 +49,7 @@ Detaillierte Dokumentation und Profile der Extensions finden Sie auf der extensi
 
 - [`mii-exa-molgen-family-member-history-1`](FamilyMemberHistory-mii-exa-molgen-family-member-history-1.html) — **Examples**
 - [`mii-exa-molgen-family-member-history-2`](FamilyMemberHistory-mii-exa-molgen-family-member-history-2.html)
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Familienanamnese/Familienanamnese---FamilyMemberHistory.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

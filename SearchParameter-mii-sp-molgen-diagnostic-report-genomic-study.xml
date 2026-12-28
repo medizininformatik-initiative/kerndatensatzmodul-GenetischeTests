@@ -11,7 +11,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.molgen"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot.1"/>
+        <valueString value="2027.0.2"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen"/>
@@ -21,9 +21,9 @@
     <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablesearchparameter"/>
   </meta>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: SearchParameter mii-sp-molgen-diagnostic-report-genomic-study</b></p><a name="mii-sp-molgen-diagnostic-report-genomic-study"> </a><a name="hcmii-sp-molgen-diagnostic-report-genomic-study"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablesearchparameter.html">CRMI Shareable SearchParameter</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablesearchparameter.html">CRMI Publishable SearchParameter</a></p></div><h2>SP_MII_MolGen_DiagnosticReport_GenomicStudy</h2><p>Parameter <code>genomic-study</code>:<code>reference</code></p><div><p>Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.</p>
-</div><table class="grid"><tr><td>Resource</td><td><a href="http://hl7.org/fhir/R4/diagnosticreport.html">DiagnosticReport</a></td></tr><tr><td>Expression</td><td><code>DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference').value</code></td></tr><tr><td>Target Resources</td><td><a href="http://hl7.org/fhir/R4/procedure.html">Procedure</a></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: SearchParameter mii-sp-molgen-diagnostic-report-genomic-study</b></p><a name="de-mii-sp-molgen-diagnostic-report-genomic-study"> </a><a name="de-hcmii-sp-molgen-diagnostic-report-genomic-study"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablesearchparameter.html">CRMI Shareable SearchParameter</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablesearchparameter.html">CRMI Publishable SearchParameter</a></p></div><h2>SP_MII_MolGen_DiagnosticReport_GenomicStudy</h2><p>Parameter <code>genomic-study</code>:<code>reference</code></p><div><p>Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.</p>
-</div><table class="grid"><tr><td>Resource</td><td><a href="http://hl7.org/fhir/R4/diagnosticreport.html">DiagnosticReport</a></td></tr><tr><td>Expression</td><td><code>DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference').value</code></td></tr><tr><td>Target Resources</td><td><a href="http://hl7.org/fhir/R4/procedure.html">Procedure</a></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: SearchParameter mii-sp-molgen-diagnostic-report-genomic-study</b></p><a name="mii-sp-molgen-diagnostic-report-genomic-study"> </a><a name="hcmii-sp-molgen-diagnostic-report-genomic-study"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablesearchparameter.html">CRMI Shareable SearchParameter</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablesearchparameter.html">CRMI Publishable SearchParameter</a></p></div><h2>SP_MII_MolGen_DiagnosticReport_GenomicStudy</h2><div><p>Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.</p>
+</div><table class="grid"><tr><td>Name</td><td><code>genomic-study</code></td></tr><tr><td>Type</td><td><a href="https://hl7.org/fhir/R4/search.html#reference"><code>reference</code></a></td></tr><tr><td>Resource</td><td><a href="http://hl7.org/fhir/R4/diagnosticreport.html">DiagnosticReport</a></td></tr><tr><td>Expression</td><td><code>DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference').value</code></td></tr><tr><td>Target Resources</td><td><a href="http://hl7.org/fhir/R4/procedure.html">Procedure</a></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: SearchParameter mii-sp-molgen-diagnostic-report-genomic-study</b></p><a name="de-mii-sp-molgen-diagnostic-report-genomic-study"> </a><a name="de-hcmii-sp-molgen-diagnostic-report-genomic-study"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablesearchparameter.html">CRMI Shareable SearchParameter</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablesearchparameter.html">CRMI Publishable SearchParameter</a></p></div><h2>SP_MII_MolGen_DiagnosticReport_GenomicStudy</h2><div><p>Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.</p>
+</div><table class="grid"><tr><td>Name</td><td><code>genomic-study</code></td></tr><tr><td>Type</td><td><a href="https://hl7.org/fhir/R4/search.html#reference"><code>reference</code></a></td></tr><tr><td>Resource</td><td><a href="http://hl7.org/fhir/R4/diagnosticreport.html">DiagnosticReport</a></td></tr><tr><td>Expression</td><td><code>DiagnosticReport.extension.where(url='http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-reference').value</code></td></tr><tr><td>Target Resources</td><td><a href="http://hl7.org/fhir/R4/procedure.html">Procedure</a></td></tr><tr><td>Multiples</td><td><ul><li>multipleAnd: It's up to the server whether the parameter may repeat in order to specify multiple values that must all be true</li><li>multipleOr: It's up to the server whether the parameter can have multiple values (separated by comma) where at least one must be true</li></ul></td></tr></table></div></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -42,7 +42,7 @@
     </valueCodeableConcept>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
+    <valueDate value="2026-12-18"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-author">
     <valueContactDetail>
@@ -104,11 +104,11 @@
     </valueCoding>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-GenomicStudy"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.2"/>
   <name value="SP_MII_MolGen_DiagnosticReport_GenomicStudy"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2024-11-08"/>
+  <date value="2026-12-28"/>
   <publisher value="Medizininformatik-Initiative">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">
@@ -130,7 +130,16 @@
       <value value="info@medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it."/>
+  <description value="Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Findet die Befundberichte, die aus einer bestimmten genomischen Studie hervorgegangen sind, also die Verbindung vom klinischen Bericht zurück zur zugrunde liegenden Untersuchung. Die Referenz steht in der Extension genomic-study-reference; DiagnosticReport hat dafür keinen Basis-Suchparameter."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -138,6 +147,7 @@
       <display value="Germany"/>
     </coding>
   </jurisdiction>
+  <purpose value="Enable searching for molecular genetic reports by the genomic study they result from."/>
   <code value="genomic-study"/>
   <base value="DiagnosticReport"/>
   <type value="reference"/>

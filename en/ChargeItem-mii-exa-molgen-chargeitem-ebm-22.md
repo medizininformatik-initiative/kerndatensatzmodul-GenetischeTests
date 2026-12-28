@@ -1,10 +1,6 @@
-# mii-exa-molgen-chargeitem-ebm-22 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Billing item EBM 11512: deletion and duplication analysis (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-chargeitem-ebm-22**
-
-## Example ChargeItem: mii-exa-molgen-chargeitem-ebm-22
+## Example ChargeItem: Billing item EBM 11512: deletion and duplication analysis (NIPBL case)
 
 -------
 
@@ -18,7 +14,7 @@ Profile: [ChargeItem für EBM-Ziffer als Abrechnungsposition](https://simplifier
 
 **code**: Gezielter Nachweis oder Ausschluss von krankheitsrelevanten oder krankheitsauslösenden großen Deletionen und/oder Duplikationen
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **quantity**: 6
 

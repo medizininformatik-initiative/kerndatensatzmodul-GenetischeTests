@@ -1,32 +1,20 @@
-# MII PR MolGen Familienanamnese - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Familienanamnese**
+# MII PR MolGen Familienanamnese - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Familienanamnese 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_Familienanamnese |
-
- 
-Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Details zur Krankengeschichte von verwandten Familienmitgliedern.
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
-#### Extensions
+### Extensions
 
 Dieses Profil verwendet drei spezifische Extensions für detaillierte Verwandtschaftsinformationen:
 
@@ -59,9 +47,9 @@ Detaillierte Dokumentation und Profile der Extensions finden Sie auf der extensi
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md)
-* Examples for this Profile: [FamilyMemberHistory/mii-exa-molgen-family-member-history-1](FamilyMemberHistory-mii-exa-molgen-family-member-history-1.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-2](FamilyMemberHistory-mii-exa-molgen-family-member-history-2.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-diabetes](FamilyMemberHistory-mii-exa-molgen-family-member-history-diabetes.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-mi](FamilyMemberHistory-mii-exa-molgen-family-member-history-mi.md)... Show 2 more, [FamilyMemberHistory/mii-exa-molgen-family-member-history-retinal](FamilyMemberHistory-mii-exa-molgen-family-member-history-retinal.md) and [FamilyMemberHistory/mii-exa-molgen-family-member-history-srcc](FamilyMemberHistory-mii-exa-molgen-family-member-history-srcc.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Refer to this Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md)
+* Examples for this Profil: [FamilyMemberHistory/mii-exa-molgen-family-member-history-1](FamilyMemberHistory-mii-exa-molgen-family-member-history-1.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-2](FamilyMemberHistory-mii-exa-molgen-family-member-history-2.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-diabetes](FamilyMemberHistory-mii-exa-molgen-family-member-history-diabetes.md), [FamilyMemberHistory/mii-exa-molgen-family-member-history-mi](FamilyMemberHistory-mii-exa-molgen-family-member-history-mi.md)... Show 2 more, [FamilyMemberHistory/mii-exa-molgen-family-member-history-retinal](FamilyMemberHistory-mii-exa-molgen-family-member-history-retinal.md) and [FamilyMemberHistory/mii-exa-molgen-family-member-history-srcc](FamilyMemberHistory-mii-exa-molgen-family-member-history-srcc.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-familienanamnese.json)
 
@@ -89,34 +77,6 @@ Diese Struktur ist abgeleitet von [FamilyMemberHistory](http://hl7.org/fhir/R4/f
 
 Diese Struktur ist abgeleitet von [FamilyMemberHistory](http://hl7.org/fhir/R4/familymemberhistory.html) 
 
-** Summary **
-
-Mandatory: 2 elements(15 nested mandatory elements)
- Must-Support: 40 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsverhaeltnis](StructureDefinition-mii-ex-molgen-verwandtschaftsverhaeltnis.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-familiare-linie](StructureDefinition-mii-ex-molgen-familiare-linie.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of FamilyMemberHistory.relationship.coding
-* The element 1 is sliced based on the value of FamilyMemberHistory.reasonCode.coding
-* The element 1 is sliced based on the value of FamilyMemberHistory.condition.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -136,34 +96,6 @@ Diese Struktur ist abgeleitet von [FamilyMemberHistory](http://hl7.org/fhir/R4/f
 #### Constraints
 
 Diese Struktur ist abgeleitet von [FamilyMemberHistory](http://hl7.org/fhir/R4/familymemberhistory.html) 
-
-** Summary **
-
-Mandatory: 2 elements(15 nested mandatory elements)
- Must-Support: 40 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-verwandtschaftsverhaeltnis](StructureDefinition-mii-ex-molgen-verwandtschaftsverhaeltnis.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-familiare-linie](StructureDefinition-mii-ex-molgen-familiare-linie.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of FamilyMemberHistory.relationship.coding
-* The element 1 is sliced based on the value of FamilyMemberHistory.reasonCode.coding
-* The element 1 is sliced based on the value of FamilyMemberHistory.condition.code.coding
 
  
 
@@ -189,7 +121,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -225,7 +157,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -306,12 +238,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Familienanamnese",
   "title" : "MII PR MolGen Familienanamnese",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -337,7 +269,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen.",
+  "description" : "This profile describes the family history of a patient in the context of genetic analyses.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Familienanamnese eines Patienten im Kontext von genetischen Analysen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -345,6 +290,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR FamilyMemberHistory resource for the exchange of family history data in the context of genetic analyses in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

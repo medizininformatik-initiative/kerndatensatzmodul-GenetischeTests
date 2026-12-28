@@ -1,22 +1,10 @@
-# MII PR MolGen Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Molekulare Konsequenz**
+# MII PR MolGen Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Molekulare Konsequenz 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_MolekulareKonsequenz |
-
- 
-Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene. 
-
 -------
 
-#### Description
+### Description
 
 This profile describes the molecular consequences of genetic variants. It is a new profile in STU3 that enables the downstream description of genetic changes and that was split out of the Variante profile.
 
@@ -28,7 +16,7 @@ The profile is derived from the profile [MolecularConsequence](http://hl7.org/fh
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
@@ -62,7 +50,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -88,7 +76,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -124,7 +112,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -205,12 +193,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_MolekulareKonsequenz",
   "title" : "MII PR MolGen Molekulare Konsequenz",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -236,7 +224,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene.",
+  "description" : "This profile describes the association between specific variants, haplotypes or genotypes and specific consequences at the molecular level.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt den Zusammenhang von bestimmten Varianten, Haplotypen oder Genotypen und bestimmten Konsequenzen auf molekularer Ebene."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -244,6 +245,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-mol
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the exchange of the molecular consequence of a genetic variant in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

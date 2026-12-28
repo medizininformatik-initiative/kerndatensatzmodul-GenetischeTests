@@ -1,10 +1,6 @@
-# CNV SMO Molekulare Konsequenz - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Molecular consequence of the SMO copy number variant (standalone, patient 2) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **CNV SMO Molekulare Konsequenz**
-
-## Example Observation: CNV SMO Molekulare Konsequenz
+## Example Observation: Molecular consequence of the SMO copy number variant (standalone, patient 2)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md), [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz|2027.0.0-ballot.1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz|2027.0.0-ballot.1), [Molecular Consequence](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-molecular-consequence.html) version: 3.0.0
+Profiles: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molgen-molekulare-konsequenz.md) version: 2027.0.2, [Molecular Consequence](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-molecular-consequence.html) version: 3.0.0
 
 **Related artifact**: No display for RelatedArtifact (type: citation; citation: Richards et al., Genet Med. 2015; 17:405-24; url: https://pubmed.ncbi.nlm.nih.gov/25741868/)
 
@@ -22,11 +18,11 @@ Profiles: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molge
 
 **code**: Molecular Consequence
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Medical record number: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **effective**: 2022-03-16
 
-**performer**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**performer**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 **derivedFrom**: [Observation Genetic variant assessment](Observation-mii-exa-molgen-variante-cnv-4.md)
 
@@ -45,8 +41,7 @@ Profiles: [MII PR MolGen Molekulare Konsequenz](StructureDefinition-mii-pr-molge
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-molekulare-konsequenz-cnv-4",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz",
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulare-konsequenz|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekulare-konsequenz|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-consequence|3.0.0"]
   },
   "extension" : [{

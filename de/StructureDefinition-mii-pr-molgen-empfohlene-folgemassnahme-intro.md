@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Therapieempfehlungen/EmpfohleneFolgemanahme-Task.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.
 
@@ -14,7 +10,7 @@ Das Profil ist abgeleitet vom Profil [Followup Recommendation](http://hl7.org/fh
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
@@ -49,3 +45,7 @@ Beispiel empfohlene Folgemaßnahme aus Risk-Panel Befund
 
 - [`mii-exa-molgen-folgemassnahme-1`](Task-mii-exa-molgen-folgemassnahme-1.html) — Beispiel empfohlene Folgemaßnahme aus BRAF Befund
 - [`mii-exa-molgen-folgemassnahme-brca1`](Task-mii-exa-molgen-folgemassnahme-brca1.html) — Beispiel empfohlene Folgemaßnahme aus Risk-Panel Befund
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Therapieempfehlungen/EmpfohleneFolgemanahme-Task.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

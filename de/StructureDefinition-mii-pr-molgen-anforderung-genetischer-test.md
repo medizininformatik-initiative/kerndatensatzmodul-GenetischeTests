@@ -1,28 +1,16 @@
-# MII PR MolGen Anforderung genetischer Test - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Anforderung genetischer Test**
+# MII PR MolGen Anforderung genetischer Test - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Anforderung genetischer Test 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_AnforderungGenetischerTest |
-
- 
-Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.
 
 In der Anforderung können auch ein oder mehrere bekannte Symptome über das reasonReference Element als ['Phenotypic Features'](https://build.fhir.org/ig/HL7/phenomics-exchange-ig/branches/v0.1.0/StructureDefinition-PhenotypicFeature.html), die in GA4GH's Phenopackets IG profiliert sind, angegeben werden.
 
-#### Profil
+### Profil
 
 -------
 
@@ -38,7 +26,7 @@ Anforderung 1 - BRAF
 
 -------
 
-Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 
 -------
 
@@ -46,7 +34,7 @@ Anforderung 2 - NIPBL
 
 -------
 
-Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 
 -------
 
@@ -57,14 +45,14 @@ Beispiel der Anforderung für das Risk-Panel
 > **Von der Migration geschrieben, nicht aus der Quelle übernommen.** Der Simplifier-Leitfaden hat diese Beispiele auf dieser Seite eingebettet; der IG Publisher rendert jedes auf einer eigenen Seite. Sie stehen deshalb hier als Links, in der Reihenfolge der Quelle und mit deren Bildunterschriften. Es wurde nichts ergänzt und nichts weggelassen.
 
 * [`mii-exa-molgen-anforderung-1`](ServiceRequest-mii-exa-molgen-anforderung-1.md) — Anforderung 1 - BRAF
-* [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.md) — Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+* [`mii-exa-molgen-specimen-1`](Specimen-mii-exa-molgen-specimen-1.md) — Beispiel des in der Anforderung 1 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 * [`mii-exa-molgen-anforderung-2`](ServiceRequest-mii-exa-molgen-anforderung-2.md) — Anforderung 2 - NIPBL
-* [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.md) — Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Profil des MII Moduls Biobank.
+* [`mii-exa-molgen-specimen-2`](Specimen-mii-exa-molgen-specimen-2.md) — Beispiel des in der Anforderung 2 referenzierten Specimens (Probe) basierend auf dem Kernprofil Specimen (`SpecimenCore`) des MII Moduls Biobank, das mit dem Paket des MII Basismoduls ausgeliefert wird.
 
 **Usages:**
 
-* Examples for this Profile: [ServiceRequest/mii-exa-molgen-anforderung-1](ServiceRequest-mii-exa-molgen-anforderung-1.md), [ServiceRequest/mii-exa-molgen-anforderung-2](ServiceRequest-mii-exa-molgen-anforderung-2.md), [ServiceRequest/mii-exa-molgen-anforderung-fgfr2-fusion](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md), [ServiceRequest/mii-exa-molgen-anforderung-srcc](ServiceRequest-mii-exa-molgen-anforderung-srcc.md)... Show 2 more, [ServiceRequest/mii-exa-molgen-anforderung-trurisk-panel](ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.md) and [ServiceRequest/mii-exa-molgen-anforderung-wes](ServiceRequest-mii-exa-molgen-anforderung-wes.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-molgen-anforderung-1](ServiceRequest-mii-exa-molgen-anforderung-1.md), [ServiceRequest/mii-exa-molgen-anforderung-2](ServiceRequest-mii-exa-molgen-anforderung-2.md), [ServiceRequest/mii-exa-molgen-anforderung-fgfr2-fusion](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md), [ServiceRequest/mii-exa-molgen-anforderung-srcc](ServiceRequest-mii-exa-molgen-anforderung-srcc.md)... Show 2 more, [ServiceRequest/mii-exa-molgen-anforderung-trurisk-panel](ServiceRequest-mii-exa-molgen-anforderung-trurisk-panel.md) and [ServiceRequest/mii-exa-molgen-anforderung-wes](ServiceRequest-mii-exa-molgen-anforderung-wes.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.json)
 
@@ -90,22 +78,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Must-Support: 10 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MolGen Familienanamnese (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)](StructureDefinition-mii-pr-molgen-familienanamnese.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -123,22 +95,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Must-Support: 10 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MolGen Familienanamnese (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese)](StructureDefinition-mii-pr-molgen-familienanamnese.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
 
  
 
@@ -164,7 +120,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -200,7 +156,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -281,12 +237,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_AnforderungGenetischerTest",
   "title" : "MII PR MolGen Anforderung genetischer Test",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -312,7 +268,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst.",
+  "description" : "The laboratory order or request that triggers the genetic test.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Der Laborauftrag oder die Anfrage, die die Durchführung des genetischen Tests auslöst."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -320,6 +289,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR ServiceRequest resource for the request of a genetic test in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

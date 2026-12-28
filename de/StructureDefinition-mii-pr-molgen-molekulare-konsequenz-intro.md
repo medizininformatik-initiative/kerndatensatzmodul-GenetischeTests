@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeImplikationen/MolekulareKonsequenz-Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die molekularen Konsequenzen von genetischen Varianten. Es ist ein neues Profil in STU3, das die downstream-Beschreibung von genetischen Änderungen ermöglicht und aus dem Variante-Profil ausgegliedert wurde.
 
@@ -16,7 +12,7 @@ Das Profil ist abgeleitet vom Profil [MolecularConsequence](http://hl7.org/fhir/
 
 ---
 
-#### Profil
+### Profil
 
 ---
 | FHIR-Element | Logischer Datensatz |
@@ -53,3 +49,7 @@ Beispiel 2: MolekulareKonsequenz für NIPBL-Variante
 
 - [`mii-exa-molgen-molekulare-konsequenz-1`](Observation-mii-exa-molgen-molekulare-konsequenz-1.html) — Beispiel 1: MolekulareKonsequenz für BRAF-Variante
 - [`mii-exa-molgen-molekulare-konsequenz-2`](Observation-mii-exa-molgen-molekulare-konsequenz-2.html) — Beispiel 2: MolekulareKonsequenz für NIPBL-Variante
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeImplikationen/MolekulareKonsequenz-Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

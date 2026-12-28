@@ -1,18 +1,6 @@
-# MII VS MolGen Family Member SNOMED - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MolGen Family Member SNOMED**
+# MII VS MolGen Family Member SNOMED - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## ValueSet: MII VS MolGen Family Member SNOMED 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-family-member-snomed | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_VS_MolGen_FamilyMember_SNOMED |
-
- 
-The ValueSet contains codes for related family member types from SNOMED CT. 
 
  **References** 
 
@@ -48,7 +36,7 @@ The ValueSet contains codes for related family member types from SNOMED CT.
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -82,10 +70,6 @@ The ValueSet contains codes for related family member types from SNOMED CT.
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +144,22 @@ The ValueSet contains codes for related family member types from SNOMED CT.
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-family-member-snomed",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_VS_MolGen_FamilyMember_SNOMED",
   "title" : "MII VS MolGen Family Member SNOMED",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -197,7 +185,20 @@ The ValueSet contains codes for related family member types from SNOMED CT.
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "The ValueSet contains codes for related family member types from SNOMED CT.",
+  "description" : "Value set with the SNOMED CT codes for the types of related family members.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet mit den SNOMED-CT-Codes für die Arten verwandter Familienangehöriger."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,6 +206,8 @@ The ValueSet contains codes for related family member types from SNOMED CT.
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Include SNOMED CT concepts used to represent the types of related family members.",
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",

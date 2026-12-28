@@ -1,10 +1,6 @@
-# Ion Chef System - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Ion Chef library preparation system (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Ion Chef System**
-
-## Example Device: Ion Chef System
+## Example Device: Ion Chef library preparation system (WES case)
 
 -------
 

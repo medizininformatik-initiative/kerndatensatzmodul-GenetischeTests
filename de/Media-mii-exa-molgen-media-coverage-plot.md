@@ -1,10 +1,6 @@
-# Coverage Plot - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Coverage plot (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Coverage Plot**
-
-## Beispiel Media: Coverage Plot
+## Beispiel Media: Coverage plot (WES case)
 
 -------
 
@@ -16,7 +12,7 @@
 
 **type**: Image
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **created**: 2024-01-20 10:00:00+0100
 

@@ -1,18 +1,6 @@
-# mii-sp-molgen-diagnostic-report-recommended-action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen DiagnosticReport Recommended Action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-molgen-diagnostic-report-recommended-action**
-
-## SearchParameter: mii-sp-molgen-diagnostic-report-recommended-action 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-RecommendedAction | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-11-08 | *Computable Name*:SP_MII_MolGen_DiagnosticReport_RecommendedAction |
-
- 
-Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result. 
+## SearchParameter: MII SP MolGen DiagnosticReport Recommended Action 
 
 
 
@@ -34,7 +22,7 @@ Finds the reports that recommend a given follow-up action, such as a confirmator
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds the reports that recommend a given follow-up action, such as a confirmator
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds the reports that recommend a given follow-up action, such as a confirmator
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-RecommendedAction",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_DiagnosticReport_RecommendedAction",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds the reports that recommend a given follow-up action, such as a confirmator
     }]
   }],
   "description" : "Finds the reports that recommend a given follow-up action, such as a confirmatory test or a therapy recommendation. The reference sits in the recommended-action extension and is not reachable through DiagnosticReport.result.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet die Befundberichte, die eine bestimmte Folgemaßnahme empfehlen, etwa einen Bestätigungstest oder eine Therapieempfehlung. Die Referenz steht in der Extension recommended-action und ist über DiagnosticReport.result nicht erreichbar."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds the reports that recommend a given follow-up action, such as a confirmator
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for molecular genetic reports by the follow-up action they recommend.",
   "code" : "recommended-action",
   "base" : ["DiagnosticReport"],
   "type" : "reference",

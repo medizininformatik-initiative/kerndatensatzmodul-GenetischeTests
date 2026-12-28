@@ -1,10 +1,6 @@
-# mii-exa-molgen-specimen-brca1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Breast tissue specimen (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-specimen-brca1**
-
-## Beispiel Specimen: mii-exa-molgen-specimen-brca1
+## Beispiel Specimen: Breast tissue specimen (BRCA1 case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
+Profil: [MII PR Biobank Specimen Bioprobe Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html)
 
 **identifier**: `https://www.charite.de/fhir/sid/bioproben`/specimen_03
 
@@ -20,7 +16,7 @@ Profile: [MII PR Biobank Specimen Bioprobe Core](file:///home/runner/work/kernda
 
 **type**: Tissue specimen from breast (specimen)
 
-**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-brca1.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Krankenaktennummer: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 **receivedTime**: 2022-11-01
 

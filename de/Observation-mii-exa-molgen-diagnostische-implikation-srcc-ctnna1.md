@@ -1,10 +1,6 @@
-# mii-exa-molgen-diagnostische-implikation-srcc-ctnna1 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Diagnostic implication of the CTNNA1 variant (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-diagnostische-implikation-srcc-ctnna1**
-
-## Beispiel Observation: mii-exa-molgen-diagnostische-implikation-srcc-ctnna1
+## Beispiel Observation: Diagnostic implication of the CTNNA1 variant (SRCC case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.0-ballot.1, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
+Profils: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md) version: 2027.0.2, [Diagnostic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-diagnostic-implication.html) version: 3.0.0
 
 **Related artifact**: No display for RelatedArtifact (type: citation; citation: ClinGen; url: https://search.clinicalgenome.org/kb/gene-dosage/HGNC:2509)
 
@@ -22,11 +18,11 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
 
 **code**: Diagnostic Implication
 
-**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-srcc.md)
+**subject**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual))](Patient-mii-exa-molgen-patient-srcc.md)
 
 **effective**: 2022-11-30
 
-**performer**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**performer**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 **derivedFrom**: [Observation Genetic variant assessment](Observation-mii-exa-molgen-variante-srcc-ctnna1.md)
 
@@ -34,7 +30,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
 
 > **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
 
-> **component****code**: Associated phenotype**value**: Hereditary diffuse carcinoma of stomach (disorder)
+> **component****code**: Associated phenotype**value**: Hereditary diffuse carcinoma of stomach
 
 
 
@@ -45,7 +41,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-diagnostische-implikation-srcc-ctnna1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/diagnostic-implication|3.0.0"]
   },
   "extension" : [{
@@ -122,7 +118,7 @@ Profiles: [MII PR MolGen Diagnostische Implikation](StructureDefinition-mii-pr-m
       "coding" : [{
         "system" : "http://snomed.info/sct",
         "code" : "716859000",
-        "display" : "Hereditary diffuse carcinoma of stomach (disorder)"
+        "display" : "Hereditary diffuse carcinoma of stomach"
       }]
     }
   }]

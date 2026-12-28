@@ -1,22 +1,10 @@
-# MII PR MolGen Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Genomic Study Analysis**
+# MII PR MolGen Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Genomic Study Analysis 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_GenomicStudyAnalysis |
-
- 
-Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden. 
-
 -------
 
-#### Description
+### Description
 
 This profile describes a Genomic Study Analysis as a Procedure resource for the detailed documentation of the analysis steps within a genomic investigation. It works in conjunction with the GenomicStudy profile and follows the requirements of Clinical Genomics Reporting STU3.
 
@@ -28,11 +16,11 @@ The profile is derived from the profile [GenomicStudyAnalysis](http://hl7.org/fh
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
-#### Must Support elements
+### Must Support elements
 
 | | | |
 | :--- | :--- | :--- |
@@ -63,7 +51,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -89,7 +77,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -125,7 +113,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -206,12 +194,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_GenomicStudyAnalysis",
   "title" : "MII PR MolGen Genomic Study Analysis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -237,7 +225,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden.",
+  "description" : "Genomic Study Analysis is a profile that describes the performance of concrete molecular genetic methods and assays. It is derived from the GenomicStudyAnalysis profile of the Genomics Reporting IG. It is more precise than the former UntersuchteRegion profile, because it states clearly which regions were examined with which assay and which areas were callable or non-callable. This allows a more accurate quality assessment and interpretation of the results, in particular of negative findings.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Genomic Study Analysis ist ein Profil, das die Durchführung von konkreten molekulargenetischen Methoden und Assays beschreibt. Es ist vom GenomicStudyAnalysis-Profil aus dem Genomics Reporting IG abgeleitet. Die Darstellung über GenomicStudyAnalysis ist präziser als die vorherige UntersuchteRegion, da sie eine klare Repräsentation ermöglicht, welche Regionen mit welchem Assay untersucht wurden und welche Bereiche callable bzw. nicht-callable waren. Dies ermöglicht eine genauere Qualitätsbewertung und Interpretation der Ergebnisse, insbesondere bei negativen Befunden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -245,6 +246,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Procedure resource for the documentation of a single genomic analysis, with its method, specimen, device and regions studied, in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

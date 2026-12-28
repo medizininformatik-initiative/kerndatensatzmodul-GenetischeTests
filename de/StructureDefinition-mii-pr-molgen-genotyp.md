@@ -1,22 +1,10 @@
-# MII PR MolGen Genotyp - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Genotyp**
+# MII PR MolGen Genotyp - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Genotyp 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_Genotyp |
-
- 
-Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.
 
@@ -28,7 +16,7 @@ Das Profil ist abgeleitet vom Profil [Genotype](http://hl7.org/fhir/uv/genomics-
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
@@ -50,9 +38,9 @@ Beispiel 1: BRAF
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md)
-* Examples for this Profile: [Observation/mii-exa-molgen-genotyp-1](Observation-mii-exa-molgen-genotyp-1.md), [Observation/mii-exa-molgen-genotyp-2](Observation-mii-exa-molgen-genotyp-2.md) and [Observation/mii-exa-molgen-genotyp-brca1](Observation-mii-exa-molgen-genotyp-brca1.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Refer to this Profil: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md)
+* Examples for this Profil: [Observation/mii-exa-molgen-genotyp-1](Observation-mii-exa-molgen-genotyp-1.md), [Observation/mii-exa-molgen-genotyp-2](Observation-mii-exa-molgen-genotyp-2.md) and [Observation/mii-exa-molgen-genotyp-brca1](Observation-mii-exa-molgen-genotyp-brca1.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-genotyp.json)
 
@@ -78,11 +66,6 @@ Diese Struktur ist abgeleitet von [Genotype](http://hl7.org/fhir/uv/genomics-rep
 
 Diese Struktur ist abgeleitet von [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 14 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -100,11 +83,6 @@ Diese Struktur ist abgeleitet von [Genotype](http://hl7.org/fhir/uv/genomics-rep
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Genotype](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genotype.html) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 14 elements
 
  
 
@@ -130,7 +108,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -166,7 +144,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -247,12 +225,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Genotyp",
   "title" : "MII PR MolGen Genotyp",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -278,7 +256,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.",
+  "description" : "This profile describes the determination of a specific genotype on the basis of one or more variants or haplotypes.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -286,6 +277,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the exchange of genotypes in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

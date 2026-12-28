@@ -1,10 +1,6 @@
-# Genomic Study Analysis TruRisk Panel v3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Genomic study analysis of the TruRisk panel v3 (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Genomic Study Analysis TruRisk Panel v3**
-
-## Example Procedure: Genomic Study Analysis TruRisk Panel v3
+## Example Procedure: Genomic study analysis of the TruRisk panel v3 (BRCA1 case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md), [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1)
+Profile: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.2
 
 **Genomic Study Analysis Specimen**: [Specimen: identifier = https://www.charite.de/fhir/sid/bioproben#specimen_03; status = available; type = Tissue specimen from breast (specimen); receivedTime = 2022-11-01](Specimen-mii-exa-molgen-specimen-brca1.md)
 
@@ -44,7 +40,7 @@ Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molg
 
 **category**: Laboratory
 
-**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient-brca1.md)
+**subject**: [Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 9166147031 (use: usual))](Patient-mii-exa-molgen-patient-brca1.md)
 
 
 
@@ -55,8 +51,7 @@ Profiles: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molg
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-analysis-trurisk-panel",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis",
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genomic-study-analysis|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen",

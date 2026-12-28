@@ -1,10 +1,6 @@
-# mii-exa-molgen-befundbericht-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Report: pathogenic CTNNA1 variant in gastric signet ring cell carcinoma (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-befundbericht-srcc**
-
-## Example DiagnosticReport: mii-exa-molgen-befundbericht-srcc
+## Example DiagnosticReport: Report: pathogenic CTNNA1 variant in gastric signet ring cell carcinoma (SRCC case)
 
 -------
 
@@ -12,14 +8,14 @@
 
 -------
 
-Profiles: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.0-ballot.1, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
+Profiles: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.2, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
 
-## Genetic analysis report (Genetics) 
+### Genetic analysis report (Genetics) 
 
 | | |
 | :--- | :--- |
-| Subject | Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, )) |
-| Performer | [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
+| Subject | Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual)) |
+| Performer | [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
 
 **Report Details**
 
@@ -43,7 +39,7 @@ Nachweis der pathogenen Variante im CTNNA1-Gen.
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-molgen-befundbericht-srcc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"]
   },
   "extension" : [{

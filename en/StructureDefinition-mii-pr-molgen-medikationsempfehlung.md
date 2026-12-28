@@ -1,22 +1,10 @@
-# MII PR MolGen Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Medikationsempfehlung**
+# MII PR MolGen Medikationsempfehlung - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Medikationsempfehlung 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_Medikationsempfehlung |
-
- 
-Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen. 
-
 -------
 
-#### Description
+### Description
 
 The profile of this Task resource serves to propose medication-based measures on the basis of the genetic results.
 
@@ -26,7 +14,7 @@ The profile is derived from the profile [Medication Recommendation](http://hl7.o
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
@@ -58,7 +46,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -84,7 +72,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -120,7 +108,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -201,12 +189,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/medikationsempfehlung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Medikationsempfehlung",
   "title" : "MII PR MolGen Medikationsempfehlung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -232,7 +220,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das Profil dieser Task Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamanetöse Maßnahmen vorzuschlagen.",
+  "description" : "This profile of the Task resource is used to propose medication-related measures on the basis of the genetic results.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil der Task-Ressource dient dazu, auf der Grundlage der genetischen Ergebnisse medikamentöse Maßnahmen vorzuschlagen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -240,6 +241,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-med
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Task resource for the exchange of medication recommendations derived from genetic findings in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

@@ -1,32 +1,20 @@
-# MII PR MolGen Polygener Risiko Score - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Polygener Risiko Score**
+# MII PR MolGen Polygener Risiko Score - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Polygener Risiko Score 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_PolygenerRisikoScore |
-
- 
-Profil für Polygenen Risiko Score 
-
 -------
 
-#### Description
+### Description
 
 A polygenic risk score (PRS), sometimes also referred to as a polygenic score (PGS) or genetic risk score (GRS), is an estimate of an individual's genetic risk for a particular trait, obtained by aggregating and quantifying the effects of many commonly occurring variants (usually defined as a minor allele frequency of ≥1%) across the genome.
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
-#### Extension
+### Extension
 
 **Einflussfaktor** (influencing factor)
 
@@ -57,7 +45,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -83,7 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -119,7 +107,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -200,12 +188,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/polygener-risiko-score",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_PolygenerRisikoScore",
   "title" : "MII PR MolGen Polygener Risiko Score",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -231,7 +219,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Profil für Polygenen Risiko Score",
+  "description" : "This profile describes a polygenic risk score, a risk estimate for a disease that is calculated from many genetic variants.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt einen polygenen Risiko-Score, eine aus vielen genetischen Varianten berechnete Risikoschätzung für eine Erkrankung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -239,6 +240,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-pol
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR RiskAssessment resource for the exchange of polygenic risk scores in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

@@ -1,17 +1,6 @@
-# MII EX MolGen Empfohlene Maßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX MolGen Empfohlene Maßnahme**
+# MII EX MolGen Empfohlene Maßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Extension: MII EX MolGen Empfohlene Maßnahme 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_EX_MolGen_EmpfohleneMassnahme |
-
-Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.
 
 **Context of Use**
 
@@ -30,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-recommended-action.html) 
 
@@ -38,11 +27,7 @@ Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/gen
 
 Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-recommended-action.html) 
 
-** Summary **
-
-Simple Extension with the type Reference: Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-recommended-action.html) 
 
@@ -51,10 +36,6 @@ Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/gen
 #### Constraints
 
 Diese Struktur ist abgeleitet von [RecommendedAction](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-recommended-action.html) 
-
-** Summary **
-
-Simple Extension with the type Reference: Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.
 
  
 
@@ -80,7 +61,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -116,7 +97,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -197,12 +178,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_EX_MolGen_EmpfohleneMassnahme",
   "title" : "MII EX MolGen Empfohlene Maßnahme",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -228,7 +209,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird.",
+  "description" : "This extension refers to a proposed action that is recommended on the basis of the results of the report.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -236,6 +230,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Represent the reference from a molecular genetic report to an action that is recommended on the basis of its results.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",
@@ -259,7 +254,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-molge
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MolGen Empfohlene Maßnahme",
-      "definition" : "Die Extension verweist auf eine vorgeschlagene Maßnahme, die auf der Grundlage der Ergebnisse des Befundberichts empfohlen wird."
+      "definition" : "This extension refers to a proposed action that is recommended on the basis of the results of the report."
     },
     {
       "id" : "Extension.value[x]",

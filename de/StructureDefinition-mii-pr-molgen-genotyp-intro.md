@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Genotyp---Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die Feststellung eines bestimmten Genotyps auf der Grundlage einer oder mehrerer Varianten oder Haplotypen.
 
@@ -16,7 +12,7 @@ Das Profil ist abgeleitet vom Profil [Genotype](http://hl7.org/fhir/uv/genomics-
 
 ---
 
-#### Profil
+### Profil
 
 ---
 | FHIR-Element | Logischer Datensatz |
@@ -48,3 +44,7 @@ Beispiel 1: BRAF
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-genotyp-1`](Observation-mii-exa-molgen-genotyp-1.html) — Beispiel 1: BRAF
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Genotyp---Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

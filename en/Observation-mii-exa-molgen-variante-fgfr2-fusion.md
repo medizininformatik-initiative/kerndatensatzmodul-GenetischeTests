@@ -1,10 +1,6 @@
-# Variante FGFR2-DBP Fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# FGFR2-DBP fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Variante FGFR2-DBP Fusion**
-
-## Example Observation: Variante FGFR2-DBP Fusion
+## Example Observation: FGFR2-DBP fusion (FGFR2 fusion case)
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.2, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
-**basedOn**: [ServiceRequest Molecular genetic test (procedure)](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md)
+**basedOn**: [ServiceRequest Therapierelevante genetische Veränderungen bei Intrahepatischem Gallengangskarzinom](ServiceRequest-mii-exa-molgen-anforderung-fgfr2-fusion.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 **code**: Genetic variant assessment
 
-**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
+**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized: 3337167192 (use: usual))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
 
 **effective**: 2022-11-30
 
@@ -45,7 +41,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "basedOn" : [{

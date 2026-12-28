@@ -1,10 +1,6 @@
-# Variante SMO CNV - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# SMO copy number variant (standalone, patient 2) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Variante SMO CNV**
-
-## Beispiel Observation: Variante SMO CNV
+## Beispiel Observation: SMO copy number variant (standalone, patient 2)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.2, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 **code**: Genetic variant assessment
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **effective**: 2022-03-16
 
@@ -53,7 +49,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-cnv-4",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "status" : "final",

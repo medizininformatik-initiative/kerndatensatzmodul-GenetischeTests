@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1</title>
+    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,13 +64,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"12"}
-    h3,h4,h5,h6{--heading-prefix:"12"}</style>
+    <style type="text/css">h2{--heading-prefix:"13"}
+    h3,h4,h5,h6{--heading-prefix:"13"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.2 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -215,6 +218,7 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="value-sets.html">ValueSets</a></li>
+      <li><a href="code-systems.html">CodeSystems</a></li>
       <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
@@ -240,18 +244,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -262,7 +268,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
@@ -285,11 +291,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht (v2027.0.0-ballot.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht (v2027.0.2: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -304,13 +318,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-
-Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.
-
-</p>
-
 <!-- markdownlint-disable MD041 -->
 <!-- Migriert aus dem Simplifier-Leitfaden ReleaseNotes.page.md
      (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
@@ -363,7 +370,7 @@ Datenschutz bekommen immer einen eigenen, so benannten Block — sie müssen auf
 sein, ohne dass man thematische Abschnitte danach durchsucht. Bisher gab es keine.</p>
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
+<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
 <p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
 er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>
@@ -409,6 +416,284 @@ werden können.</p>
 
 <hr />
 
+<h4 id="version-202702">Version 2027.0.2</h4>
+
+<p><strong>Datum:</strong> 2026-12-28 · <strong>Release</strong></p>
+
+<p>Die publizierte Fassung des 2027er-Release. Die formale Freigabe erfolgte am 2026-12-18
+und gilt unverändert. Gegenüber 2027.0.1 korrigiert diese Version das Logical Model und
+mehrere Beispiele und erneuert zwei Terminologie-Pins; kein Profil, keine Extension, kein
+ValueSet und kein SearchParameter weicht ab, abgesehen von der Version, die jedes
+Artefakt trägt (<code class="language-plaintext highlighter-rouge">2027.0.2</code>).</p>
+
+<h5 id="geändert">Geändert</h5>
+
+<ul>
+  <li><strong>Logical Model:</strong> <code class="language-plaintext highlighter-rouge">ZuTestendeGene</code>, <code class="language-plaintext highlighter-rouge">EinheitlicherBewertungsmassstab</code> und
+<code class="language-plaintext highlighter-rouge">Anforderungstext</code> sind direkte Kinder von <code class="language-plaintext highlighter-rouge">Anforderung</code>. Sie hingen unter
+<code class="language-plaintext highlighter-rouge">Anforderung.Anforderer</code>, das eine Referenz ist und keine Kindelemente tragen kann. Ihre
+Pfade ändern sich von <code class="language-plaintext highlighter-rouge">Anforderung.Anforderer.&lt;Name&gt;</code> zu <code class="language-plaintext highlighter-rouge">Anforderung.&lt;Name&gt;</code>; die
+Mappings bleiben gleich.</li>
+  <li><strong>Gepinnte Terminologieversionen:</strong> HGNC <code class="language-plaintext highlighter-rouge">20260707</code> (bisher <code class="language-plaintext highlighter-rouge">20250704</code>) und Human
+Phenotype Ontology <code class="language-plaintext highlighter-rouge">20260623</code> (bisher <code class="language-plaintext highlighter-rouge">20250303</code>). Der MII-Terminologieserver führt die
+2025er-Versionen nicht mehr. Die Sequence Ontology bleibt bei <code class="language-plaintext highlighter-rouge">20241118</code>.</li>
+</ul>
+
+<h5 id="behoben">Behoben</h5>
+
+<ul>
+  <li><strong>Beispiele nannten Profile, die es nicht gibt.</strong> 21 Beispiele trugen in
+<code class="language-plaintext highlighter-rouge">meta.profile</code> die Canonicals <code class="language-plaintext highlighter-rouge">…/StructureDefinition/genomic-study</code>,
+<code class="language-plaintext highlighter-rouge">genomic-study-analysis</code> und <code class="language-plaintext highlighter-rouge">molekulare-konsequenz</code> ohne das Präfix <code class="language-plaintext highlighter-rouge">mii-pr-molgen-</code>.
+Der Validator hat die Profilprüfung für sie übersprungen. Sie nennen jetzt die
+tatsächlichen Canonicals und validieren gegen ihre Profile.</li>
+  <li><strong>KMT2A-Variante des WES-Falls.</strong> <code class="language-plaintext highlighter-rouge">c.3463C&gt;T</code>, <code class="language-plaintext highlighter-rouge">p.(Arg1155Ter)</code> widersprach der
+Referenzsequenz: An c.3463 steht ein T, und Codon 1155 ist Cystein. Das Beispiel trägt
+jetzt <code class="language-plaintext highlighter-rouge">NM_001197104.2:c.3451C&gt;T</code>, <code class="language-plaintext highlighter-rouge">p.(Arg1151Ter)</code>, auf dem MANE-Select-Transkript, im
+Einzelbeispiel wie im Bundle.</li>
+  <li><strong>Zurückgezogene Codes in Beispielen:</strong> SNOMED CT <code class="language-plaintext highlighter-rouge">395507008</code> → <code class="language-plaintext highlighter-rouge">1371409000</code>
+(Frühgeborenes), <code class="language-plaintext highlighter-rouge">414152003</code> → <code class="language-plaintext highlighter-rouge">160513005</code> (europäische Herkunft) und der
+Identifier-Typ <code class="language-plaintext highlighter-rouge">GKV</code> → <code class="language-plaintext highlighter-rouge">KVZ10</code> an den Krankenversichertennummern dreier Patienten.</li>
+  <li><strong>Link auf Clinical Genomics Reporting STU2</strong> auf der Seite <em>STU2 nach STU3</em>, den die
+Linkprüfung als nicht auflösbar gemeldet hat.</li>
+</ul>
+
+<h4 id="version-202701">Version 2027.0.1</h4>
+
+<p><strong>Datum:</strong> 2026-12-18 · <strong>Release</strong> (nicht formal publiziert, siehe 2027.0.2)</p>
+
+<p>Gedacht als publizierte Fassung des 2027er-Release. Sie enthält den Inhalt von 2027.0.0
+unverändert: Kein Profil, keine Extension, kein ValueSet, kein SearchParameter, weder das
+Logical Model noch ein Beispiel weicht ab, abgesehen von der Version, die jedes Artefakt
+trägt (<code class="language-plaintext highlighter-rouge">2027.0.1</code>).</p>
+
+<p>Version 2027.0.0 wurde am selben Tag getaggt und auf GitHub veröffentlicht, ließ sich
+aber nicht formal publizieren: Der IG Publisher weist Narrativ-Quelldateien zurück, die
+mit einem HTML-Kommentar beginnen, und das taten die Einführungstexte der Profile. Die
+Kommentare stehen jetzt am Ende dieser Dateien; die gerenderten Seiten sind unverändert.
+Was das 2027er-Release gegenüber 2027.0.0-ballot.1 ändert, steht unten unter 2027.0.0.</p>
+
+<h4 id="version-202700">Version 2027.0.0</h4>
+
+<p><strong>Datum:</strong> 2026-12-18 · <strong>Release</strong> (nicht formal publiziert, siehe 2027.0.1)</p>
+
+<p>Das Release der 2027er-Linie. Es stellt das Modul auf die veröffentlichten Versionen der
+MII-Module um, auf denen es aufbaut, bezieht das Kernprofil Specimen aus dem Basis-Paket
+statt aus dem Biobank-Paket und enthält das an Clinical Genomics Reporting STU3
+angeglichene Logical Model. <strong>Kein Constraint und kein Binding eines Profils, einer Extension, eines
+ValueSets oder eines SearchParameters dieses Moduls ändert sich gegenüber
+2027.0.0-ballot.1.</strong> Die Beschreibungen der Artefakte sind jetzt englisch, der deutsche
+Text bleibt als Übersetzung erhalten.</p>
+
+<h5 id="keine-breaking-changes">Keine Breaking Changes</h5>
+
+<p>Jedes Profil, jede Extension und jedes ValueSet dieses Moduls ist in Constraints und
+Bindings identisch mit 2027.0.0-ballot.1. Es ändern sich die Version, die jedes Artefakt
+trägt (<code class="language-plaintext highlighter-rouge">2027.0.0</code>), und der beschreibende Text, siehe unten „Beschreibungen und die
+Artefakt-Übersicht“. Daten, die gegen die Ballot-Version valide waren, sind es gegen diese — soweit
+es die eigenen Profile dieses Moduls betrifft. Was sich in den Profilen geändert hat, die
+dieses Modul <em>referenziert</em>, steht unten unter „Specimen“ und „Was die
+Upstream-Releases geändert haben“.</p>
+
+<h5 id="abhängigkeiten-auf-die-veröffentlichten-mii-module">Abhängigkeiten auf die veröffentlichten MII-Module</h5>
+
+<table>
+  <thead>
+    <tr>
+      <th>Paket</th>
+      <th>vorher</th>
+      <th>jetzt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.base</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">kerndatensatz.biobank</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
+      <td>— (entfernt)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code></td>
+      <td><code class="language-plaintext highlighter-rouge">7.3.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">7.5.0</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2.0.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">3.0.0-ballot</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code></td>
+      <td><code class="language-plaintext highlighter-rouge">5.3.0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">5.4.1</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die drei HL7-Pakete folgen den Versionen, die Meta und Basis 2027.0.0 festlegen, damit
+die gesamte 2027er-Linie denselben Paketsatz auflöst. <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code>
+3.0.0 und <code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0 bleiben unverändert; beide sind die jeweils letzte
+veröffentlichte Version.</p>
+
+<h5 id="snomed-ct-auf-die-german-edition-gepinnt">SNOMED CT auf die German Edition gepinnt</h5>
+
+<p>Das Expansions-Manifest und der <code class="language-plaintext highlighter-rouge">$sct</code>-Alias pinnen SNOMED CT auf die German Edition
+2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf
+International 2026-10-01; vorher: International 2026-07-01), gemäß der MII Terminology
+Version Policy für v2027. Basis 2027.0.0 pinnt dieselbe Edition in seinen ValueSets.</p>
+
+<h5 id="datum-der-artefakte">Datum der Artefakte</h5>
+
+<p>Jedes Profil, jede Extension, das Logical Model und jedes ValueSet trägt jetzt ein <code class="language-plaintext highlighter-rouge">date</code>.
+Die publishable-Profile von <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 3.0.0-ballot verlangen es; unter 2.0.0 war
+es optional.</p>
+
+<h5 id="artefakt-metadaten-wie-im-basismodul">Artefakt-Metadaten wie im Basismodul</h5>
+
+<p>Die Artefakte tragen dieselben Metadaten wie die von <code class="language-plaintext highlighter-rouge">kerndatensatz.base</code> 2027.0.0,
+gemessen an diesem Paket:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">jurisdiction</code> (Deutschland) und ein <code class="language-plaintext highlighter-rouge">purpose</code> an jedem Profil, jeder Extension, jedem
+ValueSet und jedem SearchParameter, am Logical Model und am CapabilityStatement.</li>
+  <li>Der SNOMED-CT-Copyright-Hinweis an den vier ValueSets, die ausschließlich aus SNOMED CT schöpfen.</li>
+  <li><code class="language-plaintext highlighter-rouge">publisher</code> und <code class="language-plaintext highlighter-rouge">contact</code> am Logical Model.</li>
+  <li>Lizenz, Paketquelle, Versionsalgorithmus und Gültigkeitszeitraum am CapabilityStatement.</li>
+  <li>Die ImplementationGuide-Ressource zitiert die Hauptpublikation des Moduls
+(<a href="https://doi.org/10.1093/jamia/ocad061">doi:10.1093/jamia/ocad061</a>) als Related Artifact.</li>
+  <li>Das Freigabedatum (<code class="language-plaintext highlighter-rouge">resource-approvalDate</code>) des Leitfadens und aller Artefakte ist
+2026-12-18, der Tag der formalen Freigabe dieses Release. Das CapabilityStatement und
+die sechs SearchParameter, die noch das Datum 2024-11-08 trugen, tragen jetzt wie alle
+anderen Artefakte das Publikationsdatum.</li>
+</ul>
+
+<p>Die beanspruchten CRMI-Profile sind unverändert; es sind die aus <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code>
+3.0.0-ballot, der Version, von der Meta und Basis 2027.0.0 abhängen. Ein veröffentlichtes 3.0.0 gibt es noch nicht.</p>
+
+<h5 id="specimen-das-kernprofil-kommt-jetzt-aus-dem-basis-paket">Specimen: Das Kernprofil kommt jetzt aus dem Basis-Paket</h5>
+
+<p>Dieses Modul verwendet genau ein Artefakt des Moduls Biobank: das Kernprofil Specimen
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore</code>,
+das die Specimen-Beispiele instanziieren. Ab 2027.0.0 liefert das Basis-Paket
+(<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code>) dieses Profil mitsamt allen
+Extensions, ValueSets und dem Substance-Profil aus, auf die es verweist. Die Abhängigkeit
+von <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.biobank</code> entfällt deshalb.</p>
+
+<ul>
+  <li><strong>Die kanonische URL des Profils ist unverändert.</strong> Angaben in <code class="language-plaintext highlighter-rouge">Specimen.meta.profile</code>
+und Referenzen auf Specimen-Ressourcen bleiben, wie sie sind.</li>
+  <li><strong>Das Profil selbst hat sich weiterentwickelt</strong> zwischen dem Biobank-Ballot-Paket und
+Basis 2027.0.0. Das ist eine Änderung des Upstream-Profils, nicht dieses Moduls, sie
+erreicht aber alle, die Specimen-Ressourcen zusammen mit molekulargenetischen Befunden
+validieren: Der Extension-Slice <code class="language-plaintext highlighter-rouge">infektiositaetsstatus</code> wurde durch <code class="language-plaintext highlighter-rouge">biosafety-level</code>
+ersetzt; der ICD-O-3-Slice von <code class="language-plaintext highlighter-rouge">collection.bodySite</code> bindet an das BfArM-ValueSet
+<code class="language-plaintext highlighter-rouge">https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography</code> statt an das ValueSet des
+Onkologie-Moduls; <code class="language-plaintext highlighter-rouge">collection.quantity</code>, <code class="language-plaintext highlighter-rouge">container.capacity</code> und
+<code class="language-plaintext highlighter-rouge">container.specimenQuantity</code> setzen jetzt die SimpleQuantity-Regel durch (kein
+Comparator); neue optionale Slices gibt es für <code class="language-plaintext highlighter-rouge">processing.time[x]</code> (dateTime),
+<code class="language-plaintext highlighter-rouge">collection.fastingStatus[x]</code> (Duration) und <code class="language-plaintext highlighter-rouge">container.additive[x]</code> (CodeableConcept).</li>
+  <li>Keines der Specimen-Beispiele dieses Moduls hat eines der betroffenen Elemente
+verwendet.</li>
+</ul>
+
+<h5 id="was-die-upstream-releases-für-dieses-modul-geändert-haben">Was die Upstream-Releases für dieses Modul geändert haben</h5>
+
+<p>Gemessen zwischen den Ballot-Paketen und den veröffentlichten, beschränkt auf das, was
+dieses Modul referenziert:</p>
+
+<ul>
+  <li><strong>Meta</strong> ist von 176 auf 178 Canonicals gewachsen und hat keines entfernt. Die sieben
+Meta-SearchParameter, die das CapabilityStatement dieses Moduls nennt, sind unverändert.</li>
+  <li><strong>Basis</strong> ist von 37 auf 52 Canonicals gewachsen und hat keines entfernt. <code class="language-plaintext highlighter-rouge">Diagnose</code>
+erlaubt zusätzlich <code class="language-plaintext highlighter-rouge">Range</code> für <code class="language-plaintext highlighter-rouge">onset[x]</code> und <code class="language-plaintext highlighter-rouge">abatement[x]</code> und hat die optionale
+Extension <code class="language-plaintext highlighter-rouge">Ursache</code> erhalten — beides lockert das Profil. <code class="language-plaintext highlighter-rouge">PatientPseudonymisiert</code> trägt
+auf dem Slice Strassenanschrift jetzt die Adress-Invarianten <code class="language-plaintext highlighter-rouge">add-1</code> bis <code class="language-plaintext highlighter-rouge">add-7</code>.</li>
+</ul>
+
+<h5 id="logical-model-und-uml-an-stu3-angeglichen">Logical Model und UML an STU3 angeglichen</h5>
+
+<p>Das Logical Model hat die Elemente erhalten, die die STU3-Migration in den Profilen
+eingeführt hatte: Art der Untersuchung, Durchführungszeitraum, untersuchte
+Variationstypen, Referenzgenom-Version und untersuchte Probe unter <em>Methoden</em>, die Gruppen
+<em>Molekulare Konsequenz</em> und <em>Molekularer Biomarker</em> unter <em>Ergebnisse</em> sowie
+<em>Bemerkungen</em>. Bestehende Elementpfade sind unverändert. Die Mappings zeigen auf die
+STU3-Elemente (die <code class="language-plaintext highlighter-rouge">representative-*</code>-Slices der Variante, Molekulare Konsequenz,
+<code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusionCode</code>, GenomicStudy und GenomicStudyAnalysis). Das
+<a href="uml-diagrams.html">UML-Diagramm</a> wurde entsprechend neu gezeichnet.</p>
+
+<h5 id="beispiele">Beispiele</h5>
+
+<ul>
+  <li>Die RefSeq-Transkript-IDs in den Beispielen tragen die Version des aktuellen
+MANE-Release (v1.5) — 31 IDs über 30 Gene, zum Beispiel BRCA1 <code class="language-plaintext highlighter-rouge">NM_007294.3</code> →
+<code class="language-plaintext highlighter-rouge">NM_007294.4</code> und BRAF <code class="language-plaintext highlighter-rouge">NM_004333.4</code> → <code class="language-plaintext highlighter-rouge">NM_004333.6</code>. Die beiden HGVS-Ausdrücke auf
+einem angehobenen Transkript, <code class="language-plaintext highlighter-rouge">NM_004333.6:c.1799T&gt;A</code> und <code class="language-plaintext highlighter-rouge">NM_007294.4:c.5266dup</code>,
+beschreiben dieselbe genomische Veränderung wie zuvor (mit VariantValidator geprüft);
+letzterer verzichtet zudem auf die redundante Base des bisherigen <code class="language-plaintext highlighter-rouge">c.5266dupC</code>. Die
+Beispiel-Transkript-ID im Definitionstext von
+<code class="language-plaintext highlighter-rouge">Variante.component:representative-transcript-ref-seq</code> zieht mit.</li>
+  <li>Die beiden Specimen-Ressourcen im Transaktions-Bundle
+<code class="language-plaintext highlighter-rouge">mii-exa-molgen-bundle-comprehensive-wes</code> entsprechen jetzt <code class="language-plaintext highlighter-rouge">SpecimenCore</code> (bisher
+waren es einfache <code class="language-plaintext highlighter-rouge">Specimen</code>-Ressourcen) und tragen einen <code class="language-plaintext highlighter-rouge">status</code>. Ihre Probenarten
+wurden korrigiert: Die EDTA-Blutprobe war als Plasma kodiert, die DNA-Library als
+Speichel.</li>
+  <li>Der polygene Risiko-Score <code class="language-plaintext highlighter-rouge">mii-exa-molgen-prs-brca1</code> nannte als Subjekt die Patientin
+des NIPBL-Falls; er nennt jetzt die Patientin des BRCA1-Falls, zu dem er gehört.</li>
+  <li>Der Tumorboard-Befund <code class="language-plaintext highlighter-rouge">mii-exa-molgen-befundbericht-tumorboard-3</code> enthält die
+Ergebnisse des BRAF-Falls, seine Conclusion nannte aber eine FGFR2-Fusion; sie nennt
+jetzt die BRAF-Variante.</li>
+  <li>Die diagnostische Implikation <code class="language-plaintext highlighter-rouge">mii-exa-molgen-diagnostische-implikation-srcc-ctnna1</code>
+trug den SNOMED-CT-Code 716859000 mit dem Fully Specified Name als Display; sie trägt
+jetzt den bevorzugten Term „Hereditary diffuse carcinoma of stomach“.</li>
+</ul>
+
+<p><strong>Nachgemessen.</strong> Ein Build vor und ein Build nach dieser Änderung unterscheiden sich über
+die 140 generierten Ressourcen so: 37 sind byte-identisch, 100 unterscheiden sich nur in
+der Versionsangabe und dem neu gesetzten Datum, und drei unterscheiden sich inhaltlich — die
+ImplementationGuide-Ressource (Abhängigkeiten), das Logical Model (ein Definitionstext,
+der nennt, wo Specimen profiliert ist) und das oben genannte Bundle. Diese Zahlen
+beschreiben die bis hierher genannten Änderungen; die folgende Änderung der Beschreibungen
+berührt zusätzlich die <code class="language-plaintext highlighter-rouge">description</code> aller 33 Conformance-Ressourcen.</p>
+
+<h5 id="beschreibungen-und-die-artefakt-übersicht">Beschreibungen und die Artefakt-Übersicht</h5>
+
+<p>Die <a href="artifacts.html">Artefakt-Übersicht</a> zeigt in beiden Sprachen dieses Leitfadens je
+Artefakt einen Text, den der Standardsprache. Bisher war dieser Text bei den meisten
+Artefakten deutsch, fehlte bei 47 Beispielen und war bei zweien identisch.</p>
+
+<ul>
+  <li><strong>Conformance-Ressourcen</strong> (16 Profile, 5 Extensions, 4 ValueSets, 6 SearchParameter,
+das Logical Model und das CapabilityStatement): <code class="language-plaintext highlighter-rouge">description</code> ist englisch; der
+deutsche Text bleibt als <code class="language-plaintext highlighter-rouge">de-DE</code>-Translation-Extension am selben Element erhalten.
+Tippfehler in den deutschen Texten wurden korrigiert. Die sechs SearchParameter und
+das Manifest der Expansionsparameter erscheinen mit einem Titel statt ihrer bloßen Id.</li>
+  <li><strong>Titel:</strong> <code class="language-plaintext highlighter-rouge">MII EX Mol Gen Verwandtschaftsgrad</code> und <code class="language-plaintext highlighter-rouge">MII VS Mol Gen Verwandtschaftsgrad</code>
+heißen jetzt wie überall sonst <code class="language-plaintext highlighter-rouge">MolGen</code>. Namen, Ids und Canonical-URLs sind
+unverändert.</li>
+  <li><strong>Beispiele:</strong> Alle 106 Beispiele haben einen englischen Titel und eine Beschreibung,
+die den Fall nennt, zu dem die Instanz gehört, und ihre Rolle darin. Die Fälle stehen
+auf der Seite <a href="examples.html">Beispiele</a>. Der Inhalt der Beispielinstanzen ist
+unverändert.</li>
+</ul>
+
+<h5 id="terminologie-seiten">Terminologie-Seiten</h5>
+
+<p>Die Terminologie-Seite ist in <a href="value-sets.html">ValueSets</a> und
+<a href="code-systems.html">CodeSystems</a> aufgeteilt (Ballot-Kommentar HDB-749). Die Seite
+ValueSets führt die vier ValueSets dieses Moduls mit dem Element auf, an das sie jeweils
+gebunden sind; die Seite CodeSystems führt die verwendeten CodeSystems und die in diesem
+Leitfaden festgelegten Versionen auf. Dabei korrigiert: die Canonical-URL des
+Clinical-Genomics-ValueSets <code class="language-plaintext highlighter-rouge">condition-inheritance-mode-vs</code>.</p>
+
 <h4 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h4>
 
 <p><strong>Datum:</strong> 2026-09-16 · <strong>Ballot</strong></p>
@@ -416,7 +701,7 @@ werden können.</p>
 <p>Korrektur an den Abhängigkeitsangaben. <strong>Kein Profil, keine Extension, kein ValueSet und
 kein Beispiel ändert sich.</strong></p>
 
-<h5 id="keine-breaking-changes">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-1">Keine Breaking Changes</h5>
 
 <h5 id="abhängigkeiten-auf-die-ballot-versionen-der-mii-module">Abhängigkeiten auf die Ballot-Versionen der MII-Module</h5>
 
@@ -469,7 +754,7 @@ base und <code class="language-plaintext highlighter-rouge">SpecimenCore</code> 
 2027.0.0-ballot.rc3</strong> — diese Publikation trägt die Ballot-Kennzeichnung, sie ändert
 nichts an Profilen, Extensions, ValueSets oder Beispielen.</p>
 
-<h5 id="keine-breaking-changes-1">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-2">Keine Breaking Changes</h5>
 
 <p>Gegenüber rc3 hat sich kein Artefakt geändert. Wer gegen rc3 implementiert hat,
 implementiert gegen diese Version.</p>
@@ -500,7 +785,7 @@ handhaben.</p>
 <p>Der dritte Kandidat schließt, was rc2 offengelassen hat: die Artefakt-Metadaten, die
 Sicherheitsanalyse und die offenen Redaktionsvermerke.</p>
 
-<h5 id="keine-breaking-changes-2">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-3">Keine Breaking Changes</h5>
 
 <p>Geprüft: keine kanonische URL, kein Profilname, kein Slice und keine Kardinalität hat sich
 geändert. Was hinzukommt, sind Metadaten an den Artefakten und Text im Leitfaden.
@@ -571,7 +856,7 @@ ist entfernt.</p>
 
 <p>Der erste Kandidat wurde formal publiziert; dieser räumt auf, was dabei sichtbar wurde.</p>
 
-<h5 id="keine-breaking-changes-3">Keine Breaking Changes</h5>
+<h5 id="keine-breaking-changes-4">Keine Breaking Changes</h5>
 
 <p>Geprüft statt angenommen — die CalVer-Nummer warnt von sich aus nicht.</p>
 
@@ -1375,9 +1660,11 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -1385,8 +1672,12 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Sep 13, 2026 17:10+0000">2026-09-13</span>
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-28 10:59:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1396,9 +1687,8 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1409,10 +1699,25 @@ skaliert ist, das Profil den Slice aber an CodeableConcept bindet).</li>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

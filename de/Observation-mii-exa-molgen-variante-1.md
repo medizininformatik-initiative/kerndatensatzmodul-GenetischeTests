@@ -1,10 +1,6 @@
-# BRAF Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# BRAF variant c.1799T>A (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **BRAF Variante**
-
-## Beispiel Observation: BRAF Variante
+## Beispiel Observation: BRAF variant c.1799T>A (BRAF case)
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.0-ballot.1, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
+Profils: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.2, [Variant](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-variant.html) version: 3.0.0
 
-**basedOn**: [ServiceRequest Molecular genetic test (procedure)](ServiceRequest-mii-exa-molgen-anforderung-1.md)
+**basedOn**: [ServiceRequest BRAF: Exon 15 (Codon 600)](ServiceRequest-mii-exa-molgen-anforderung-1.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 **code**: Genetic variant assessment
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 **effective**: 2022-04-07
 
@@ -36,13 +32,13 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
 
 > **component****code**: Gene studied [ID]**value**: BRAF
 
-> **component****code**: Genomic reference sequence [ID]**value**: NM_004333.4
+> **component****code**: Genomic reference sequence [ID]**value**: NM_004333.6
 
 > **component****code**: DNA region name [Identifier]**value**: Exon #15
 
 > **component****code**: DNA region name [Identifier]**value**: Codon #582 - #612
 
-> **component****code**: DNA change (c.HGVS)**value**: NM_004333.4:c.1799T>A
+> **component****code**: DNA change (c.HGVS)**value**: NM_004333.6:c.1799T>A
 
 > **component****code**: Amino acid change (pHGVS)**value**: p.(Val600Glu)
 
@@ -63,7 +59,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant|3.0.0"]
   },
   "basedOn" : [{
@@ -141,7 +137,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://www.ncbi.nlm.nih.gov/refseq",
-        "code" : "NM_004333.4"
+        "code" : "NM_004333.6"
       }]
     }
   },
@@ -176,7 +172,7 @@ Profiles: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NM_004333.4:c.1799T>A"
+        "code" : "NM_004333.6:c.1799T>A"
       }]
     }
   },

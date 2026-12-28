@@ -1,10 +1,8 @@
-# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
+# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Anleitung für Implementierende
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Technische Hinweise für DIZ-Implementierende zur Umsetzung der Profile des Moduls **Molekulargenetischer Befundbericht** (ETL aus Primärsystemen, FHIR-API, Validierung).
 
@@ -16,7 +14,7 @@ Die Zuordnung der Ergebnisse des Befundes zu einem/einer PatientIn, der/die in d
 
 #### Beziehung zum Modul Bioproben
 
-Das Modul MOLEKULARGENETISCHER BEFUNDBERICHT referenziert für die Erfassung der Charakteristika der zur Analyse verwendeten Probe das Modul [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank).
+Das Modul MOLEKULARGENETISCHER BEFUNDBERICHT referenziert für die Erfassung der Charakteristika der zur Analyse verwendeten Probe das Kernprofil Specimen (`SpecimenCore`) des Moduls [BIOBANK](https://simplifier.net/medizininformatikinitiative-modulbiobank). Ab 2027.0.0 wird dieses Profil mit dem Paket des Basismoduls (`de.medizininformatikinitiative.kerndatensatz.base`) ausgeliefert, sodass dieses Modul nicht mehr vom Biobank-Paket abhängt; die kanonische URL des Profils ist unverändert.
 
 #### Beziehung zum Modul Fall
 

@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Mikrosatelliteninstabilitt-Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Mikrosatelliteninstabilität (MSI) ist ein Zustand genetischer Hypermutabilität (Neigung zu Mutationen), der aus einer gestörten DNA-Mismatch-Reparatur (MMR) resultiert.
 
@@ -15,7 +11,7 @@ Das Profil ist abgeleitet vom Profil [Microsatellite Instability](http://hl7.org
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
@@ -42,3 +38,7 @@ Das Profil ist abgeleitet vom Profil [Microsatellite Instability](http://hl7.org
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-mikrosatelliteninstabilitaet-1`](Observation-mii-exa-molgen-mikrosatelliteninstabilitaet-1.html) — **Examples**
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Mikrosatelliteninstabilitt-Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

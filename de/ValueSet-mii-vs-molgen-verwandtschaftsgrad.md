@@ -1,22 +1,10 @@
-# MII VS Mol Gen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII VS MolGen Verwandtschaftsgrad - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mol Gen Verwandtschaftsgrad**
-
-## ValueSet: MII VS Mol Gen Verwandtschaftsgrad 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsgrad | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_VS_MolGen_Verwandtschaftsgrad |
-
- 
-ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen. 
+## ValueSet: MII VS MolGen Verwandtschaftsgrad 
 
  **References** 
 
-* [MII EX Mol Gen Verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
+* [MII EX MolGen Verwandtschaftsgrad](StructureDefinition-mii-ex-molgen-verwandtschaftsgrad.md)
 
 ### Logical Definition (CLD)
 
@@ -48,7 +36,7 @@ ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Famili
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -82,10 +70,6 @@ ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Famili
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +144,22 @@ ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Famili
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsgrad",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_VS_MolGen_Verwandtschaftsgrad",
-  "title" : "MII VS Mol Gen Verwandtschaftsgrad",
+  "title" : "MII VS MolGen Verwandtschaftsgrad",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -197,7 +185,20 @@ ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Famili
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen.",
+  "description" : "Value set for the degree of relationship between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,6 +206,8 @@ ValueSet für die Angabe eines Verwandtschaftsgrades zwischen Patient und Famili
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Include SNOMED CT concepts used to represent the degree of relationship between the patient and a family member.",
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",

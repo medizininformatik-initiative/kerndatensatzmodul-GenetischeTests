@@ -1,18 +1,6 @@
-# MII VS MolGen Verwandtschaftsverhaeltnis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS MolGen Verwandtschaftsverhaeltnis**
+# MII VS MolGen Verwandtschaftsverhaeltnis - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## ValueSet: MII VS MolGen Verwandtschaftsverhaeltnis 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_VS_MolGen_Verwandtsverhaeltnis |
-
- 
-ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen. 
 
  **References** 
 
@@ -48,7 +36,7 @@ ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und F
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -82,10 +70,6 @@ ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und F
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +144,22 @@ ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und F
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-verwandtschaftsverhaeltnis",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_VS_MolGen_Verwandtsverhaeltnis",
   "title" : "MII VS MolGen Verwandtschaftsverhaeltnis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -197,7 +185,20 @@ ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und F
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und Familienangehörigen.",
+  "description" : "Value set for the type of relationship between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Angabe eines Verwandtschaftsverhältnisses zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,6 +206,8 @@ ValueSet für die Angabe eines Verwandtschaftsverhältnis zwischen Patient und F
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Include SNOMED CT concepts used to represent the type of relationship between the patient and a family member.",
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",

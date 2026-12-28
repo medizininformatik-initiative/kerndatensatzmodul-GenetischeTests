@@ -1,20 +1,16 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Polygener-Risiko-Score---RiskAssessment.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Ein polygener Risiko Score (PRS), manchmal auch als polygener Score (PGS) oder genetischer Risikoscore (GRS) bezeichnet, ist eine Schätzung des genetischen Risikos einer Person für ein bestimmtes Merkmal, die durch Aggregation und Quantifizierung der Auswirkungen vieler häufig vorkommender Varianten (in der Regel definiert als Minor-Allel-Häufigkeit ≥1%) im Genom gewonnen wird.
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Extension
+### Extension
 
 **Einflussfaktor**
 
@@ -43,3 +39,7 @@ Ein polygener Risiko Score (PRS), manchmal auch als polygener Score (PGS) oder g
 {: .ig-highlight .ig-highlight-grey}
 
 - [`mii-exa-molgen-prs-brca1`](RiskAssessment-mii-exa-molgen-prs-brca1.html) — **Examples**
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/MolekulareBiomarker/Polygener-Risiko-Score---RiskAssessment.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

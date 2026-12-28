@@ -1,10 +1,6 @@
-# mii-exa-molgen-patient-2 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Patient 2 (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-patient-2**
-
-## Beispiel Patient: mii-exa-molgen-patient-2
+## Beispiel Patient: Patient 2 (NIPBL case)
 
 -------
 
@@ -12,14 +8,14 @@
 
 -------
 
-Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))
+Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))
 
 -------
 
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Id: | Gesetzliche Krankenversicherung/Z900211002 (use: official, ) |
+| Other Id: | Krankenversichertennummer/Z900211002 (use: official) |
 | Contact Detail | Anna-Louisa-Karsch Str. 2 Berlin DE-BE 10178 DE |
 
 
@@ -53,7 +49,7 @@ Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (
     "type" : {
       "coding" : [{
         "system" : "http://fhir.de/CodeSystem/identifier-type-de-basis",
-        "code" : "GKV"
+        "code" : "KVZ10"
       }]
     },
     "system" : "http://fhir.de/sid/gkv/kvid-10",

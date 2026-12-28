@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.
 
@@ -13,7 +9,7 @@ Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variant
 * Die Beschreibung komplexer Varianten, z.B. die Abbildung von 'Compound Heterozygous', erfolgt über zwei Variant Instanzen, wie 
 [hier](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes) beschrieben
 
-#### Empfehlung zu Referenzsequenzen
+### Empfehlung zu Referenzsequenzen
 
 Für die eindeutige und interoperable Darstellung von Varianten mittels HGVS-Nomenklatur wird die Verwendung von **MANE (Matched Annotation from NCBI and EMBL-EBI)** Transkripten empfohlen:
 
@@ -42,7 +38,7 @@ Das Profil ist abgeleitet vom Profil [Variant](http://hl7.org/fhir/uv/genomics-r
 
 ---
 
-#### Profil
+### Profil
 
 ---
 | FHIR-Element | Logischer Datensatz |
@@ -119,3 +115,7 @@ Beispiel 4: Variante BRCA1
 - [`mii-exa-molgen-device-sequencer-2`](Device-mii-exa-molgen-device-sequencer-2.html) — Beispiel für das im vorherigen Beispiel 2 referenzierte Device
 - [`mii-exa-molgen-variante-cnv-4`](Observation-mii-exa-molgen-variante-cnv-4.html) — Beispiel 3: Copy Number Variant im SMO Gen
 - [`mii-exa-molgen-variante-brca1`](Observation-mii-exa-molgen-variante-brca1.html) — Beispiel 4: Variante BRCA1
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

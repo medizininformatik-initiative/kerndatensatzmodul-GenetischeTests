@@ -1,10 +1,6 @@
-# mii-exa-molgen-family-member-history-srcc - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Family history: mother with breast cancer (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-family-member-history-srcc**
-
-## Beispiel FamilyMemberHistory: mii-exa-molgen-family-member-history-srcc
+## Beispiel FamilyMemberHistory: Family history: mother with breast cancer (SRCC case)
 
 -------
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.2
 
 **status**: Completed
 
-**patient**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-srcc.md)
+**patient**: [Anonymous Patient Male, DoB: 1986-01 ( pseudonymized: 66036015 (use: usual))](Patient-mii-exa-molgen-patient-srcc.md)
 
 **date**: 2022-11-30
 
@@ -44,7 +40,7 @@ Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-fami
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-molgen-family-member-history-srcc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.2"]
   },
   "status" : "completed",
   "patient" : {

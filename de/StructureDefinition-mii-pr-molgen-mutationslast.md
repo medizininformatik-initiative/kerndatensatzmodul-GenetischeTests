@@ -1,22 +1,10 @@
-# MII PR MolGen Mutationslast - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Mutationslast**
+# MII PR MolGen Mutationslast - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Mutationslast 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_Mutationslast |
-
- 
-Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.
 
@@ -26,7 +14,7 @@ Das Profil ist abgeleitet vom Profil [Tumor Mutation Burden](http://hl7.org/fhir
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
@@ -46,8 +34,8 @@ Das Profil ist abgeleitet vom Profil [Tumor Mutation Burden](http://hl7.org/fhir
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-molgen-mutationslast-1](Observation-mii-exa-molgen-mutationslast-1.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-molgen-mutationslast-1](Observation-mii-exa-molgen-mutationslast-1.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-mutationslast.json)
 
@@ -73,17 +61,6 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](Structure
 
 Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -101,17 +78,6 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](Structure
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
 
  
 
@@ -137,7 +103,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -245,7 +211,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -254,12 +220,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mutationslast",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Mutationslast",
   "title" : "MII PR MolGen Mutationslast",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -285,7 +251,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen.",
+  "description" : "This profile describes the total number of mutations found in the DNA of cancer cells (tumor mutational burden).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Gesamtzahl der in der DNA von Krebszellen gefundenen Mutationen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -293,6 +272,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the exchange of tumor mutational burden results in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

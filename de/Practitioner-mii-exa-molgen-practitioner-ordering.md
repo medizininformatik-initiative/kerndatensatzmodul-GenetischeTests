@@ -1,10 +1,6 @@
-# Ordering Practitioner - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Ordering physician (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Ordering Practitioner**
-
-## Beispiel Practitioner: Ordering Practitioner
+## Beispiel Practitioner: Ordering physician (WES case)
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-**identifier**: `https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids`/54321
+Klaus Müller (https://www.medizininformatik-initiative.de/fhir/sid/practitioner-ids#54321)
 
-**name**: Klaus Müller 
+-------
 
 
 

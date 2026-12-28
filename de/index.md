@@ -1,14 +1,8 @@
-# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-16 | *Maschinenlesbarer Name*:MII_IG_MolGen |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einleitung
 
@@ -16,19 +10,19 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des KDS-Moduls
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-16 |
-| Version | 2027.0.0-ballot.1 |
+| Datum | 2026-12-28 |
+| Version | 2027.0.2 |
 | Status | active |
 | Realm | DE |
 
 ### Zielgruppen
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Softwareentwickelnde und Systemarchitektinnen und -architekten, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftlerinnen und Wissenschaftler, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Anleitung](guidance.md).
@@ -50,13 +44,12 @@ Dieser Leitfaden baut auf den folgenden Paketen auf. Die Tabelle stammt aus `dep
 | | | |
 | :--- | :--- | :--- |
 | `hl7.fhir.uv.genomics-reporting` | `3.0.0` | HL7 Clinical Genomics Reporting STU3 — die internationale Basis, von der jedes genetische Profil hier abstammt |
-| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | `2027.0.0` | MII-Kerndatensatz-Modul Meta — Provenienz und die gemeinsamen Suchparameter |
 | `de.basisprofil.r4` | `1.6.0` | Deutsche Basisprofile — Identifikatoren, Adressen, Versicherung |
-| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Basis — Patient, Encounter und die modulübergreifenden Grundlagen |
-| `de.medizininformatikinitiative.kerndatensatz.biobank` | `2027.0.0-ballot` | MII-Kerndatensatz-Modul Biobank — die Specimen-Profile, auf die die genomischen Studien verweisen |
-| `hl7.terminology.r4` | `7.3.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
-| `hl7.fhir.uv.crmi` | `2.0.0` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
-| `hl7.fhir.uv.extensions.r4` | `5.3.0` | HL7-Extension-Paket |
+| `de.medizininformatikinitiative.kerndatensatz.base` | `2027.0.0` | MII-Kerndatensatz-Modul Basis — Patient, Encounter, die modulübergreifenden Grundlagen und das Kernprofil Specimen, auf das die genomischen Studien verweisen |
+| `hl7.terminology.r4` | `7.5.0` | HL7 Terminology — die Codesysteme, auf die sich die FHIR-Kernspezifikation stützt |
+| `hl7.fhir.uv.crmi` | `3.0.0-ballot` | Canonical Resource Management Infrastructure — erklärt, wie dieser Leitfaden seine Artefakte versioniert |
+| `hl7.fhir.uv.extensions.r4` | `5.4.1` | HL7-Extension-Paket |
 
 Weitere FHIR-Implementierungsleitfäden finden sich in der offiziellen **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 

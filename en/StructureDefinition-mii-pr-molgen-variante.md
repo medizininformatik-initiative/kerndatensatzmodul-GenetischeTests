@@ -1,29 +1,17 @@
-# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Variante**
+# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Variante 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_Variante |
-
- 
-Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden. 
-
 -------
 
-#### Description
+### Description
 
 This profile allows a complete description of the variant found, using properties from a wide range of testing methods.
 
 * As the nomenclature for Observation.component:cytogenetic-location.valueCodeableConcept, the CodeSystem Cytogenetic (chromosome) location (NCBI/NLM) can be used, for which no canonical URL exists so far, but an OID `urn:oid:2.16.840.1.113883.6.335` from the HL7 Version 2.5.1 Implementation Guide: Laboratory Results Interface.
 * The description of complex variants, e.g. the representation of 'Compound Heterozygous', is done via two Variant instances, as described [here](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes)
 
-#### Recommendation on reference sequences
+### Recommendation on reference sequences
 
 For the unambiguous and interoperable representation of variants using HGVS nomenclature, the use of **MANE (Matched Annotation from NCBI and EMBL-EBI)** transcripts is recommended:
 
@@ -55,7 +43,7 @@ The profile is derived from the profile [Variant](http://hl7.org/fhir/uv/genomic
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
@@ -110,7 +98,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -136,7 +124,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -172,7 +160,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -253,12 +241,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Variante",
   "title" : "MII PR MolGen Variante",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -284,7 +272,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden.",
+  "description" : "This profile allows a complete description of the variant found, using properties from a wide range of test methods.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil ermöglicht eine vollständige Beschreibung der gefundenen Variante unter Verwendung von Eigenschaften aus einer Vielzahl von Testmethoden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -292,6 +293,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Observation resource for the consistent exchange of genetic variants in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",
@@ -963,7 +965,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4",
+      "definition" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -972,7 +974,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
           },
           {
             "url" : "content",
-            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.4"
+            "valueString" : "Die Transkript-Referenzsequenz-ID wie z.B. NM_004333.6"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]

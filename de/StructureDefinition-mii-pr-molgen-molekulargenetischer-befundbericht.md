@@ -1,22 +1,10 @@
-# MII PR MolGen Molekulargenetischer Befundbericht - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MolGen Molekulargenetischer Befundbericht**
+# MII PR MolGen Molekulargenetischer Befundbericht - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Ressourcenprofil: MII PR MolGen Molekulargenetischer Befundbericht 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-13 | *Maschinenlesbarer Name*:MII_PR_MolGen_MolekulargenetischerBefundbericht |
-
- 
-Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden. 
-
 -------
 
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt molekulargenetischen Befundbericht der Medizininformatik-Initiative.
 
@@ -30,11 +18,11 @@ Für den Use Case, dass die EBM Abrechnungsziffern in einem Befund angegeben wer
 
 -------
 
-#### Profil
+### Profil
 
 -------
 
-#### Extensions
+### Extensions
 
 **Genomics Artifact**
 
@@ -120,8 +108,8 @@ Befundbericht-3 Risk-Panel
 
 **Usages:**
 
-* Examples for this Profile: [DiagnosticReport/mii-exa-molgen-befundbericht-1](DiagnosticReport-mii-exa-molgen-befundbericht-1.md), [DiagnosticReport/mii-exa-molgen-befundbericht-2](DiagnosticReport-mii-exa-molgen-befundbericht-2.md), [DiagnosticReport/mii-exa-molgen-befundbericht-comprehensive-wes](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.md), [DiagnosticReport/mii-exa-molgen-befundbericht-fgfr2-fusion](DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.md)... Show 3 more, [DiagnosticReport/mii-exa-molgen-befundbericht-srcc](DiagnosticReport-mii-exa-molgen-befundbericht-srcc.md), [DiagnosticReport/mii-exa-molgen-befundbericht-trurisk-panel](DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.md) and [DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3](DiagnosticReport-mii-exa-molgen-befundbericht-tumorboard-3.md)
-* CapabilityStatements using this Profile: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-molgen-befundbericht-1](DiagnosticReport-mii-exa-molgen-befundbericht-1.md), [DiagnosticReport/mii-exa-molgen-befundbericht-2](DiagnosticReport-mii-exa-molgen-befundbericht-2.md), [DiagnosticReport/mii-exa-molgen-befundbericht-comprehensive-wes](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.md), [DiagnosticReport/mii-exa-molgen-befundbericht-fgfr2-fusion](DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.md)... Show 3 more, [DiagnosticReport/mii-exa-molgen-befundbericht-srcc](DiagnosticReport-mii-exa-molgen-befundbericht-srcc.md), [DiagnosticReport/mii-exa-molgen-befundbericht-trurisk-panel](DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.md) and [DiagnosticReport/mii-exa-molgen-befundbericht-tumorboard-3](DiagnosticReport-mii-exa-molgen-befundbericht-tumorboard-3.md)
+* CapabilityStatements using this Profil: [MII CPS MolGen CapabilityStatement](CapabilityStatement-mii-cps-molgen-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.molgen|current/StructureDefinition/StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.json)
 
@@ -147,27 +135,6 @@ Diese Struktur ist abgeleitet von [GenomicReport](http://hl7.org/fhir/uv/genomic
 
 Diese Struktur ist abgeleitet von [GenomicReport](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 24 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MolGen Diagnostische Implikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md)
-* [MII PR MolGen Therapeutische Implikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation)](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
-* [MII PR MolGen Variante (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)](StructureDefinition-mii-pr-molgen-variante.md)
-* [MII PR MolGen Genotyp (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp)](StructureDefinition-mii-pr-molgen-genotyp.md)
-* [MII PR MolGen Molekularer Biomarker (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekularer-biomarker)](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme](StructureDefinition-mii-ex-molgen-empfohlene-massnahme.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -185,27 +152,6 @@ Diese Struktur ist abgeleitet von [GenomicReport](http://hl7.org/fhir/uv/genomic
 #### Constraints
 
 Diese Struktur ist abgeleitet von [GenomicReport](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 24 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MolGen Diagnostische Implikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/diagnostische-implikation)](StructureDefinition-mii-pr-molgen-diagnostische-implikation.md)
-* [MII PR MolGen Therapeutische Implikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation)](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md)
-* [MII PR MolGen Variante (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)](StructureDefinition-mii-pr-molgen-variante.md)
-* [MII PR MolGen Genotyp (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp)](StructureDefinition-mii-pr-molgen-genotyp.md)
-* [MII PR MolGen Molekularer Biomarker (https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-molekularer-biomarker)](StructureDefinition-mii-pr-molgen-molekularer-biomarker.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme](StructureDefinition-mii-ex-molgen-empfohlene-massnahme.md)
 
  
 
@@ -231,7 +177,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -267,7 +213,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -348,12 +294,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_MolekulargenetischerBefundbericht",
   "title" : "MII PR MolGen Molekulargenetischer Befundbericht",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -379,7 +325,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden.",
+  "description" : "The DiagnosticReport is the central component of every genetic report. It carries the metadata of the report as a whole and all relevant information found in the course of the molecular genetic analysis.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Der DiagnosticReport ist zentraler Bestandteil aller genetischen Befundberichte und enthält Metadaten über den gesamten Bericht sowie alle relevanten Informationen, die im Rahmen der molekulargenetischen Analyse gefunden wurden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -387,6 +346,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR DiagnosticReport resource for the consistent exchange of molecular genetic reports in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

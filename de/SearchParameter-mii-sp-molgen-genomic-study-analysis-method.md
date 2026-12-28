@@ -1,18 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-method - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen GenomicStudyAnalysis Method Type - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-molgen-genomic-study-analysis-method**
-
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-method 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-MethodType | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-11-08 | *Maschinenlesbarer Name*:SP_MII_MolGen_GenomicStudyAnalysis_MethodType |
-
- 
-Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches. 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Method Type 
 
 
 
@@ -34,7 +22,7 @@ Finds analyses by the sequencing or genotyping method applied (for example targe
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds analyses by the sequencing or genotyping method applied (for example targe
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds analyses by the sequencing or genotyping method applied (for example targe
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-MethodType",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_MethodType",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds analyses by the sequencing or genotyping method applied (for example targe
     }]
   }],
   "description" : "Finds analyses by the sequencing or genotyping method applied (for example targeted panel, whole exome, whole genome). The method sits in the genomic-study-analysis-method-type extension, which no base Procedure search parameter reaches.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen nach der angewandten Sequenzier- oder Genotypisierungsmethode (zum Beispiel Panel, Exom, Genom). Die Methode steht in der Extension genomic-study-analysis-method-type, die kein Basis-Suchparameter von Procedure erreicht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds analyses by the sequencing or genotyping method applied (for example targe
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the method type applied.",
   "code" : "method-type",
   "base" : ["Procedure"],
   "type" : "token",

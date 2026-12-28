@@ -1,10 +1,6 @@
-# Molekulargentischer Befund 3: Tumorboard Genfusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Report 3: tumor board report (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Molekulargentischer Befund 3: Tumorboard Genfusion**
-
-## Beispiel DiagnosticReport: Molekulargentischer Befund 3: Tumorboard Genfusion
+## Beispiel DiagnosticReport: Report 3: tumor board report (BRAF case)
 
 -------
 
@@ -12,39 +8,39 @@
 
 -------
 
-Profiles: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.0-ballot.1, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
+Profils: [MII PR MolGen Molekulargenetischer Befundbericht](StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht.md) version: 2027.0.2, [Genomic Report](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-genomic-report.html) version: 3.0.0
 
-## Genetic analysis report (Genetics) 
+### Genetic analysis report (Genetics) 
 
 | | |
 | :--- | :--- |
-| Subject | Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer (use: usual, )) |
-| Performer | [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
+| Subject | Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Krankenaktennummer: 42285243 (use: usual)) |
+| Performer | [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md) |
 
 **Report Details**
 
 * **Code**: [Diagnostic Implication](Observation-mii-exa-molgen-diagnostische-implikation-1.md)
-  * **Value**: 
+  * **Wert**: 
   * **Flags**: Final
   * **Relevant Time**: 2022-04-07
 * **Code**: [Therapeutic Implication](Observation-mii-exa-molgen-therapeutische-implikation-1.md)
-  * **Value**: 
+  * **Wert**: 
   * **Flags**: Final
   * **Relevant Time**: 2022-04-07
 * **Code**: [Genetic variant assessment](Observation-mii-exa-molgen-variante-1.md)
-  * **Value**: Present
+  * **Wert**: Present
   * **Flags**: Final
   * **Relevant Time**: 2022-04-07
 * **Code**: [Genotype display name](Observation-mii-exa-molgen-genotyp-1.md)
-  * **Value**: BRAF rs113488022 T>A
+  * **Wert**: BRAF rs113488022 T>A
   * **Flags**: Final
   * **Relevant Time**: 2022-04-07
 * **Code**: [Mutations/Megabase [# Ratio] in Tumor](Observation-mii-exa-molgen-mutationslast-1.md)
-  * **Value**: 12 Mutations/Megabase (Details: UCUM code1/1000000{Base} = '1/1000000{Base}')
+  * **Wert**: 12 Mutations/Megabase (Details: UCUM code1/1000000{Base} = '1/1000000{Base}')
   * **Flags**: Final
   * **Relevant Time**: 
 
-Nachweis der bekannten treibenden FGFR2-Fusion
+Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)
 
 
 
@@ -55,7 +51,7 @@ Nachweis der bekannten treibenden FGFR2-Fusion
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-molgen-befundbericht-tumorboard-3",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/molekulargenetischer-befundbericht|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-report|3.0.0"]
   },
   "extension" : [{
@@ -124,7 +120,7 @@ Nachweis der bekannten treibenden FGFR2-Fusion
   {
     "reference" : "Observation/mii-exa-molgen-mutationslast-1"
   }],
-  "conclusion" : "Nachweis der bekannten treibenden FGFR2-Fusion"
+  "conclusion" : "Nachweis der treibenden BRAF-Variante c.1799T>A, p.(Val600Glu)"
 }
 
 ```

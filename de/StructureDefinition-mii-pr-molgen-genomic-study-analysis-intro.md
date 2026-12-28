@@ -1,10 +1,6 @@
-<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudyAnalysis-Procedure.page.md
-     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
-     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->
+***
 
----
-
-#### Beschreibung
+### Beschreibung
 
 Dieses Profil beschreibt eine Genomic Study Analysis als Procedure-Ressource zur detaillierten Dokumentation der Analyseschritte innerhalb einer genomischen Untersuchung. Es arbeitet in Verbindung mit dem GenomicStudy-Profil und folgt den Vorgaben des Clinical Genomics Reporting STU3.
 
@@ -16,11 +12,11 @@ Das Profil ist abgeleitet vom Profil [GenomicStudyAnalysis](http://hl7.org/fhir/
 
 ---
 
-#### Profil
+### Profil
 
 ---
 
-#### Must Support Elemente
+### Must Support Elemente
 
 | FHIR-Element | Bedeutung | Logischer Datensatz |
 |---|---|---|
@@ -42,3 +38,7 @@ Das Profil ist abgeleitet vom Profil [GenomicStudyAnalysis](http://hl7.org/fhir/
 Beispiel 1: GenomicStudyAnalysis für Exom-Sequenzierung
 
 ---
+
+<!-- Migriert aus dem Simplifier-Leitfaden TechnischeImplementierung/Methodik/GenomicStudyAnalysis-Procedure.page.md
+     (Quellbaum implementation-guides/ImplementationGuide-2026.x-DE, Commit 79eaf41, Migration 2026-08-28).
+     Simplifier-Direktiven sind nach references/fql-crosswalk.md aufgeloest. -->

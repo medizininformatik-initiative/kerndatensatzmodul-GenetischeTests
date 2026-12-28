@@ -1,10 +1,6 @@
-# FASTQ Sequencing Files - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# FASTQ sequencing files (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FASTQ Sequencing Files**
-
-## Example DocumentReference: FASTQ Sequencing Files
+## Example DocumentReference: FASTQ sequencing files (WES case)
 
 -------
 
@@ -16,7 +12,7 @@
 
 **type**: FASTQ files - paired-end sequencing data
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 > **content**
 

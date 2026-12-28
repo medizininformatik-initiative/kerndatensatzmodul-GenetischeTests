@@ -1,18 +1,6 @@
-# mii-sp-molgen-genomic-study-analysis-device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen GenomicStudyAnalysis Device - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-molgen-genomic-study-analysis-device**
-
-## SearchParameter: mii-sp-molgen-genomic-study-analysis-device 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Device | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-11-08 | *Computable Name*:SP_MII_MolGen_GenomicStudyAnalysis_Device |
-
- 
-Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure. 
+## SearchParameter: MII SP MolGen GenomicStudyAnalysis Device 
 
 
 
@@ -34,7 +22,7 @@ Finds analyses run on a given sequencer or analytical device, for tracing result
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds analyses run on a given sequencer or analytical device, for tracing result
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds analyses run on a given sequencer or analytical device, for tracing result
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-Device",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_GenomicStudyAnalysis_Device",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds analyses run on a given sequencer or analytical device, for tracing result
     }]
   }],
   "description" : "Finds analyses run on a given sequencer or analytical device, for tracing results back to the instrument that produced them. The device sits in the genomic-study-analysis-device extension, not in Procedure.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet Analysen, die auf einem bestimmten Sequenzierer oder Analysegerät gelaufen sind, um Ergebnisse auf das erzeugende Gerät zurückzuführen. Das Gerät steht in der Extension genomic-study-analysis-device, nicht in Procedure."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds analyses run on a given sequencer or analytical device, for tracing result
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for genomic study analyses by the device they were run on.",
   "code" : "device",
   "base" : ["Procedure"],
   "type" : "reference",

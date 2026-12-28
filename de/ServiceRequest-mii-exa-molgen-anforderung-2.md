@@ -1,10 +1,6 @@
-# Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom**
-
-## Beispiel ServiceRequest: Anforderung Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom
+## Beispiel ServiceRequest: Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.2
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/gen_test_02
 
@@ -24,13 +20,13 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **code**: Molekulargenetische Diagnose eines Cornelia de Lange-Syndrom (MIM122470),autosomal dominanter Erbgang
 
-**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer (use: usual, ))](Patient-mii-exa-molgen-patient-2.md)
+**subject**: [Melanie Marie Müller (official) Female, DoB: 2021-09-19 ( Krankenaktennummer: 146314909 (use: usual))](Patient-mii-exa-molgen-patient-2.md)
 
 **authoredOn**: 2022-03-16
 
-**requester**: [Practitioner Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
+**requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
-**reasonCode**: Premature infant (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
+**reasonCode**: Preterm infant less than 37 completed weeks gestation (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
 
 **reasonReference**: 
 
@@ -50,7 +46,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.2"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",
@@ -93,8 +89,8 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "reasonCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "395507008",
-      "display" : "Premature infant (finding)"
+      "code" : "1371409000",
+      "display" : "Preterm infant less than 37 completed weeks gestation (finding)"
     }]
   },
   {

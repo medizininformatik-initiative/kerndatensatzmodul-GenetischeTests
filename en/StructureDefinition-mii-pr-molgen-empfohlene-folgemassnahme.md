@@ -1,22 +1,10 @@
-# MII PR MolGen Empfohlene Folgemaßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MolGen Empfohlene Folgemaßnahme**
+# MII PR MolGen Empfohlene Folgemaßnahme - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Empfohlene Folgemaßnahme 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_PR_MolGen_EmpfohleneFolgemassnahme |
-
- 
-Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen. 
-
 -------
 
-#### Description
+### Description
 
 The profile of this Task resource describes the recommended follow-up measures.
 
@@ -26,7 +14,7 @@ The profile is derived from the profile [Followup Recommendation](http://hl7.org
 
 -------
 
-#### Profile
+### Profile
 
 -------
 
@@ -65,7 +53,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -91,7 +79,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -127,7 +115,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -208,12 +196,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-folgemassnahme",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_EmpfohleneFolgemassnahme",
   "title" : "MII PR MolGen Empfohlene Folgemaßnahme",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -239,7 +227,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das Profil dieser Task Ressource beschreibt die empfohlenen Folgemaßnahmen.",
+  "description" : "This profile of the Task resource describes the follow-up actions recommended on the basis of the genetic findings.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil der Task-Ressource beschreibt die empfohlenen Folgemaßnahmen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -247,6 +248,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-emp
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Constrain the FHIR Task resource for the exchange of follow-up actions recommended in a molecular genetic report in the MII Core Data Set.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "MII-KDS",

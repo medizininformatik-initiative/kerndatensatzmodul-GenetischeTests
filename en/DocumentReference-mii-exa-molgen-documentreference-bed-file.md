@@ -1,10 +1,6 @@
-# BED File for Target Regions - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# BED file with the target regions (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **BED File for Target Regions**
-
-## Example DocumentReference: BED File for Target Regions
+## Example DocumentReference: BED file with the target regions (WES case)
 
 -------
 
@@ -16,7 +12,7 @@
 
 **type**: BED file - Agilent SureSelect V7 target regions
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-molgen-patient.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-molgen-patient.md)
 
 > **content**
 

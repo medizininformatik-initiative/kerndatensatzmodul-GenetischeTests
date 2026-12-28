@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Examples - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1</title>
+    <title>Examples - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,13 +64,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"10"}
-    h3,h4,h5,h6{--heading-prefix:"10"}</style>
+    <style type="text/css">h2{--heading-prefix:"11"}
+    h3,h4,h5,h6{--heading-prefix:"11"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.2 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -243,6 +246,7 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <li><a href="value-sets.html">Value Sets</a></li>
+      <li><a href="code-systems.html">Code Systems</a></li>
       <!-- OPTIONAL (0..1) — see docs/optional-pages.md -->
       <li><a href="examples.html">Examples</a></li>
     </ul>
@@ -269,9 +273,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -284,6 +289,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -291,7 +297,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Examples</b></li>
@@ -314,7 +320,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht (v2027.0.0-ballot.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht (v2027.0.2: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Examples</h2>
   
 
@@ -329,20 +335,97 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
-</div>
 
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#example-cases" id="markdown-toc-example-cases">Example cases</a></li>
+  <li><a href="#standalone-examples" id="markdown-toc-standalone-examples">Standalone examples</a></li>
+</ul>
+
+</div>
 <!-- markdownlint-disable MD041 -->
-<!-- Source: kerndatensatz-basis input/pagecontent/examples.md.
-     German mirror: input/translations/de/pagecontent/examples.md. -->
-<p>This page lists the example instances of the <strong>Molekulargenetischer Befundbericht</strong> module. The
-template ships the synthetic example
-the <a href="artifacts.html">Artifacts Summary</a>.</p>
+<!-- Default-language (English) page. German mirror:
+     input/translations/de/pagecontent/examples.md. The case names used here are
+     the ones the example titles and descriptions carry (Title/Description in
+     input/fsh) - keep the two in step. -->
+<p>This page gives an overview of the example instances of the <strong>Molekulargenetischer Befundbericht</strong>
+module. The complete list, with a description of every instance, is on the
+<a href="artifacts.html">Artifacts Summary</a>.</p>
 
 <p class="bg-warning"><strong>Synthetic data only</strong> — never use real or realistic-looking patient data in
 examples.</p>
+
+<h3 id="example-cases">Example cases</h3>
+
+<p>Most examples belong to one of seven cases. The title of every example names its case in
+parentheses, and its description says what role the instance plays in it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Case</th>
+      <th>Content</th>
+      <th>Central resource</th>
+      <th>Transaction bundle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>BRAF</strong></td>
+      <td>Colorectal adenocarcinoma with the BRAF variant c.1799T&gt;A; patient 1</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-1.html">report</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-1-braf.html">bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>NIPBL</strong></td>
+      <td>Cornelia de Lange syndrome with a NIPBL variant; patient 2; a laboratory view and a clinical view with phenotypic features</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-2.html">report</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-befund-2-nipbl.html">bundle 1</a> · <a href="Bundle-mii-exa-befund-bundle-befund-2-nipbl-clinical.html">bundle 2</a></td>
+    </tr>
+    <tr>
+      <td><strong>BRCA1</strong></td>
+      <td>BRCA1 variant with a family history of breast and ovarian cancer, TruRisk panel; patient 3</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.html">report</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.html">bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>SRCC</strong></td>
+      <td>Signet ring cell carcinoma of the stomach with the CTNNA1 variant c.1030del; patient 4</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-srcc.html">report</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-befund-srcc.html">bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>FGFR2 fusion</strong></td>
+      <td>Intrahepatic bile duct carcinoma with an FGFR2-DBP fusion and a medication recommendation; patient 5</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.html">report</a></td>
+      <td><a href="Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.html">bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>WES</strong></td>
+      <td>Whole exome sequencing with full technical documentation (devices, kit, protocol, files, metrics) and the KMT2A variant c.3451C&gt;T</td>
+      <td><a href="DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.html">report</a></td>
+      <td><a href="Bundle-mii-exa-molgen-bundle-comprehensive-wes.html">bundle</a></td>
+    </tr>
+    <tr>
+      <td><strong>TSO500</strong></td>
+      <td>Tumor profiling of a non-small cell lung carcinoma with the TruSight Oncology 500 panel: catalog entry, kit lot, specimen and analyses, without a report</td>
+      <td><a href="Procedure-mii-exa-molgen-genomic-study-tso500.html">genomic study</a></td>
+      <td>–</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Two practitioners (the laboratory physician and the requesting physician) are shared by the
+first five cases. Patient 1 is also the subject of the WES and TSO500 examples and of the
+family history examples.</p>
+
+<h3 id="standalone-examples">Standalone examples</h3>
+
+<p>A few examples show a single aspect and belong to no case: the copy number variant in the
+SMO gene with its diagnostic implication and molecular consequence, and the family history
+examples of patient 1 (father with type 2 diabetes, mother with myocardial infarction,
+sister with retinal disorder, paternal grandmother).</p>
 
 
 
@@ -358,9 +441,11 @@ examples.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -368,8 +453,12 @@ examples.</p>
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.0-ballot.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Sun, Sep 13, 2026 17:10+0000">2026-09-13</span>
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-28 10:59:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -379,9 +468,8 @@ examples.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -392,10 +480,25 @@ examples.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

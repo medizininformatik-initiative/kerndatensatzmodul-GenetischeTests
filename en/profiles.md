@@ -1,7 +1,4 @@
-# Profiles - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Profiles**
+# Profiles - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Profiles
 
@@ -366,7 +363,7 @@ Three dedicated extensions extend the standard resource:
 * **Verwandtschaftsverhältnis**: type of relationship (biological/adopted)
 * **Familiäre Linie**: maternal or paternal side
 
-For details see [Extensions](extensions.md) 
+For details see [Extensions](extensions.md)
 
 #### Clinical significance of the family history
 

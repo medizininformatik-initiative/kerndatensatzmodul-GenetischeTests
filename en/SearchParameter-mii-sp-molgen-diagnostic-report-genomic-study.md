@@ -1,18 +1,6 @@
-# mii-sp-molgen-diagnostic-report-genomic-study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# MII SP MolGen DiagnosticReport Genomic Study - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-molgen-diagnostic-report-genomic-study**
-
-## SearchParameter: mii-sp-molgen-diagnostic-report-genomic-study 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-GenomicStudy | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-11-08 | *Computable Name*:SP_MII_MolGen_DiagnosticReport_GenomicStudy |
-
- 
-Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it. 
+## SearchParameter: MII SP MolGen DiagnosticReport Genomic Study 
 
 
 
@@ -34,7 +22,7 @@ Finds the reports produced by a given genomic study, which is the link from the 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -66,7 +54,7 @@ Finds the reports produced by a given genomic study, which is the link from the 
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -136,11 +124,11 @@ Finds the reports produced by a given genomic study, which is the link from the 
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-GenomicStudy",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_DiagnosticReport_GenomicStudy",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-11-08",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +155,19 @@ Finds the reports produced by a given genomic study, which is the link from the 
     }]
   }],
   "description" : "Finds the reports produced by a given genomic study, which is the link from the clinical report back to the investigation behind it. The reference sits in the genomic-study-reference extension; DiagnosticReport has no base search parameter for it.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Findet die Befundberichte, die aus einer bestimmten genomischen Studie hervorgegangen sind, also die Verbindung vom klinischen Bericht zurück zur zugrunde liegenden Untersuchung. Die Referenz steht in der Extension genomic-study-reference; DiagnosticReport hat dafür keinen Basis-Suchparameter."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -174,6 +175,7 @@ Finds the reports produced by a given genomic study, which is the link from the 
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Enable searching for molecular genetic reports by the genomic study they result from.",
   "code" : "genomic-study",
   "base" : ["DiagnosticReport"],
   "type" : "reference",

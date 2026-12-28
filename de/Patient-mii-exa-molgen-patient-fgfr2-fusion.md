@@ -1,10 +1,6 @@
-# mii-exa-molgen-patient-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Patient 5 (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-patient-fgfr2-fusion**
-
-## Beispiel Patient: mii-exa-molgen-patient-fgfr2-fusion
+## Beispiel Patient: Patient 5 (FGFR2 fusion case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Anonymous Patient Female, DoB: 1964-05 ( pseudonymized (use: usual, ))
+Anonymous Patient Female, DoB: 1964-05 ( pseudonymized: 3337167192 (use: usual))
 
 -------
 

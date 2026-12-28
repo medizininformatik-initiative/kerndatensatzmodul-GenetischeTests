@@ -1,10 +1,6 @@
-# mii-exa-molgen-practitioner-physician - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Requesting physician (shared by five cases) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-molgen-practitioner-physician**
-
-## Beispiel Practitioner: mii-exa-molgen-practitioner-physician
+## Beispiel Practitioner: Requesting physician (shared by five cases)
 
 -------
 
@@ -12,9 +8,13 @@
 
 -------
 
-**active**: true
+Dr. Linda Rubens(official)
 
-**name**: Dr. Linda Rubens(Official)
+-------
+
+| | |
+| :--- | :--- |
+| Active: | true |
 
 
 

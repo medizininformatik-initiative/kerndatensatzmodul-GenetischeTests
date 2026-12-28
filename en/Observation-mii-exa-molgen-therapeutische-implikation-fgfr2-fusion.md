@@ -1,10 +1,6 @@
-# mii-exa-molgen-therapeutische-implikation-fgfr2-fusion - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
+# Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-molgen-therapeutische-implikation-fgfr2-fusion**
-
-## Example Observation: mii-exa-molgen-therapeutische-implikation-fgfr2-fusion
+## Example Observation: Therapeutic implication of the FGFR2 fusion (FGFR2 fusion case)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md) version: 2027.0.0-ballot.1, [Therapeutic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-therapeutic-implication.html) version: 3.0.0
+Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-molgen-therapeutische-implikation.md) version: 2027.0.2, [Therapeutic Implication](http://hl7.org/fhir/uv/genomics-reporting/STU3/StructureDefinition-therapeutic-implication.html) version: 3.0.0
 
 **status**: Final
 
@@ -20,11 +16,11 @@ Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-
 
 **code**: Therapeutic Implication
 
-**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized (use: usual, ))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
+**subject**: [Anonymous Patient Female, DoB: 1964-05 ( pseudonymized: 3337167192 (use: usual))](Patient-mii-exa-molgen-patient-fgfr2-fusion.md)
 
 **effective**: 2022-11-30
 
-**performer**: [Practitioner Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
+**performer**: [Dr. Daniel Schmidt(official)](Practitioner-mii-exa-molgen-practitioner-lab.md)
 
 **derivedFrom**: [Observation Genetic variant assessment](Observation-mii-exa-molgen-variante-fgfr2-fusion.md)
 
@@ -45,7 +41,7 @@ Profiles: [MII PR MolGen Therapeutische Implikation](StructureDefinition-mii-pr-
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-therapeutische-implikation-fgfr2-fusion",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation|2027.0.0-ballot.1",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/therapeutische-implikation|2027.0.2",
     "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/therapeutic-implication|3.0.0"]
   },
   "status" : "final",

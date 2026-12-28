@@ -1,18 +1,6 @@
-# MII VS MolGen Familiäre Linie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MolGen Familiäre Linie**
+# MII VS MolGen Familiäre Linie - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## ValueSet: MII VS MolGen Familiäre Linie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-familiaere-linie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-13 | *Computable Name*:MII_VS_MolGen_FamiliaereLinie |
-
- 
-ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen. 
 
  **References** 
 
@@ -48,7 +36,7 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -82,10 +70,6 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +144,22 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ValueSet/mii-vs-molgen-familiaere-linie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.2",
   "name" : "MII_VS_MolGen_FamiliaereLinie",
   "title" : "MII VS MolGen Familiäre Linie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-13T17:10:50+00:00",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -197,7 +185,20 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für die Angabe der familären Linie zwischen Patient und Familienangehörigen.",
+  "description" : "Value set for the family line between the patient and a family member.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Angabe der familiären Linie zwischen Patient und Familienangehörigen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,6 +206,8 @@ ValueSet für die Angabe der familären Linie zwischen Patient und Familienangeh
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Include SNOMED CT concepts used to represent the family line between the patient and a family member.",
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",

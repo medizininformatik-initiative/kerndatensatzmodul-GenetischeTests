@@ -1,11 +1,6 @@
-<!-- TODO:REVIEW machine translation of input/translations/de/intro-notes/StructureDefinition-mii-pr-molgen-variante-intro.md - reviewed at Gate C -->
-<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
-     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
-     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
+***
 
----
-
-#### Description
+### Description
 
 This profile allows a complete description of the variant found, using properties from a wide range of testing methods.
 
@@ -14,7 +9,7 @@ This profile allows a complete description of the variant found, using propertie
 * The description of complex variants, e.g. the representation of 'Compound Heterozygous', is done via two Variant instances, as described 
 [here](http://hl7.org/fhir/uv/genomics-reporting/sequencing.html#representing-compound-heterozygotes)
 
-#### Recommendation on reference sequences
+### Recommendation on reference sequences
 
 For the unambiguous and interoperable representation of variants using HGVS nomenclature, the use of **MANE (Matched Annotation from NCBI and EMBL-EBI)** transcripts is recommended:
 
@@ -37,7 +32,6 @@ Example of the correct entry in `component[representative-transcript-ref-seq]`:
 
 Further information on MANE: https://www.ncbi.nlm.nih.gov/refseq/MANE/
 
-<!-- TODO:REVIEW unresolved FQL metadata block below (url/status/version). references/fql-crosswalk.md says to drop such a block, because the publisher generates that header itself. Carried over verbatim because this task translates only; the same block stands in the German file. The select labels stay German ("Basis") since they sit inside a code block. -->
 
 ---
 
@@ -45,7 +39,7 @@ The profile is derived from the profile [Variant](http://hl7.org/fhir/uv/genomic
 
 ---
 
-#### Profile
+### Profile
 
 ---
 | FHIR element | Logical data set |
@@ -122,3 +116,7 @@ Example 4: Variant BRCA1
 - [`mii-exa-molgen-device-sequencer-2`](Device-mii-exa-molgen-device-sequencer-2.html) — Example of the Device referenced in example 2 above
 - [`mii-exa-molgen-variante-cnv-4`](Observation-mii-exa-molgen-variante-cnv-4.html) — Example 3: Copy number variant in the SMO gene
 - [`mii-exa-molgen-variante-brca1`](Observation-mii-exa-molgen-variante-brca1.html) — Example 4: Variant BRCA1
+
+<!-- Migrated from the Simplifier guide TechnischeImplementierung/GenetischeBefunde/Variante-Observation.page.md
+     (source tree implementation-guides/ImplementationGuide-2026.x-DE, commit 79eaf41, migration 2026-08-28).
+     Simplifier directives are resolved according to references/fql-crosswalk.md. -->
