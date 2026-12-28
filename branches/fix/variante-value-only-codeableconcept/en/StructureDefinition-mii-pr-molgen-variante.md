@@ -569,6 +569,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
       "mustSupport" : true
     },
     {

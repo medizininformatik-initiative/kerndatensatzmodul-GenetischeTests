@@ -609,6 +609,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-molge
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
       "mustSupport" : true
     },
     {
