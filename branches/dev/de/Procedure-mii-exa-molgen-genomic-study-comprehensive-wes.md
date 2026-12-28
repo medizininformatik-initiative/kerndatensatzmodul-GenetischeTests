@@ -1,4 +1,4 @@
-# Genomic study: whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study: whole exome sequencing (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Procedure: Genomic study: whole exome sequencing (WES case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.1
+Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.2
 
 **Genomic Study Analysis Extension**: [Procedure: extension = ->Specimen: identifier = https://www.medizininformatik-initiative.de/fhir/sid/specimen-ids#EDTA-2024-001; type = Plasma specimen,,DNA hybridization; status = completed; category = Laboratory](Procedure-mii-exa-molgen-genomic-study-analysis-wes-library-prep.md)
 
@@ -31,7 +31,7 @@ Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-comprehensive-wes",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext",

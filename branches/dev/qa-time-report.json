@@ -1,57 +1,67 @@
 {
-  "date" : "Mon, 28 Dec, 2026 09:29:54 +0000",
+  "date" : "Mon, 28 Dec, 2026 09:41:57 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-molgen.json",
     "size" : 79717,
     "processes" : [{
       "activity" : "load",
-      "start" : 45,
-      "length" : 216
+      "start" : 60,
+      "length" : 149
+    },
+    {
+      "activity" : "scan",
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 16
+      "start" : 62,
+      "length" : 14
     },
     {
       "activity" : "generateNarratives",
-      "start" : 48,
-      "length" : 113
+      "start" : 63,
+      "length" : 158
     },
     {
       "activity" : "validate",
-      "start" : 159,
-      "length" : 17569
+      "start" : 160,
+      "length" : 7785
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 51
+      "start" : 352,
+      "length" : 26
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 92
+      "start" : 353,
+      "length" : 108
     },
     {
       "activity" : "generate2",
-      "start" : 407,
-      "length" : 275
+      "start" : 370,
+      "length" : 195
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 8
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 2
     }]
   },
@@ -60,57 +70,62 @@
     "size" : 38116,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 8
+      "start" : 59,
+      "length" : 7
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 38
+      "start" : 59,
+      "length" : 45
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 1
     },
     {
       "activity" : "load-configure",
-      "start" : 48,
+      "start" : 62,
       "length" : 2
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 62,
       "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 48,
-      "length" : 3790
+      "start" : 63,
+      "length" : 3483
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 177,
-      "length" : 41337
+      "start" : 168,
+      "length" : 36444
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 14
+      "start" : 352,
+      "length" : 12
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 22
+      "start" : 353,
+      "length" : 29
     },
     {
       "activity" : "generate2",
-      "start" : 408,
-      "length" : 5347
+      "start" : 370,
+      "length" : 4647
     },
     {
       "activity" : "generateExampleZip",
-      "start" : 496,
+      "start" : 453,
       "length" : 1
     }]
   },
@@ -119,243 +134,238 @@
     "size" : 42332,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 10
+      "start" : 59,
+      "length" : 11
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 59,
+      "length" : 8
+    },
+    {
+      "activity" : "load",
+      "start" : 59,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 5
+      "start" : 60,
+      "length" : 6
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 60,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 5
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 5
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 7
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 62,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 52,
-      "length" : 2217
+      "start" : 66,
+      "length" : 1913
     },
     {
       "activity" : "validate",
-      "start" : 218,
-      "length" : 31512
+      "start" : 205,
+      "length" : 27709
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 7
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 21
+      "start" : 353,
+      "length" : 28
     },
     {
       "activity" : "generate2",
-      "start" : 413,
-      "length" : 1816
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 375,
+      "length" : 1608
     }]
   },
   {
@@ -363,43 +373,48 @@
     "size" : 18905,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
+      "activity" : "load",
+      "start" : 59,
+      "length" : 1
+    },
+    {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 54,
-      "length" : 2217
+      "start" : 68,
+      "length" : 1966
     },
     {
       "activity" : "validate",
-      "start" : 250,
-      "length" : 8937
+      "start" : 233,
+      "length" : 7883
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 6
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 44
+      "start" : 353,
+      "length" : 13
     },
     {
       "activity" : "generate2",
-      "start" : 415,
-      "length" : 38
+      "start" : 377,
+      "length" : 34
     }]
   },
   {
@@ -407,43 +422,43 @@
     "size" : 20551,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 5
-    },
-    {
-      "activity" : "load",
-      "start" : 44,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 56,
-      "length" : 5235
-    },
-    {
-      "activity" : "validate",
-      "start" : 259,
-      "length" : 14956
-    },
-    {
-      "activity" : "translate",
-      "start" : 386,
+      "start" : 59,
       "length" : 4
     },
     {
+      "activity" : "load",
+      "start" : 59,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 70,
+      "length" : 4581
+    },
+    {
+      "activity" : "validate",
+      "start" : 240,
+      "length" : 13085
+    },
+    {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 5
+    },
+    {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 12
+      "start" : 353,
+      "length" : 14
     },
     {
       "activity" : "generate2",
-      "start" : 415,
-      "length" : 6571
+      "start" : 377,
+      "length" : 5657
     }]
   },
   {
@@ -451,238 +466,248 @@
     "size" : 35557,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 4
-    },
-    {
-      "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 4
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 6
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
+      "start" : 63,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 61,
-      "length" : 1739
+      "start" : 75,
+      "length" : 1530
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 168,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 274,
-      "length" : 1475
+      "start" : 254,
+      "length" : 1361
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 6
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 18
+      "start" : 353,
+      "length" : 22
     },
     {
       "activity" : "generate2",
-      "start" : 421,
-      "length" : 1815
+      "start" : 382,
+      "length" : 1563
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -690,53 +715,53 @@
     "size" : 29571,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 6
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 18
+      "start" : 59,
+      "length" : 23
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 63,
-      "length" : 1824
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
+      "start" : 76,
+      "length" : 1608
     },
     {
       "activity" : "validate",
-      "start" : 275,
-      "length" : 24990
+      "start" : 255,
+      "length" : 21881
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 16
+      "start" : 353,
+      "length" : 22
     },
     {
       "activity" : "generate2",
-      "start" : 423,
-      "length" : 157
+      "start" : 384,
+      "length" : 131
     }]
   },
   {
@@ -744,43 +769,48 @@
     "size" : 27371,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 4
+      "start" : 59,
+      "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 6
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "activity" : "load",
+      "start" : 59,
       "length" : 1
     },
     {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 2
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 65,
-      "length" : 3932
+      "start" : 78,
+      "length" : 3402
     },
     {
       "activity" : "validate",
-      "start" : 300,
-      "length" : 20416
+      "start" : 277,
+      "length" : 17871
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 6
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 12
+      "start" : 353,
+      "length" : 17
     },
     {
       "activity" : "generate2",
-      "start" : 423,
-      "length" : 5291
+      "start" : 384,
+      "length" : 4576
     }]
   },
   {
@@ -788,62 +818,67 @@
     "size" : 66241,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 5
+      "start" : 59,
+      "length" : 6
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 52
+      "start" : 60,
+      "length" : 49
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 63,
       "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 44
+      "start" : 81,
+      "length" : 46
     },
     {
       "activity" : "validate",
-      "start" : 158,
-      "length" : 1367
+      "start" : 159,
+      "length" : 1191
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 6
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 34
+      "start" : 353,
+      "length" : 46
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 92
+      "start" : 388,
+      "length" : 78
     },
     {
       "activity" : "makeDependencies",
-      "start" : 467,
+      "start" : 426,
       "length" : 1
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 6
+      "start" : 454,
+      "length" : 5
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -852,33 +887,33 @@
     "size" : 633,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 2
+      "start" : 295,
+      "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 23
+      "start" : 389,
+      "length" : 20
     }]
   },
   {
@@ -886,33 +921,38 @@
     "size" : 613,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 3
+      "start" : 168,
+      "length" : 1
     },
     {
-      "activity" : "translate",
-      "start" : 386,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 387,
+      "activity" : "validate",
+      "start" : 295,
       "length" : 2
     },
     {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 17
     }]
   },
   {
@@ -920,33 +960,33 @@
     "size" : 666,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 1
+      "start" : 295,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
+      "start" : 389,
+      "length" : 18
     }]
   },
   {
@@ -954,33 +994,33 @@
     "size" : 555,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 2
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 15
+      "start" : 389,
+      "length" : 19
     }]
   },
   {
@@ -988,33 +1028,33 @@
     "size" : 1585,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 3
+      "start" : 81,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 7
+      "start" : 295,
+      "length" : 6
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1022,33 +1062,33 @@
     "size" : 2188,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 9
+      "start" : 295,
+      "length" : 8
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 4
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -1056,33 +1096,33 @@
     "size" : 643,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 3
-    },
-    {
-      "activity" : "validate",
-      "start" : 321,
+      "start" : 81,
       "length" : 2
     },
     {
+      "activity" : "validate",
+      "start" : 295,
+      "length" : 1
+    },
+    {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 10
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -1090,33 +1130,33 @@
     "size" : 237,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 1
+      "start" : 81,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -1124,32 +1164,32 @@
     "size" : 228,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 2
+      "start" : 81,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 2
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 9
     }]
   },
@@ -1158,62 +1198,67 @@
     "size" : 218,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 2
+      "start" : 81,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 1
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
     "name" : "fsh-generated/resources/Device-mii-exa-molgen-device-thermofisher-ionchef.json",
     "size" : 528,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 59,
+      "length" : 1
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -1221,33 +1266,33 @@
     "size" : 564,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 2
+      "start" : 81,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 2
+      "start" : 295,
+      "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 10
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -1255,37 +1300,37 @@
     "size" : 799,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 81,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
+      "start" : 295,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 25
+      "start" : 389,
+      "length" : 24
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 1
     }]
   },
@@ -1294,33 +1339,33 @@
     "size" : 2573,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 446
+      "start" : 81,
+      "length" : 386
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 266
+      "start" : 295,
+      "length" : 215
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
+      "start" : 389,
+      "length" : 13
     }]
   },
   {
@@ -1328,37 +1373,37 @@
     "size" : 7288,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
-      "activity" : "load-configure",
-      "start" : 48,
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 82,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 127
+      "start" : 295,
+      "length" : 188
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 387,
-      "length" : 4
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 13
     }]
   },
@@ -1367,33 +1412,33 @@
     "size" : 3150,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 82,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 87
+      "start" : 295,
+      "length" : 85
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 15
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1401,38 +1446,38 @@
     "size" : 1683,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 82,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 108
+      "start" : 295,
+      "length" : 101
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 10
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 453,
+      "length" : 1
     }]
   },
   {
@@ -1440,33 +1485,33 @@
     "size" : 1686,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 82,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 143
+      "start" : 295,
+      "length" : 105
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 2
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1474,33 +1519,33 @@
     "size" : 3461,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 1
+      "start" : 82,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 321,
-      "length" : 122
+      "start" : 295,
+      "length" : 146
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1508,32 +1553,32 @@
     "size" : 2467,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 82,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 322,
-      "length" : 198
+      "start" : 296,
+      "length" : 211
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 12
     }]
   },
@@ -1542,32 +1587,32 @@
     "size" : 533,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 442
+      "start" : 82,
+      "length" : 401
     },
     {
       "activity" : "validate",
-      "start" : 322,
+      "start" : 296,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 9
     }]
   },
@@ -1576,32 +1621,32 @@
     "size" : 698,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 451
+      "start" : 82,
+      "length" : 411
     },
     {
       "activity" : "validate",
-      "start" : 322,
-      "length" : 2
+      "start" : 296,
+      "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 9
     }]
   },
@@ -1610,32 +1655,32 @@
     "size" : 1549,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 3
+      "start" : 82,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 322,
-      "length" : 3
+      "start" : 296,
+      "length" : 4
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 11
     }]
   },
@@ -1644,32 +1689,32 @@
     "size" : 2096,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
+      "start" : 82,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 322,
-      "length" : 4101
+      "start" : 296,
+      "length" : 3553
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 10
     }]
   },
@@ -1678,32 +1723,32 @@
     "size" : 2803,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 879
+      "start" : 82,
+      "length" : 754
     },
     {
       "activity" : "validate",
-      "start" : 326,
-      "length" : 5154
+      "start" : 299,
+      "length" : 4526
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 15
     }]
   },
@@ -1712,32 +1757,37 @@
     "size" : 3437,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
+      "start" : 83,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 331,
-      "length" : 2525
+      "start" : 304,
+      "length" : 2178
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 11
     }]
   },
@@ -1746,32 +1796,37 @@
     "size" : 2595,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
+      "start" : 83,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 334,
-      "length" : 3581
+      "start" : 306,
+      "length" : 3109
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 11
     }]
   },
@@ -1780,38 +1835,38 @@
     "size" : 1489,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 2
+      "start" : 83,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 337,
-      "length" : 2067
+      "start" : 309,
+      "length" : 1803
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 2
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 26
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 10
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 453,
+      "length" : 1
     }]
   },
   {
@@ -1819,38 +1874,33 @@
     "size" : 592,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 441
+      "start" : 83,
+      "length" : 393
     },
     {
       "activity" : "validate",
-      "start" : 339,
+      "start" : 311,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 10
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1858,33 +1908,33 @@
     "size" : 1604,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 4
+      "start" : 84,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 339,
+      "start" : 311,
       "length" : 35
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 10
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -1892,38 +1942,33 @@
     "size" : 3282,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 4
+      "start" : 84,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 339,
-      "length" : 37
+      "start" : 311,
+      "length" : 42
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 496,
-      "length" : 1
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1931,33 +1976,33 @@
     "size" : 3073,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 869
+      "start" : 84,
+      "length" : 757
     },
     {
       "activity" : "validate",
-      "start" : 339,
-      "length" : 39
+      "start" : 311,
+      "length" : 37
     },
     {
       "activity" : "translate",
-      "start" : 386,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 17
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -1965,38 +2010,33 @@
     "size" : 2036,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 2
+      "start" : 84,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 339,
-      "length" : 8442
+      "start" : 311,
+      "length" : 7335
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 15
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 497,
-      "length" : 1
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -2004,33 +2044,33 @@
     "size" : 2379,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 436
+      "start" : 84,
+      "length" : 386
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 42
+      "start" : 318,
+      "length" : 18
     },
     {
       "activity" : "translate",
-      "start" : 386,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 15
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -2038,33 +2078,33 @@
     "size" : 1623,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 3
-    },
-    {
-      "activity" : "validate",
-      "start" : 348,
-      "length" : 26
-    },
-    {
-      "activity" : "translate",
-      "start" : 386,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 85,
       "length" : 2
     },
     {
+      "activity" : "validate",
+      "start" : 318,
+      "length" : 19
+    },
+    {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 13
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2072,33 +2112,33 @@
     "size" : 2756,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 38
+      "start" : 318,
+      "length" : 34
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 3
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 4
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2106,38 +2146,38 @@
     "size" : 2294,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 44,
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 4
+      "start" : 85,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 30
+      "start" : 318,
+      "length" : 25
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 13
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2145,38 +2185,33 @@
     "size" : 2337,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 44
+      "start" : 318,
+      "length" : 24
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -2184,33 +2219,33 @@
     "size" : 2342,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 48
+      "start" : 319,
+      "length" : 30
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2218,33 +2253,33 @@
     "size" : 1401,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 8
+      "start" : 319,
+      "length" : 6
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2252,33 +2287,33 @@
     "size" : 1607,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 57
+      "start" : 319,
+      "length" : 36
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2286,33 +2321,38 @@
     "size" : 2374,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
+      "activity" : "scanForUsageStats",
+      "start" : 168,
+      "length" : 1
+    },
+    {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 50
+      "start" : 319,
+      "length" : 46
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 12
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -2320,38 +2360,33 @@
     "size" : 3334,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 348,
-      "length" : 1362
+      "start" : 319,
+      "length" : 1167
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 12
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
     }]
   },
   {
@@ -2359,33 +2394,33 @@
     "size" : 3055,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 350,
-      "length" : 2661
+      "start" : 320,
+      "length" : 2321
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 12
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -2393,33 +2428,38 @@
     "size" : 1418,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 352,
-      "length" : 6
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 85,
       "length" : 2
     },
     {
+      "activity" : "validate",
+      "start" : 322,
+      "length" : 5
+    },
+    {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 10
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2427,33 +2467,33 @@
     "size" : 864,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 1
+      "start" : 322,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2461,33 +2501,33 @@
     "size" : 875,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
+      "start" : 85,
       "length" : 1
     },
     {
       "activity" : "validate",
+      "start" : 322,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
       "start" : 352,
       "length" : 2
     },
     {
-      "activity" : "translate",
-      "start" : 387,
-      "length" : 4
-    },
-    {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 9
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2495,32 +2535,32 @@
     "size" : 862,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 1
+      "start" : 85,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 10
     }]
   },
@@ -2529,33 +2569,33 @@
     "size" : 868,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 2
-    },
-    {
-      "activity" : "validate",
-      "start" : 352,
+      "start" : 85,
       "length" : 1
     },
     {
+      "activity" : "validate",
+      "start" : 322,
+      "length" : 2
+    },
+    {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2563,38 +2603,33 @@
     "size" : 3300,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 1
+      "start" : 85,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 45
+      "start" : 322,
+      "length" : 38
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2602,33 +2637,33 @@
     "size" : 3300,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 2
+      "start" : 85,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 25
+      "start" : 322,
+      "length" : 22
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 11
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -2636,37 +2671,32 @@
     "size" : 5304,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 3912
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
+      "start" : 85,
+      "length" : 3342
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 16
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 4
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 5
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 13
     }]
   },
@@ -2675,33 +2705,38 @@
     "size" : 5346,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 77,
-      "length" : 3884
+      "start" : 88,
+      "length" : 3415
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 16
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 5
+      "start" : 353,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 13
+      "start" : 389,
+      "length" : 76
     }]
   },
   {
@@ -2709,33 +2744,38 @@
     "size" : 5200,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 2
+    },
+    {
+      "activity" : "scan",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 7425
+      "start" : 92,
+      "length" : 6417
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 17
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 4
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 6
+    },
+    {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 49
+      "start" : 389,
+      "length" : 18
     }]
   },
   {
@@ -2743,38 +2783,33 @@
     "size" : 4082,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 88,
-      "length" : 2636
+      "start" : 98,
+      "length" : 2230
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 14
+      "start" : 322,
+      "length" : 15
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 4
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 17
+      "start" : 389,
+      "length" : 16
     }]
   },
   {
@@ -2782,33 +2817,33 @@
     "size" : 3212,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 91,
-      "length" : 1720
+      "start" : 100,
+      "length" : 1496
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 7
+      "start" : 322,
+      "length" : 6
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 16
+      "start" : 389,
+      "length" : 14
     }]
   },
   {
@@ -2816,33 +2851,38 @@
     "size" : 2797,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 93,
-      "length" : 870
+      "start" : 102,
+      "length" : 791
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 8
+      "start" : 322,
+      "length" : 9
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 15
+      "start" : 389,
+      "length" : 13
     }]
   },
   {
@@ -2850,33 +2890,33 @@
     "size" : 4834,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 93,
-      "length" : 5682
+      "start" : 102,
+      "length" : 4896
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 15
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 4
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 14
+      "start" : 389,
+      "length" : 15
     }]
   },
   {
@@ -2884,33 +2924,33 @@
     "size" : 1769,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 59,
       "length" : 2
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 3
+    },
+    {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 9
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -2918,37 +2958,27 @@
     "size" : 1761,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load-configure",
-      "start" : 48,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
+      "start" : 389,
       "length" : 10
     }]
   },
@@ -2957,28 +2987,38 @@
     "size" : 595,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 62,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 1
+      "start" : 322,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 429,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -2986,38 +3026,33 @@
     "size" : 583,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 2
+      "start" : 322,
+      "length" : 57
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 10
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -3025,33 +3060,33 @@
     "size" : 2449,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 2
+      "start" : 322,
+      "length" : 5
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 12
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -3059,48 +3094,53 @@
     "size" : 1165,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 4
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 27
+      "start" : 107,
+      "length" : 28
     },
     {
       "activity" : "validate",
-      "start" : 176,
-      "length" : 583
-    },
-    {
-      "activity" : "validate",
-      "start" : 352,
-      "length" : 1
+      "start" : 168,
+      "length" : 503
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 18
+      "start" : 389,
+      "length" : 14
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 454,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -3108,33 +3148,33 @@
     "size" : 298,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 1
+      "start" : 322,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
     }]
   },
   {
@@ -3142,33 +3182,33 @@
     "size" : 370,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 8
+      "start" : 389,
+      "length" : 9
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 453,
+      "length" : 1
     }]
   },
   {
@@ -3176,33 +3216,33 @@
     "size" : 300,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 1
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 322,
       "length" : 2
     },
     {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 7
+      "start" : 389,
+      "length" : 8
     }]
   },
   {
@@ -3210,72 +3250,67 @@
     "size" : 759,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "loadDepInfo",
-      "start" : 48,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 2
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 352,
+      "start" : 322,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 9
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
     "name" : "fsh-generated/resources/Procedure-mii-exa-molgen-genomic-study-analysis-braf.json",
     "size" : 1958,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 44,
+      "activity" : "load-configure",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 2
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 352,
-      "length" : 443
+      "start" : 322,
+      "length" : 392
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 11
+      "start" : 389,
+      "length" : 10
     }]
   },
   {
@@ -3283,33 +3318,33 @@
     "size" : 3548,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 353,
-      "length" : 4810
+      "start" : 323,
+      "length" : 4264
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 12
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -3317,33 +3352,38 @@
     "size" : 6551,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 358,
-      "length" : 13551
+      "start" : 327,
+      "length" : 11693
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 18
+      "start" : 389,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 421,
+      "length" : 1
     }]
   },
   {
@@ -3351,33 +3391,33 @@
     "size" : 6137,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 371,
-      "length" : 9233
+      "start" : 339,
+      "length" : 7983
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 14
+      "start" : 389,
+      "length" : 12
     }]
   },
   {
@@ -3385,33 +3425,38 @@
     "size" : 2234,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
-      "length" : 10
+      "start" : 347,
+      "length" : 9
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 3
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 2
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 10
+      "start" : 389,
+      "length" : 11
     }]
   },
   {
@@ -3419,37 +3464,32 @@
     "size" : 1456,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 5
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 389,
       "length" : 9
     }]
   },
@@ -3458,32 +3498,32 @@
     "size" : 1442,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 4
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 389,
       "length" : 10
     }]
   },
@@ -3492,32 +3532,32 @@
     "size" : 2605,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 10
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 11
     }]
   },
@@ -3526,38 +3566,33 @@
     "size" : 1267,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 10
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 390,
+      "length" : 13
     }]
   },
   {
@@ -3565,33 +3600,38 @@
     "size" : 790,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 9
+      "start" : 390,
+      "length" : 10
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 453,
+      "length" : 1
     }]
   },
   {
@@ -3599,32 +3639,32 @@
     "size" : 786,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
-      "length" : 2
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
+      "start" : 347,
       "length" : 3
     },
     {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 2
+    },
+    {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 10
     }]
   },
@@ -3632,29 +3672,34 @@
     "name" : "fsh-generated/resources/Procedure-mii-exa-molgen-genomic-study-tso500.json",
     "size" : 1015,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 59,
+      "length" : 1
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 5
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 9
+      "start" : 390,
+      "length" : 10
     }]
   },
   {
@@ -3662,32 +3707,32 @@
     "size" : 1573,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 2
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 380,
-      "length" : 2
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
+      "start" : 347,
       "length" : 4
     },
     {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 3
+    },
+    {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 10
     }]
   },
@@ -3696,58 +3741,48 @@
     "size" : 5990,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 8
+      "start" : 60,
+      "length" : 9
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 16
+      "start" : 107,
+      "length" : 7
     },
     {
       "activity" : "validate",
-      "start" : 156,
-      "length" : 1207
+      "start" : 158,
+      "length" : 1080
     },
     {
       "activity" : "validate",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 5
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 13
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 1
+      "start" : 390,
+      "length" : 14
     }]
   },
   {
@@ -3755,43 +3790,53 @@
     "size" : 5928,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 4
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 2
     },
     {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 1
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 6
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 157,
-      "length" : 28
+      "start" : 159,
+      "length" : 27
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 14
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 454,
+      "length" : 1
     }]
   },
   {
@@ -3799,68 +3844,53 @@
     "size" : 5848,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 3
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
+      "start" : 60,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 15
+      "start" : 107,
+      "length" : 5
     },
     {
       "activity" : "validate",
-      "start" : 157,
+      "start" : 159,
       "length" : 25
     },
     {
       "activity" : "validate",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 18
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 496,
-      "length" : 1
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 1
+      "start" : 390,
+      "length" : 14
     }]
   },
   {
@@ -3868,48 +3898,48 @@
     "size" : 5867,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 157,
-      "length" : 27
-    },
-    {
-      "activity" : "validate",
-      "start" : 380,
-      "length" : 1
+      "start" : 159,
+      "length" : 25
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 15
+      "start" : 390,
+      "length" : 13
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 454,
+      "length" : 1
     }]
   },
   {
@@ -3917,48 +3947,48 @@
     "size" : 6095,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 4
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 157,
-      "length" : 29
+      "start" : 159,
+      "length" : 26
+    },
+    {
+      "activity" : "validate",
+      "start" : 347,
+      "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 4
+      "start" : 353,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 15
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 390,
+      "length" : 14
     }]
   },
   {
@@ -3966,57 +3996,47 @@
     "size" : 5816,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
-      "length" : 4
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 2
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 3
+      "activity" : "load",
+      "start" : 60,
+      "length" : 2
     },
     {
-      "activity" : "validate",
-      "start" : 158,
-      "length" : 29
-    },
-    {
-      "activity" : "validate",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 380,
-      "length" : 1
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "activity" : "load",
+      "start" : 60,
       "length" : 4
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 159,
+      "length" : 28
+    },
+    {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 13
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 1
     }]
   },
@@ -4025,33 +4045,38 @@
     "size" : 1664,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 2
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 5
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 4
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 11
+      "start" : 390,
+      "length" : 10
     }]
   },
   {
@@ -4059,32 +4084,32 @@
     "size" : 3373,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 4
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 12
     }]
   },
@@ -4093,37 +4118,32 @@
     "size" : 1558,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 1
+      "start" : 107,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 10
     }]
   },
@@ -4132,33 +4152,33 @@
     "size" : 1965,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 1
+      "start" : 107,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
+      "start" : 347,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 10
+      "start" : 390,
+      "length" : 9
     }]
   },
   {
@@ -4166,38 +4186,33 @@
     "size" : 2124,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
-      "length" : 3
+      "start" : 347,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 2
+      "start" : 353,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 11
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 497,
-      "length" : 1
     }]
   },
   {
@@ -4205,32 +4220,32 @@
     "size" : 1068,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 380,
-      "length" : 454
+      "start" : 347,
+      "length" : 384
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4239,32 +4254,32 @@
     "size" : 905,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 381,
+      "start" : 347,
       "length" : 4
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4273,33 +4288,33 @@
     "size" : 725,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 381,
+      "start" : 347,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 9
+      "start" : 390,
+      "length" : 8
     }]
   },
   {
@@ -4307,32 +4322,32 @@
     "size" : 1115,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 99,
-      "length" : 443
+      "start" : 107,
+      "length" : 377
     },
     {
       "activity" : "validate",
-      "start" : 381,
-      "length" : 881
+      "start" : 347,
+      "length" : 739
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4341,32 +4356,32 @@
     "size" : 729,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 2
+      "start" : 108,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 382,
+      "start" : 348,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4375,37 +4390,32 @@
     "size" : 761,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
+      "start" : 108,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 382,
-      "length" : 881
+      "start" : 348,
+      "length" : 763
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 3
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4414,32 +4424,32 @@
     "size" : 950,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 2
+      "start" : 108,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 383,
-      "length" : 2939
+      "start" : 349,
+      "length" : 2533
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4448,32 +4458,32 @@
     "size" : 730,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 1
+      "start" : 108,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 1
+      "start" : 353,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 430,
+      "start" : 390,
       "length" : 9
     }]
   },
@@ -4482,33 +4492,33 @@
     "size" : 728,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 2
+      "start" : 108,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 352,
       "length" : 2
     },
     {
+      "activity" : "generate1",
+      "start" : 353,
+      "length" : 3
+    },
+    {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 8
+      "start" : 390,
+      "length" : 9
     }]
   },
   {
@@ -4516,72 +4526,72 @@
     "size" : 59042,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 10
+      "start" : 59,
+      "length" : 12
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 20
+      "start" : 59,
+      "length" : 26
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 90
+      "start" : 60,
+      "length" : 105
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 354
+      "start" : 108,
+      "length" : 483
     },
     {
       "activity" : "validate",
-      "start" : 117,
-      "length" : 1827
+      "start" : 123,
+      "length" : 1664
     },
     {
       "activity" : "checkConformanceResources",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 6
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 95
+      "start" : 353,
+      "length" : 87
     },
     {
       "activity" : "generate2",
-      "start" : 430,
-      "length" : 2040
+      "start" : 390,
+      "length" : 1667
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 285
+      "start" : 421,
+      "length" : 278
     },
     {
       "activity" : "makeDependencies",
-      "start" : 474,
+      "start" : 431,
       "length" : 1
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 17
+      "start" : 454,
+      "length" : 18
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -4590,57 +4600,57 @@
     "size" : 7305,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 6
+      "start" : 59,
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 13
+      "start" : 60,
+      "length" : 15
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 8
-    },
-    {
-      "activity" : "validate",
-      "start" : 118,
-      "length" : 64
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "checkR4R4B",
+      "start" : 63,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 108,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 125,
+      "length" : 68
+    },
+    {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 13
+      "start" : 353,
+      "length" : 11
     },
     {
       "activity" : "generate2",
-      "start" : 432,
-      "length" : 490
+      "start" : 391,
+      "length" : 395
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 33
+      "start" : 422,
+      "length" : 26
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 1
     }]
   },
@@ -4649,47 +4659,62 @@
     "size" : 7247,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 6
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 12
+      "start" : 60,
+      "length" : 10
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 11
+      "start" : 108,
+      "length" : 10
     },
     {
       "activity" : "validate",
-      "start" : 118,
-      "length" : 73
+      "start" : 125,
+      "length" : 62
+    },
+    {
+      "activity" : "validate",
+      "start" : 168,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 13
+      "start" : 353,
+      "length" : 11
     },
     {
       "activity" : "generate2",
-      "start" : 432,
-      "length" : 329
+      "start" : 392,
+      "length" : 324
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 23
+      "start" : 422,
+      "length" : 25
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 2
     }]
   },
@@ -4698,62 +4723,62 @@
     "size" : 7279,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 6
+      "start" : 59,
+      "length" : 3
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 36
+      "start" : 60,
+      "length" : 10
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 7
+      "start" : 108,
+      "length" : 8
     },
     {
       "activity" : "validate",
-      "start" : 118,
+      "start" : 125,
       "length" : 59
     },
     {
       "activity" : "checkConformanceResources",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "scanForUsageStats",
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
+      "start" : 353,
       "length" : 11
     },
     {
       "activity" : "generate2",
-      "start" : 433,
-      "length" : 287
+      "start" : 392,
+      "length" : 274
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 23
+      "start" : 422,
+      "length" : 26
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
+      "start" : 454,
       "length" : 1
     }]
   },
@@ -4762,58 +4787,58 @@
     "size" : 7314,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 10
+      "start" : 60,
+      "length" : 8
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 6
+      "start" : 108,
+      "length" : 7
     },
     {
       "activity" : "validate",
-      "start" : 119,
-      "length" : 61
+      "start" : 125,
+      "length" : 68
     },
     {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
+      "activity" : "validate",
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 11
+      "start" : 353,
+      "length" : 14
     },
     {
       "activity" : "generate2",
-      "start" : 433,
-      "length" : 249
+      "start" : 392,
+      "length" : 303
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 25
+      "start" : 422,
+      "length" : 20
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 1
+      "start" : 454,
+      "length" : 2
     }]
   },
   {
@@ -4821,58 +4846,53 @@
     "size" : 7367,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 6
+      "start" : 59,
+      "length" : 5
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 7
+      "start" : 60,
+      "length" : 9
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 12
+      "start" : 108,
+      "length" : 8
     },
     {
       "activity" : "validate",
-      "start" : 119,
-      "length" : 57
+      "start" : 125,
+      "length" : 71
     },
     {
-      "activity" : "validateExpressions",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "translate",
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 11
+      "start" : 353,
+      "length" : 32
     },
     {
       "activity" : "generate2",
-      "start" : 433,
-      "length" : 239
+      "start" : 393,
+      "length" : 289
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 21
+      "start" : 422,
+      "length" : 14
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 2
+      "start" : 454,
+      "length" : 1
     }]
   },
   {
@@ -4880,68 +4900,63 @@
     "size" : 22943,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 11
+      "start" : 59,
+      "length" : 10
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 38
+      "start" : 60,
+      "length" : 43
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 48,
+      "activity" : "loadInfo",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 44
+      "start" : 108,
+      "length" : 31
     },
     {
       "activity" : "validate",
-      "start" : 119,
-      "length" : 250
+      "start" : 125,
+      "length" : 263
     },
     {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
+      "activity" : "validate",
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 2
+      "start" : 352,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 43
+      "start" : 353,
+      "length" : 44
     },
     {
       "activity" : "generate2",
-      "start" : 434,
-      "length" : 670
+      "start" : 393,
+      "length" : 867
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 149
+      "start" : 422,
+      "length" : 157
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 8
     }]
   },
   {
@@ -4949,73 +4964,68 @@
     "size" : 24804,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 6
+      "start" : 59,
+      "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 11
+      "start" : 59,
+      "length" : 10
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 83
+      "start" : 60,
+      "length" : 89
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
+      "start" : 108,
       "length" : 47
     },
     {
       "activity" : "validate",
-      "start" : 119,
-      "length" : 3529
+      "start" : 125,
+      "length" : 3109
     },
     {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
+      "activity" : "checkConformanceResources",
+      "start" : 168,
       "length" : 1
     },
     {
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "scanForUsageStats",
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 76
+      "start" : 353,
+      "length" : 71
     },
     {
       "activity" : "generate2",
-      "start" : 434,
-      "length" : 2968
+      "start" : 394,
+      "length" : 2876
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 191
+      "start" : 422,
+      "length" : 134
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 17
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 16
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 2
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -5023,73 +5033,78 @@
     "size" : 15537,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 5
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 7
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 36
-    },
-    {
-      "activity" : "load-configure",
-      "start" : 48,
-      "length" : 1
+      "start" : 60,
+      "length" : 38
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 24
+      "start" : 108,
+      "length" : 23
     },
     {
       "activity" : "validate",
-      "start" : 122,
-      "length" : 285
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
-      "length" : 1
+      "start" : 128,
+      "length" : 186
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 40
+      "start" : 354,
+      "length" : 37
     },
     {
       "activity" : "generate2",
-      "start" : 437,
-      "length" : 784
+      "start" : 397,
+      "length" : 676
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 91
+      "start" : 422,
+      "length" : 57
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
+      "start" : 454,
+      "length" : 10
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 481,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -5097,63 +5112,68 @@
     "size" : 60208,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 12
+      "start" : 59,
+      "length" : 11
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 22
+      "start" : 60,
+      "length" : 14
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 45,
-      "length" : 75
+      "start" : 60,
+      "length" : 89
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 115
+      "start" : 108,
+      "length" : 106
     },
     {
       "activity" : "validate",
-      "start" : 123,
-      "length" : 785
+      "start" : 128,
+      "length" : 600
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 168,
+      "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 109
+      "start" : 354,
+      "length" : 100
     },
     {
       "activity" : "generate2",
-      "start" : 438,
-      "length" : 2412
+      "start" : 397,
+      "length" : 2097
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 165
+      "start" : 422,
+      "length" : 115
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 20
+      "start" : 454,
+      "length" : 32
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 2
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -5161,73 +5181,63 @@
     "size" : 19804,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 8
+      "start" : 60,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 38
+      "start" : 60,
+      "length" : 36
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 29
+      "start" : 109,
+      "length" : 27
     },
     {
       "activity" : "validate",
-      "start" : 124,
-      "length" : 195
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
-      "length" : 1
+      "start" : 129,
+      "length" : 202
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 44
+      "start" : 354,
+      "length" : 41
     },
     {
       "activity" : "generate2",
-      "start" : 440,
-      "length" : 452
+      "start" : 400,
+      "length" : 554
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 107
+      "start" : 422,
+      "length" : 68
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 11
     }]
   },
   {
@@ -5235,62 +5245,57 @@
     "size" : 16173,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 5
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 34
+      "start" : 61,
+      "length" : 36
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 24
+      "start" : 109,
+      "length" : 23
     },
     {
       "activity" : "validate",
-      "start" : 124,
-      "length" : 159
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
+      "start" : 129,
+      "length" : 160
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 38
+      "start" : 354,
+      "length" : 36
     },
     {
       "activity" : "generate2",
-      "start" : 441,
-      "length" : 398
+      "start" : 400,
+      "length" : 484
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 68
+      "start" : 422,
+      "length" : 97
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
+      "start" : 454,
+      "length" : 9
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5299,72 +5304,72 @@
     "size" : 23917,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 5
+      "start" : 60,
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 54
+      "start" : 61,
+      "length" : 50
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 46
+      "start" : 109,
+      "length" : 42
     },
     {
       "activity" : "validate",
-      "start" : 124,
-      "length" : 5207
+      "start" : 129,
+      "length" : 4455
     },
     {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
+      "activity" : "checkConformanceResources",
+      "start" : 168,
       "length" : 1
     },
     {
+      "activity" : "scanForUsageStats",
+      "start" : 168,
+      "length" : 2
+    },
+    {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 137
+      "start" : 354,
+      "length" : 67
     },
     {
       "activity" : "generate2",
-      "start" : 441,
-      "length" : 1679
+      "start" : 401,
+      "length" : 1622
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 113
+      "start" : 422,
+      "length" : 120
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 13
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 20
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5373,57 +5378,57 @@
     "size" : 15543,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 5
+      "start" : 60,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 30
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 24
-    },
-    {
-      "activity" : "validate",
-      "start" : 129,
-      "length" : 258
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
-      "length" : 2
-    },
-    {
-      "activity" : "generate1",
-      "start" : 388,
+      "start" : 61,
       "length" : 39
     },
     {
-      "activity" : "generate2",
-      "start" : 443,
-      "length" : 485
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 23
+    },
+    {
+      "activity" : "validate",
+      "start" : 134,
+      "length" : 164
+    },
+    {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 354,
+      "length" : 36
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 58
+      "start" : 402,
+      "length" : 449
+    },
+    {
+      "activity" : "generate2",
+      "start" : 423,
+      "length" : 62
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
+      "start" : 454,
+      "length" : 9
     },
     {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "activity" : "scanProfilesForR5",
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5432,68 +5437,68 @@
     "size" : 10864,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 5
+      "start" : 60,
+      "length" : 4
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 82
+      "start" : 61,
+      "length" : 87
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
+      "start" : 109,
       "length" : 29
     },
     {
       "activity" : "validate",
-      "start" : 129,
-      "length" : 240
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
-      "length" : 1
+      "start" : 134,
+      "length" : 252
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 388,
-      "length" : 61
+      "start" : 354,
+      "length" : 56
     },
     {
       "activity" : "generate2",
-      "start" : 443,
-      "length" : 1861
+      "start" : 403,
+      "length" : 1677
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 95
+      "start" : 423,
+      "length" : 104
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 10
+      "start" : 454,
+      "length" : 15
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -5501,68 +5506,68 @@
     "size" : 22915,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 5
     },
     {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 7
+    },
+    {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 75
+      "start" : 61,
+      "length" : 67
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 51
+      "start" : 109,
+      "length" : 47
     },
     {
       "activity" : "validate",
-      "start" : 130,
-      "length" : 3023
+      "start" : 134,
+      "length" : 2724
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 168,
+      "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
       "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 90
+      "start" : 354,
+      "length" : 84
     },
     {
       "activity" : "generate2",
-      "start" : 445,
-      "length" : 949
+      "start" : 404,
+      "length" : 1053
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 134
+      "start" : 423,
+      "length" : 144
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 16
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 23
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 2
+      "start" : 481,
+      "length" : 1
     }]
   },
   {
@@ -5570,68 +5575,53 @@
     "size" : 19183,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 3
+      "start" : 59,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
+      "start" : 61,
       "length" : 10
     },
     {
       "activity" : "generateNarratives",
-      "start" : 100,
-      "length" : 31
+      "start" : 109,
+      "length" : 32
     },
     {
       "activity" : "validate",
-      "start" : 133,
-      "length" : 237
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
+      "start" : 137,
+      "length" : 217
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 59
+      "start" : 354,
+      "length" : 56
     },
     {
       "activity" : "generate2",
-      "start" : 446,
-      "length" : 593
+      "start" : 405,
+      "length" : 549
     },
     {
       "activity" : "generate2",
-      "start" : 464,
-      "length" : 74
+      "start" : 423,
+      "length" : 113
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 12
+      "start" : 454,
+      "length" : 16
     }]
   },
   {
@@ -5639,67 +5629,72 @@
     "size" : 39738,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 5
+      "start" : 59,
+      "length" : 7
     },
     {
       "activity" : "load",
-      "start" : 45,
+      "start" : 60,
       "length" : 11
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
+      "start" : 61,
       "length" : 34
     },
     {
       "activity" : "generateNarratives",
-      "start" : 101,
-      "length" : 37
+      "start" : 109,
+      "length" : 36
     },
     {
       "activity" : "validate",
-      "start" : 133,
-      "length" : 689
+      "start" : 137,
+      "length" : 607
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 168,
+      "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
+      "start" : 168,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 2
-    },
-    {
-      "activity" : "generate1",
-      "start" : 389,
-      "length" : 62
-    },
-    {
-      "activity" : "generate2",
-      "start" : 447,
-      "length" : 1055
-    },
-    {
-      "activity" : "generate2",
-      "start" : 465,
-      "length" : 61
-    },
-    {
-      "activity" : "makeDependencies",
-      "start" : 467,
+      "start" : 352,
       "length" : 1
     },
     {
+      "activity" : "generate1",
+      "start" : 354,
+      "length" : 109
+    },
+    {
+      "activity" : "generate2",
+      "start" : 406,
+      "length" : 1062
+    },
+    {
+      "activity" : "generate2",
+      "start" : 423,
+      "length" : 63
+    },
+    {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 12
+      "start" : 454,
+      "length" : 17
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5708,67 +5703,62 @@
     "size" : 11537,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 4
+      "start" : 60,
+      "length" : 5
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 32
+      "start" : 61,
+      "length" : 31
     },
     {
       "activity" : "generateNarratives",
-      "start" : 101,
+      "start" : 109,
       "length" : 29
     },
     {
       "activity" : "validate",
-      "start" : 134,
-      "length" : 251
+      "start" : 138,
+      "length" : 228
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
+      "start" : 168,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 64
+      "start" : 354,
+      "length" : 56
     },
     {
       "activity" : "generate2",
-      "start" : 448,
-      "length" : 632
+      "start" : 407,
+      "length" : 802
     },
     {
       "activity" : "generate2",
-      "start" : 465,
-      "length" : 84
+      "start" : 423,
+      "length" : 76
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 10
+      "start" : 454,
+      "length" : 14
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5777,58 +5767,58 @@
     "size" : 25047,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 4
-    },
-    {
-      "activity" : "load",
-      "start" : 45,
+      "start" : 59,
       "length" : 6
     },
     {
+      "activity" : "load",
+      "start" : 60,
+      "length" : 7
+    },
+    {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 18
+      "start" : 61,
+      "length" : 23
     },
     {
       "activity" : "generateNarratives",
-      "start" : 101,
-      "length" : 27
+      "start" : 109,
+      "length" : 26
     },
     {
       "activity" : "validate",
-      "start" : 134,
-      "length" : 158
+      "start" : 138,
+      "length" : 163
     },
     {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
+      "activity" : "validate",
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 1
+      "start" : 352,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 38
+      "start" : 354,
+      "length" : 36
     },
     {
       "activity" : "generate2",
-      "start" : 449,
-      "length" : 394
+      "start" : 408,
+      "length" : 351
     },
     {
       "activity" : "generate2",
-      "start" : 465,
-      "length" : 41
+      "start" : 423,
+      "length" : 40
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 7
+      "start" : 454,
+      "length" : 12
     }]
   },
   {
@@ -5836,67 +5826,82 @@
     "size" : 27129,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 4
+      "start" : 59,
+      "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 6
+      "start" : 60,
+      "length" : 18
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 112
+      "start" : 61,
+      "length" : 78
+    },
+    {
+      "activity" : "scan",
+      "start" : 62,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 101,
-      "length" : 96
+      "start" : 109,
+      "length" : 43
     },
     {
       "activity" : "validate",
-      "start" : 134,
-      "length" : 1266
+      "start" : 138,
+      "length" : 1114
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 168,
+      "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
-      "activity" : "translate",
-      "start" : 387,
+      "start" : 168,
       "length" : 2
     },
     {
+      "activity" : "translate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 95
+      "start" : 354,
+      "length" : 82
     },
     {
       "activity" : "generate2",
-      "start" : 449,
-      "length" : 1052
+      "start" : 408,
+      "length" : 969
     },
     {
       "activity" : "generate2",
-      "start" : 465,
-      "length" : 98
+      "start" : 423,
+      "length" : 140
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 15
+      "start" : 454,
+      "length" : 24
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 481,
+      "length" : 1
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 1
     }]
   },
@@ -5905,72 +5910,67 @@
     "size" : 55719,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 8
+      "start" : 59,
+      "length" : 10
     },
     {
       "activity" : "load",
-      "start" : 45,
-      "length" : 12
+      "start" : 60,
+      "length" : 17
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 46,
-      "length" : 218
+      "start" : 61,
+      "length" : 175
     },
     {
       "activity" : "generateNarratives",
-      "start" : 101,
-      "length" : 1403
+      "start" : 109,
+      "length" : 1221
     },
     {
       "activity" : "validate",
-      "start" : 135,
-      "length" : 21005
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 177,
-      "length" : 1
+      "start" : 139,
+      "length" : 18381
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 4
+      "start" : 168,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 258
+      "start" : 354,
+      "length" : 210
     },
     {
       "activity" : "generate2",
-      "start" : 450,
-      "length" : 5268
+      "start" : 409,
+      "length" : 5547
     },
     {
       "activity" : "generate2",
-      "start" : 465,
-      "length" : 242
+      "start" : 423,
+      "length" : 286
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 31
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 57
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 525,
+      "start" : 481,
       "length" : 3
     }]
   },
@@ -5979,32 +5979,32 @@
     "size" : 907,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 102,
+      "start" : 110,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 386,
-      "length" : 4
+      "start" : 351,
+      "length" : 3
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 3
+      "start" : 355,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 455,
+      "start" : 415,
       "length" : 10
     }]
   },
@@ -6013,32 +6013,32 @@
     "size" : 878,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 102,
+      "start" : 110,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 386,
-      "length" : 2
+      "start" : 351,
+      "length" : 4
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 8
+      "start" : 352,
+      "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 389,
+      "start" : 355,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 455,
+      "start" : 415,
       "length" : 8
     }]
   },
@@ -6047,32 +6047,32 @@
     "size" : 895,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 102,
+      "start" : 110,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 386,
-      "length" : 3
+      "start" : 351,
+      "length" : 4
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 6
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 389,
+      "start" : 355,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 455,
+      "start" : 415,
       "length" : 9
     }]
   },
@@ -6081,33 +6081,38 @@
     "size" : 936,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 102,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
+      "start" : 110,
       "length" : 2
     },
     {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 3
+    },
+    {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 6
+      "start" : 352,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 389,
+      "start" : 355,
       "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 455,
-      "length" : 10
+      "start" : 415,
+      "length" : 9
     }]
   },
   {
@@ -6115,58 +6120,48 @@
     "size" : 6538,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 11
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
+      "start" : 59,
+      "length" : 9
     },
     {
       "activity" : "generateNarratives",
-      "start" : 102,
-      "length" : 1400
+      "start" : 110,
+      "length" : 1175
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 5068
+      "start" : 114,
+      "length" : 4557
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 5
-    },
-    {
-      "activity" : "generate1",
-      "start" : 389,
+      "start" : 352,
       "length" : 3
     },
     {
+      "activity" : "generate1",
+      "start" : 355,
+      "length" : 4
+    },
+    {
       "activity" : "generate2",
-      "start" : 455,
-      "length" : 1344
+      "start" : 415,
+      "length" : 1091
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 1
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 525,
-      "length" : 1
+      "start" : 454,
+      "length" : 2
     }]
   },
   {
@@ -6174,43 +6169,48 @@
     "size" : 6461,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
+      "start" : 59,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
-      "length" : 7
+      "start" : 59,
+      "length" : 8
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 63,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 103,
-      "length" : 439
+      "start" : 111,
+      "length" : 413
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 556
+      "start" : 118,
+      "length" : 487
     },
     {
       "activity" : "translate",
-      "start" : 387,
+      "start" : 352,
       "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 4
+      "start" : 355,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 457,
-      "length" : 1367
+      "start" : 416,
+      "length" : 1203
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 2
+      "start" : 454,
+      "length" : 3
     }]
   },
   {
@@ -6218,43 +6218,48 @@
     "size" : 6624,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 5
     },
     {
       "activity" : "generateNarratives",
-      "start" : 104,
-      "length" : 1176
-    },
-    {
-      "activity" : "validate",
       "start" : 112,
-      "length" : 977
+      "length" : 1024
     },
     {
       "activity" : "validate",
-      "start" : 386,
+      "start" : 119,
+      "length" : 929
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 5
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 389,
+      "start" : 355,
       "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 458,
-      "length" : 1259
+      "start" : 417,
+      "length" : 1142
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 454,
+      "length" : 1
     }]
   },
   {
@@ -6262,48 +6267,43 @@
     "size" : 7261,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 2
+      "start" : 59,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 44,
+      "start" : 59,
       "length" : 5
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 105,
-      "length" : 1180
+      "start" : 113,
+      "length" : 1039
     },
     {
       "activity" : "validate",
-      "start" : 113,
-      "length" : 3624
+      "start" : 120,
+      "length" : 3092
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 3
+      "start" : 352,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 5
+      "start" : 355,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 459,
-      "length" : 1268
+      "start" : 418,
+      "length" : 1090
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 497,
-      "length" : 1
+      "start" : 454,
+      "length" : 3
     }]
   },
   {
@@ -6311,41 +6311,46 @@
     "size" : 1051,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 44,
-      "length" : 1
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 48,
-      "length" : 1
+      "start" : 63,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 386,
-      "length" : 496
+      "start" : 351,
+      "length" : 449
     },
     {
       "activity" : "translate",
-      "start" : 387,
-      "length" : 4
+      "start" : 352,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 389,
-      "length" : 10
+      "start" : 355,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 461,
-      "length" : 2312
+      "start" : 419,
+      "length" : 2085
     }]
   },
   {
     "name" : "/input/includes/menu.xml",
     "size" : 5796,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6353,13 +6358,8 @@
     "name" : "/fsh-generated/includes/fsh-link-references.md",
     "size" : 13604,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6367,22 +6367,22 @@
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-variante-intro.md",
     "size" : 6489,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 2
+      "start" : 421,
+      "length" : 3
     }]
   },
   {
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-mutationslast-intro.md",
     "size" : 1714,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6391,7 +6391,7 @@
     "size" : 2934,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6400,12 +6400,12 @@
     "size" : 2206,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6413,9 +6413,9 @@
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-genomic-study-intro.md",
     "size" : 2452,
     "processes" : [{
-      "activity" : "scanForUsageStats",
-      "start" : 177,
-      "length" : 1
+      "activity" : "generate2",
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
@@ -6423,12 +6423,12 @@
     "size" : 1621,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6437,7 +6437,7 @@
     "size" : 1761,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6446,12 +6446,12 @@
     "size" : 2613,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6459,31 +6459,41 @@
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-genomic-study-analysis-intro.md",
     "size" : 2136,
     "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
+      "activity" : "validate",
+      "start" : 352,
       "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-molekulargenetischer-befundbericht-intro.md",
     "size" : 3819,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "scan",
+      "start" : 62,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-empfohlene-folgemassnahme-intro.md",
     "size" : 1768,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6491,18 +6501,8 @@
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-genotyp-intro.md",
     "size" : 2343,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 159,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6510,13 +6510,13 @@
     "name" : "/input/intro-notes/StructureDefinition-mii-pr-molgen-medikationsempfehlung-intro.md",
     "size" : 1545,
     "processes" : [{
-      "activity" : "scan",
-      "start" : 48,
+      "activity" : "validate",
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6525,7 +6525,7 @@
     "size" : 1646,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6534,12 +6534,12 @@
     "size" : 3442,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6547,13 +6547,8 @@
     "name" : "/input/pagecontent/value-sets.md",
     "size" : 6801,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 3
     }]
   },
@@ -6561,9 +6556,14 @@
     "name" : "/input/pagecontent/downloads.md",
     "size" : 2538,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 2
+      "start" : 421,
+      "length" : 1
     }]
   },
   {
@@ -6571,8 +6571,8 @@
     "size" : 3545,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 3
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
@@ -6580,7 +6580,7 @@
     "size" : 874,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     }]
   },
@@ -6589,7 +6589,7 @@
     "size" : 8768,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 4
     }]
   },
@@ -6598,8 +6598,8 @@
     "size" : 9094,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 3
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
@@ -6607,35 +6607,25 @@
     "size" : 2727,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 2
+      "start" : 421,
+      "length" : 1
     }]
   },
   {
     "name" : "/input/pagecontent/uml-diagrams.md",
-    "size" : 1478,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
-    }]
+    "size" : 1478
   },
   {
     "name" : "/input/pagecontent/index.md",
     "size" : 8259,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 2
     }]
   },
@@ -6643,23 +6633,23 @@
     "name" : "/input/pagecontent/guidance.md",
     "size" : 16893,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 5
+      "start" : 421,
+      "length" : 4
     }]
   },
   {
     "name" : "/input/pagecontent/metadata.md",
     "size" : 19936,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 5
+      "start" : 421,
+      "length" : 3
     }]
   },
   {
@@ -6667,7 +6657,7 @@
     "size" : 5130,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6675,32 +6665,32 @@
     "name" : "/input/pagecontent/search-parameters.md",
     "size" : 8939,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 3
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
     "name" : "/input/pagecontent/capability-statements.md",
     "size" : 5686,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
+      "start" : 421,
+      "length" : 2
     }]
   },
   {
     "name" : "/input/pagecontent/examples.md",
     "size" : 3291,
     "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
-      "length" : 2
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
     }]
   },
   {
@@ -6708,7 +6698,7 @@
     "size" : 6225,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 2
     }]
   },
@@ -6717,13 +6707,13 @@
     "size" : 5941,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 2
+      "start" : 421,
+      "length" : 1
     }]
   },
   {
@@ -6731,22 +6721,17 @@
     "size" : 17003,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 4
     }]
   },
   {
     "name" : "/input/pagecontent/changes.md",
-    "size" : 48305,
+    "size" : 50380,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 463,
-      "length" : 12
-    },
-    {
-      "activity" : "generateLogicals",
-      "start" : 473,
-      "length" : 1
+      "start" : 421,
+      "length" : 9
     }]
   },
   {
@@ -6754,12 +6739,12 @@
     "size" : 4263,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 2
     }]
   },
@@ -6771,8 +6756,8 @@
     "name" : "/input/images",
     "size" : 0,
     "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
+      "activity" : "validate",
+      "start" : 352,
       "length" : 1
     }]
   },
@@ -6780,31 +6765,26 @@
     "name" : "/input/images/MII_MolGen_Profile_Relationships_Final.png",
     "size" : 90497,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
+      "activity" : "generate2",
+      "start" : 421,
       "length" : 1
     }]
   },
   {
     "name" : "/input/images/UML_MolGenBefund2.JPG",
-    "size" : 165562,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
-    }]
+    "size" : 165562
   },
   {
     "name" : "/input/images/MII_MolGen_Profile_Relationships_Final.svg",
     "size" : 17364,
     "processes" : [{
       "activity" : "validate",
-      "start" : 386,
+      "start" : 352,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
@@ -6816,36 +6796,31 @@
     "name" : "/input/images/MII_MolGen_LogicalModel_Domain_de.svg",
     "size" : 71372,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 463,
+      "start" : 421,
       "length" : 1
     }]
   },
   {
     "name" : "/input/images/UML_MolGenBefund.svg",
-    "size" : 41989,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 386,
-      "length" : 1
-    },
-    {
-      "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
-    }]
+    "size" : 41989
   },
   {
     "name" : "/temp/pages/_includes/artifacts.xml",
-    "size" : 216
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 421,
+      "length" : 1
+    }]
   },
   {
     "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
-    "size" : 4240,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 463,
-      "length" : 1
-    }]
+    "size" : 4240
   }]
 }

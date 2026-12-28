@@ -1,4 +1,4 @@
-# Home - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Home - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Home
 
@@ -8,8 +8,8 @@ This specification describes the FHIR representation of the Core Dataset (CDS) m
 
 | | |
 | :--- | :--- |
-| Date | 2026-12-18 |
-| Version | 2027.0.1 |
+| Date | 2026-12-28 |
+| Version | 2027.0.2 |
 | Status | active |
 | Realm | DE |
 

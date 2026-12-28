@@ -1,4 +1,4 @@
-# Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Changelog
 
@@ -41,11 +41,29 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 -------
 
+#### Version 2027.0.2
+
+**Date:** 2026-12-28 · **Release**
+
+The published form of the 2027 release. Formal approval was given on 2026-12-18 and is unchanged. Against 2027.0.1 this version corrects the logical model and several examples and renews two terminology pins; no profile, extension, value set or search parameter differs, apart from the version each artifact carries (`2027.0.2`).
+
+##### Changed
+
+* **Logical model:** `ZuTestendeGene`, `EinheitlicherBewertungsmassstab` and `Anforderungstext` are direct children of `Anforderung`. They were nested under `Anforderung.Anforderer`, which is a reference and cannot carry child elements. Their paths change from `Anforderung.Anforderer.<name>` to `Anforderung.<name>`; the mappings are unchanged.
+* **Pinned terminology versions:** HGNC `20260707` (was `20250704`) and Human Phenotype Ontology `20260623` (was `20250303`). The MII terminology server no longer carries the 2025 versions. Sequence Ontology stays at `20241118`.
+
+##### Fixed
+
+* **Examples declared profiles that do not exist.** 21 examples named `…/StructureDefinition/genomic-study`, `genomic-study-analysis` and `molekulare-konsequenz` in `meta.profile`, without the `mii-pr-molgen-` prefix. The validator skipped the profile check for them. They now name the real canonicals and validate against their profiles.
+* **KMT2A variant of the WES case.** `c.3463C>T`, `p.(Arg1155Ter)` contradicted the reference sequence: the base at c.3463 is T and codon 1155 is cysteine. The example now carries `NM_001197104.2:c.3451C>T`, `p.(Arg1151Ter)`, on the MANE Select transcript in both the standalone example and the bundle.
+* **Retired codes in examples:** SNOMED CT `395507008` → `1371409000` (preterm infant), `414152003` → `160513005` (European origin), and the identifier type `GKV` → `KVZ10` on the health insurance numbers of three patients.
+* **Link to Clinical Genomics Reporting STU2** on the page **STU2 to STU3**, which the link check reported as unresolvable.
+
 #### Version 2027.0.1
 
-**Date:** 2026-12-18 · **Release**
+**Date:** 2026-12-18 · **Release** (not formally published, see 2027.0.2)
 
-The published form of the 2027 release. It carries the content of 2027.0.0 unchanged: no profile, extension, value set, search parameter, logical model or example differs, apart from the version each artifact carries (`2027.0.1`).
+Intended as the published form of the 2027 release. It carries the content of 2027.0.0 unchanged: no profile, extension, value set, search parameter, logical model or example differs, apart from the version each artifact carries (`2027.0.1`).
 
 Version 2027.0.0 was tagged and released on GitHub on the same day, but could not be formally published: the IG Publisher rejects narrative source files that begin with an HTML comment, which the profile introductions did. The comments moved to the end of those files; the rendered pages are unchanged. What the 2027 release changes against 2027.0.0-ballot.1 is described under 2027.0.0 below.
 

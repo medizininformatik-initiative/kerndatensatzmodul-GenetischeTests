@@ -1,4 +1,4 @@
-# Genomic study analysis of the BRAF region (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study analysis of the BRAF region (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Procedure: Genomic study analysis of the BRAF region (BRAF case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.1
+Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.2
 
 **Genomic Study Analysis Specimen**: [Specimen: identifier = https://biobank.uk-musterstadt.de/fhir/sid/proben#5432; status = available; type = Tissue specimen from colon (specimen)](Specimen-mii-exa-molgen-specimen-1.md)
 
@@ -36,7 +36,7 @@ Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-analysis-braf",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-specimen",

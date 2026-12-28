@@ -1,4 +1,4 @@
-# Genomic study of the colorectal adenocarcinoma (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study of the colorectal adenocarcinoma (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Procedure: Genomic study of the colorectal adenocarcinoma (BRAF case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.1
+Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.2
 
 **Genomic Study Analysis Extension**: [Procedure: extension = ->Specimen: identifier = https://biobank.uk-musterstadt.de/fhir/sid/proben#5432; status = available; type = Tissue specimen from colon (specimen),,Sequencing,; status = completed; category = Laboratory](Procedure-mii-exa-molgen-genomic-study-analysis-braf.md)
 
@@ -27,7 +27,7 @@ Profil: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext",

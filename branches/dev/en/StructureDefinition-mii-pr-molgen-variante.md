@@ -1,4 +1,4 @@
-# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# MII PR MolGen Variante - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Variante 
 
@@ -124,7 +124,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -241,12 +241,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-var
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante",
-  "version" : "2027.0.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Variante",
   "title" : "MII PR MolGen Variante",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

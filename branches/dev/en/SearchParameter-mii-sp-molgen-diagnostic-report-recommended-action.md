@@ -1,4 +1,4 @@
-# MII SP MolGen DiagnosticReport Recommended Action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# MII SP MolGen DiagnosticReport Recommended Action - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## SearchParameter: MII SP MolGen DiagnosticReport Recommended Action 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -124,11 +124,11 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/DiagnosticReport-RecommendedAction",
-  "version" : "2027.0.1",
+  "version" : "2027.0.2",
   "name" : "SP_MII_MolGen_DiagnosticReport_RecommendedAction",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

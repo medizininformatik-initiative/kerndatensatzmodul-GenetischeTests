@@ -1,4 +1,4 @@
-# Patient 4 (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Patient 4 (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example Patient: Patient 4 (SRCC case)
 

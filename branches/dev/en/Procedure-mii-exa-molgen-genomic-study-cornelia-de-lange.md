@@ -1,4 +1,4 @@
-# Genomic study with the Cornelia de Lange panel (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study with the Cornelia de Lange panel (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example Procedure: Genomic study with the Cornelia de Lange panel (NIPBL case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.1
+Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.2
 
 **Genomic Study Analysis Extension**: [Procedure: extension = ->Specimen: identifier = https://www.charite.de/fhir/sid/bioproben#specimen_02; status = available; type = Blood specimen with edetic acid (specimen); receivedTime = 2021-11-24,,Sequencing,; status = completed; category = Laboratory](Procedure-mii-exa-molgen-genomic-study-analysis-cornelia-de-lange.md)
 
@@ -27,7 +27,7 @@ Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-cornelia-de-lange",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext",

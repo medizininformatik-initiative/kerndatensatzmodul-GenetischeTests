@@ -1,4 +1,4 @@
-# Genomic study analysis: bioinformatics (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study analysis: bioinformatics (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Procedure: Genomic study analysis: bioinformatics (WES case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.1
+Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen-genomic-study-analysis.md) version: 2027.0.2
 
 > **Genomic Study Analysis Input**
 * type: FASTQ files
@@ -33,7 +33,7 @@ Profil: [MII PR MolGen Genomic Study Analysis](StructureDefinition-mii-pr-molgen
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-analysis-wes-bioinformatics",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study-analysis|2027.0.2"]
   },
   "extension" : [{
     "extension" : [{

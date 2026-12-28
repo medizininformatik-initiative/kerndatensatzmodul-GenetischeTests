@@ -1,4 +1,4 @@
-# Family history: mother with BRAF-mutated melanoma (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Family history: mother with BRAF-mutated melanoma (patient 1) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example FamilyMemberHistory: Family history: mother with BRAF-mutated melanoma (patient 1)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.1
+Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-familienanamnese.md) version: 2027.0.2
 
 **status**: Completed
 
@@ -40,7 +40,7 @@ Profile: [MII PR MolGen Familienanamnese](StructureDefinition-mii-pr-molgen-fami
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-molgen-family-member-history-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/familienanamnese|2027.0.2"]
   },
   "status" : "completed",
   "patient" : {

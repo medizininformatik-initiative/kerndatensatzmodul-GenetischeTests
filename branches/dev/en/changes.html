@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1</title>
+    <title>Changelog - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht</span>
             <br/>
-            <span style="display:inline-block;">2027.0.1 - Release
+            <span style="display:inline-block;">2027.0.2 - Release
 
 
 
@@ -320,7 +320,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht - Local Development build (v2027.0.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
@@ -429,11 +429,52 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 <hr />
 
+<h4 id="version-202702">Version 2027.0.2</h4>
+
+<p><strong>Date:</strong> 2026-12-28 · <strong>Release</strong></p>
+
+<p>The published form of the 2027 release. Formal approval was given on 2026-12-18 and is
+unchanged. Against 2027.0.1 this version corrects the logical model and several examples
+and renews two terminology pins; no profile, extension, value set or search parameter
+differs, apart from the version each artifact carries (<code class="language-plaintext highlighter-rouge">2027.0.2</code>).</p>
+
+<h5 id="changed">Changed</h5>
+
+<ul>
+  <li><strong>Logical model:</strong> <code class="language-plaintext highlighter-rouge">ZuTestendeGene</code>, <code class="language-plaintext highlighter-rouge">EinheitlicherBewertungsmassstab</code> and
+<code class="language-plaintext highlighter-rouge">Anforderungstext</code> are direct children of <code class="language-plaintext highlighter-rouge">Anforderung</code>. They were nested under
+<code class="language-plaintext highlighter-rouge">Anforderung.Anforderer</code>, which is a reference and cannot carry child elements. Their
+paths change from <code class="language-plaintext highlighter-rouge">Anforderung.Anforderer.&lt;name&gt;</code> to <code class="language-plaintext highlighter-rouge">Anforderung.&lt;name&gt;</code>; the
+mappings are unchanged.</li>
+  <li><strong>Pinned terminology versions:</strong> HGNC <code class="language-plaintext highlighter-rouge">20260707</code> (was <code class="language-plaintext highlighter-rouge">20250704</code>) and Human Phenotype
+Ontology <code class="language-plaintext highlighter-rouge">20260623</code> (was <code class="language-plaintext highlighter-rouge">20250303</code>). The MII terminology server no longer carries the
+2025 versions. Sequence Ontology stays at <code class="language-plaintext highlighter-rouge">20241118</code>.</li>
+</ul>
+
+<h5 id="fixed">Fixed</h5>
+
+<ul>
+  <li><strong>Examples declared profiles that do not exist.</strong> 21 examples named
+<code class="language-plaintext highlighter-rouge">…/StructureDefinition/genomic-study</code>, <code class="language-plaintext highlighter-rouge">genomic-study-analysis</code> and
+<code class="language-plaintext highlighter-rouge">molekulare-konsequenz</code> in <code class="language-plaintext highlighter-rouge">meta.profile</code>, without the <code class="language-plaintext highlighter-rouge">mii-pr-molgen-</code> prefix. The
+validator skipped the profile check for them. They now name the real canonicals and
+validate against their profiles.</li>
+  <li><strong>KMT2A variant of the WES case.</strong> <code class="language-plaintext highlighter-rouge">c.3463C&gt;T</code>, <code class="language-plaintext highlighter-rouge">p.(Arg1155Ter)</code> contradicted the
+reference sequence: the base at c.3463 is T and codon 1155 is cysteine. The example now
+carries <code class="language-plaintext highlighter-rouge">NM_001197104.2:c.3451C&gt;T</code>, <code class="language-plaintext highlighter-rouge">p.(Arg1151Ter)</code>, on the MANE Select transcript in
+both the standalone example and the bundle.</li>
+  <li><strong>Retired codes in examples:</strong> SNOMED CT <code class="language-plaintext highlighter-rouge">395507008</code> → <code class="language-plaintext highlighter-rouge">1371409000</code> (preterm infant),
+<code class="language-plaintext highlighter-rouge">414152003</code> → <code class="language-plaintext highlighter-rouge">160513005</code> (European origin), and the identifier type <code class="language-plaintext highlighter-rouge">GKV</code> → <code class="language-plaintext highlighter-rouge">KVZ10</code>
+on the health insurance numbers of three patients.</li>
+  <li><strong>Link to Clinical Genomics Reporting STU2</strong> on the page <em>STU2 to STU3</em>, which the link
+check reported as unresolvable.</li>
+</ul>
+
 <h4 id="version-202701">Version 2027.0.1</h4>
 
-<p><strong>Date:</strong> 2026-12-18 · <strong>Release</strong></p>
+<p><strong>Date:</strong> 2026-12-18 · <strong>Release</strong> (not formally published, see 2027.0.2)</p>
 
-<p>The published form of the 2027 release. It carries the content of 2027.0.0 unchanged:
+<p>Intended as the published form of the 2027 release. It carries the content of 2027.0.0 unchanged:
 no profile, extension, value set, search parameter, logical model or example differs,
 apart from the version each artifact carries (<code class="language-plaintext highlighter-rouge">2027.0.1</code>).</p>
 
@@ -1608,9 +1649,9 @@ slice to CodeableConcept).</li>
 
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.molgen#2027.0.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 09:29:00 +0000">
+  <span title="2026-12-28 09:41:00 +0000">
     2026-12-28
   </span>
 

@@ -1,4 +1,4 @@
-# FFPE tumor tissue from the lung (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# FFPE tumor tissue from the lung (TSO500 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Specimen: FFPE tumor tissue from the lung (TSO500 case)
 

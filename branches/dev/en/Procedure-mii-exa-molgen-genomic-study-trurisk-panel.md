@@ -1,4 +1,4 @@
-# Genomic study with the TruRisk panel v3 (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Genomic study with the TruRisk panel v3 (BRCA1 case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example Procedure: Genomic study with the TruRisk panel v3 (BRCA1 case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.1
+Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic-study.md) version: 2027.0.2
 
 **Genomic Study Analysis Extension**: [Procedure: extension = ->Specimen: identifier = https://www.charite.de/fhir/sid/bioproben#specimen_03; status = available; type = Tissue specimen from breast (specimen); receivedTime = 2022-11-01,,Sequencing,; status = completed; category = Laboratory](Procedure-mii-exa-molgen-genomic-study-analysis-trurisk-panel.md)
 
@@ -27,7 +27,7 @@ Profile: [MII PR MolGen Genomic Study](StructureDefinition-mii-pr-molgen-genomic
   "resourceType" : "Procedure",
   "id" : "mii-exa-molgen-genomic-study-trurisk-panel",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-pr-molgen-genomic-study|2027.0.2"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext",
