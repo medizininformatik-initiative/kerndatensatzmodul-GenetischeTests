@@ -69,7 +69,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-28T09:41:57+00:00",
+  "date" : "2026-12-28T11:15:17+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
