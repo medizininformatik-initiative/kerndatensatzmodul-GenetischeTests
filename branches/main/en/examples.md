@@ -1,4 +1,4 @@
-# Examples - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Examples - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Examples
 
@@ -17,7 +17,7 @@ Most examples belong to one of seven cases. The title of every example names its
 | **BRCA1** | BRCA1 variant with a family history of breast and ovarian cancer, TruRisk panel; patient 3 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-trurisk-panel.md) | [bundle](Bundle-mii-exa-molgen-bundle-fam-his-breast-ovar-can.md) |
 | **SRCC** | Signet ring cell carcinoma of the stomach with the CTNNA1 variant c.1030del; patient 4 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-srcc.md) | [bundle](Bundle-mii-exa-befund-bundle-befund-srcc.md) |
 | **FGFR2 fusion** | Intrahepatic bile duct carcinoma with an FGFR2-DBP fusion and a medication recommendation; patient 5 | [report](DiagnosticReport-mii-exa-molgen-befundbericht-fgfr2-fusion.md) | [bundle](Bundle-mii-exa-befund-bundle-befund-fgfr2-fusion.md) |
-| **WES** | Whole exome sequencing with full technical documentation (devices, kit, protocol, files, metrics) and the KMT2A variant c.3463C>T | [report](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.md) | [bundle](Bundle-mii-exa-molgen-bundle-comprehensive-wes.md) |
+| **WES** | Whole exome sequencing with full technical documentation (devices, kit, protocol, files, metrics) and the KMT2A variant c.3451C>T | [report](DiagnosticReport-mii-exa-molgen-befundbericht-comprehensive-wes.md) | [bundle](Bundle-mii-exa-molgen-bundle-comprehensive-wes.md) |
 | **TSO500** | Tumor profiling of a non-small cell lung carcinoma with the TruSight Oncology 500 panel: catalog entry, kit lot, specimen and analyses, without a report | [genomic study](Procedure-mii-exa-molgen-genomic-study-tso500.md) | – |
 
 Two practitioners (the laboratory physician and the requesting physician) are shared by the first five cases. Patient 1 is also the subject of the WES and TSO500 examples and of the family history examples.

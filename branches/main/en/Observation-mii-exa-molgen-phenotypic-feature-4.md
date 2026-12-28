@@ -1,4 +1,4 @@
-# Phenotypic feature: muscular dystrophy (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Phenotypic feature: muscular dystrophy (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example Observation: Phenotypic feature: muscular dystrophy (NIPBL case)
 

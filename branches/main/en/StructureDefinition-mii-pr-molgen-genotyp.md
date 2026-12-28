@@ -1,4 +1,4 @@
-# MII PR MolGen Genotyp - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# MII PR MolGen Genotyp - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Resource Profile: MII PR MolGen Genotyp 
 
@@ -72,7 +72,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -189,12 +189,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-molgen-gen
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/genotyp",
-  "version" : "2027.0.1",
+  "version" : "2027.0.2",
   "name" : "MII_PR_MolGen_Genotyp",
   "title" : "MII PR MolGen Genotyp",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

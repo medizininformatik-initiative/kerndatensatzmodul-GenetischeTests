@@ -1,4 +1,4 @@
-# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel ServiceRequest: Request for molecular genetic diagnosis of a Cornelia de Lange syndrome (NIPBL case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.2
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/gen_test_02
 
@@ -26,7 +26,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
 
 **requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
-**reasonCode**: Premature infant (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
+**reasonCode**: Preterm infant less than 37 completed weeks gestation (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
 
 **reasonReference**: 
 
@@ -46,7 +46,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.2"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",
@@ -89,8 +89,8 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "reasonCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "395507008",
-      "display" : "Premature infant (finding)"
+      "code" : "1371409000",
+      "display" : "Preterm infant less than 37 completed weeks gestation (finding)"
     }]
   },
   {

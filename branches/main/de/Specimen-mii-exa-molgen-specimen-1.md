@@ -1,4 +1,4 @@
-# Colon tissue specimen (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Colon tissue specimen (BRAF case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel Specimen: Colon tissue specimen (BRAF case)
 

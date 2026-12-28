@@ -1,4 +1,4 @@
-# Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Beispiel ServiceRequest: Request for stepwise gene testing in gastric signet ring cell carcinoma (SRCC case)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.1
+Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-molgen-anforderung-genetischer-test.md) version: 2027.0.2
 
 **identifier**: `https://www.charite.de/fhir/auftragsnummern`/7B369EB0
 
@@ -39,7 +39,7 @@ Profil: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-molgen-anforderung-srcc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/anforderung-genetischer-test|2027.0.2"]
   },
   "identifier" : [{
     "system" : "https://www.charite.de/fhir/auftragsnummern",

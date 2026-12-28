@@ -1,6 +1,6 @@
-# KMT2A variant c.3463C>T (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# KMT2A variant c.3451C>T (WES case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
-## Beispiel Observation: KMT2A variant c.3463C>T (WES case)
+## Beispiel Observation: KMT2A variant c.3451C>T (WES case)
 
 -------
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.1
+Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) version: 2027.0.2
 
 **status**: Final
 
@@ -24,9 +24,9 @@ Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) 
 
 > **component****code**: Gene studied [ID]**value**: KMT2A
 
-> **component****code**: DNA change (c.HGVS)**value**: NM_001197104.2:c.3463C>T
+> **component****code**: DNA change (c.HGVS)**value**: NM_001197104.2:c.3451C>T
 
-> **component****code**: Amino acid change (pHGVS)**value**: p.(Arg1155Ter)
+> **component****code**: Amino acid change (pHGVS)**value**: p.(Arg1151Ter)
 
 > **component****code**: Allelic read depth**value**: 45 reads (Details: UCUM code1 = '1')
 
@@ -41,7 +41,7 @@ Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) 
   "resourceType" : "Observation",
   "id" : "mii-exa-molgen-variante-comprehensive-pathogenic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
   },
   "status" : "final",
   "category" : [{
@@ -102,7 +102,7 @@ Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) 
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NM_001197104.2:c.3463C>T"
+        "code" : "NM_001197104.2:c.3451C>T"
       }]
     }
   },
@@ -117,7 +117,7 @@ Profil: [MII PR MolGen Variante](StructureDefinition-mii-pr-molgen-variante.md) 
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "p.(Arg1155Ter)"
+        "code" : "p.(Arg1151Ter)"
       }]
     }
   },

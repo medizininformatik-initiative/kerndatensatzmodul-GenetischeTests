@@ -1,4 +1,4 @@
-# Illumina NovaSeq 6000 sequencer (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Illumina NovaSeq 6000 sequencer (NIPBL case) - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Example Device: Illumina NovaSeq 6000 sequencer (NIPBL case)
 

@@ -1,4 +1,4 @@
-# Migration STU2 to STU3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Migration STU2 to STU3 - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Migration STU2 to STU3
 
@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### Migration von Clinical Genomics STU2 auf STU3
 
-Mit Version 2026.0.0 ist dieses Modul von [Clinical Genomics Reporting STU2](http://hl7.org/fhir/uv/genomics-reporting/STU2/) auf [STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/) umgestiegen. Diese Seite sagt, was sich geändert hat und wie Bestandsdaten überführt werden. Sie richtet sich an Standorte, die bereits Daten gegen die 2025er-Linie erzeugen.
+Mit Version 2026.0.0 ist dieses Modul von [Clinical Genomics Reporting STU2](https://hl7.org/fhir/uv/genomics-reporting/STU2/) auf [STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/) umgestiegen. Diese Seite sagt, was sich geändert hat und wie Bestandsdaten überführt werden. Sie richtet sich an Standorte, die bereits Daten gegen die 2025er-Linie erzeugen.
 
 **Hier stehen bewusst keine StructureMaps.** Die Datenintegration eines Datenintegrationszentrums läuft über eigene ETL-Strecken, und eine FHIR-Mapping-Engine gehört selten dazu. Eine StructureMap würde eine Transformation beschreiben, die die meisten Standorte gar nicht ausführen könnten. Stattdessen steht die Abbildung hier deklarativ — umsetzbar in der Technologie, die eure Strecke ohnehin verwendet.
 

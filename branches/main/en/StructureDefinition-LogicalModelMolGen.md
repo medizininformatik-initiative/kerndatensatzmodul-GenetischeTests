@@ -1,4 +1,4 @@
-# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# MII LM MolGen LogicalModel - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Logical Model: MII LM MolGen LogicalModel 
 
@@ -36,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.1"
+        "valueString" : "2027.0.2"
       },
       {
         "url" : "uri",
@@ -153,12 +153,12 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/LogicalModelMolGen",
-  "version" : "2027.0.1",
+  "version" : "2027.0.2",
   "name" : "MII_LM_MolGen_LogicalModel",
   "title" : "MII LM MolGen LogicalModel",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -430,8 +430,8 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.ZuTestendeGene",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.ZuTestendeGene",
+      "id" : "LogicalModelMolGen.Anforderung.ZuTestendeGene",
+      "path" : "LogicalModelMolGen.Anforderung.ZuTestendeGene",
       "short" : "Zu testende Gene",
       "definition" : "Angabe der zu testenden Gene",
       "min" : 0,
@@ -445,8 +445,8 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.EinheitlicherBewertungsmassstab",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.EinheitlicherBewertungsmassstab",
+      "id" : "LogicalModelMolGen.Anforderung.EinheitlicherBewertungsmassstab",
+      "path" : "LogicalModelMolGen.Anforderung.EinheitlicherBewertungsmassstab",
       "short" : "Einheitlicher Bewertungsmaßstab",
       "definition" : "Der Einheitliche Bewertungsmaßstab definiert den Inhalt der abrechnungsfähigen vertragsärztlichen Leistungen Einheitlicher Bewertungsmaßstab (EBM): Angabe der Ziffern",
       "min" : 0,
@@ -461,8 +461,8 @@ Other representations of profile: [CSV](../StructureDefinition-LogicalModelMolGe
       }]
     },
     {
-      "id" : "LogicalModelMolGen.Anforderung.Anforderer.Anforderungstext",
-      "path" : "LogicalModelMolGen.Anforderung.Anforderer.Anforderungstext",
+      "id" : "LogicalModelMolGen.Anforderung.Anforderungstext",
+      "path" : "LogicalModelMolGen.Anforderung.Anforderungstext",
       "short" : "Anforderungstext",
       "definition" : "Freitext für die Angabe von entweder originaler, unveränderter Anforderungstext, oder alternativ: zusätzliche Anforderungen oder angeforderter Test",
       "min" : 0,

@@ -1,4 +1,4 @@
-# Logical Models - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.1
+# Logical Models - MII IG Kerndatensatz-Modul Molekulargenetischer Befundbericht v2027.0.2
 
 ## Logical Models
 
