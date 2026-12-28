@@ -52,9 +52,9 @@ class "<b>Indikation Anforderung</b>" as Anforderung {
   +Bemerkungen: string
   ' lm: Anforderung.Bemerkungen
   +EBM: code
-  ' lm: Anforderung.Anforderer.EinheitlicherBewertungsmassstab
+  ' lm: Anforderung.EinheitlicherBewertungsmassstab
   +Anforderungstext: string
-  ' lm: Anforderung.Anforderer.Anforderungstext
+  ' lm: Anforderung.Anforderungstext
   +Datum der Anforderung: date
   ' lm: Anforderung.DatumDerAnforderung
 }
@@ -70,7 +70,7 @@ class "<b>Laborbefund</b>" as Laborbefund <<Fremd>>
 ' lm: -
 class "<b>Zu testende Gene</b>" as ZuTestendeGene {
   +ID: code
-  ' lm: Anforderung.Anforderer.ZuTestendeGene
+  ' lm: Anforderung.ZuTestendeGene
 }
 
 ' ---------------------------------------------------------------- Bericht
