@@ -13,7 +13,7 @@ Description: "Patient 1 (female, born 1968), the patient of the BRAF case: a col
 * identifier[=].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[=].assigner.identifier.value = "Charité"
 * identifier[+].use = #official
-* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#GKV
+* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#KVZ10
 * identifier[=].system = "http://fhir.de/sid/gkv/kvid-10"
 * identifier[=].value = "Z234567890"
 * identifier[=].assigner.identifier.use = #official
@@ -117,7 +117,7 @@ Description: "Patient 2 (female, born 2021), the patient of the NIPBL case: mole
 * identifier[=].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[=].assigner.identifier.value = "Charité"
 * identifier[+].use = #official
-* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#GKV
+* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#KVZ10
 * identifier[=].system = "http://fhir.de/sid/gkv/kvid-10"
 * identifier[=].value = "Z900211002"
 * identifier[=].assigner.identifier.use = #official
@@ -290,7 +290,7 @@ Description: "Patient 3 (female, born 1973), the patient of the BRCA1 case: gene
 * identifier[=].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[=].assigner.identifier.value = "Charité"
 * identifier[+].use = #official
-* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#GKV
+* identifier[=].type = http://fhir.de/CodeSystem/identifier-type-de-basis#KVZ10
 * identifier[=].system = "http://fhir.de/sid/gkv/kvid-10"
 * identifier[=].value = "Z977188448"
 * identifier[=].assigner.identifier.use = #official
