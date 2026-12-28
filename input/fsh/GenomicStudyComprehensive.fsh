@@ -244,7 +244,7 @@ Description: "Request for whole exome sequencing because of an unexplained devel
 Instance: mii-exa-molgen-variante-comprehensive-pathogenic
 InstanceOf: mii-pr-molgen-variante
 Usage: #example
-Title: "KMT2A variant c.3451C>T (WES case)"
+Title: "KMT2A variant c.3451C>T (WES case, regeneration probe)"
 Description: "Variant NM_001197104.2:c.3451C>T, p.(Arg1151Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante)
 * status = #final
