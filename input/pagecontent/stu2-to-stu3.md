@@ -20,7 +20,7 @@
 ### Migration from Clinical Genomics STU2 to STU3
 
 Version 2026.0.0 of this module moved from
-[Clinical Genomics Reporting STU2](http://hl7.org/fhir/uv/genomics-reporting/STU2/) to
+[Clinical Genomics Reporting STU2](https://hl7.org/fhir/uv/genomics-reporting/STU2/) to
 [STU3](http://hl7.org/fhir/uv/genomics-reporting/STU3/). This page states what changed
 and how to move existing data across. It addresses sites that already produce data
 against the 2025 line.
