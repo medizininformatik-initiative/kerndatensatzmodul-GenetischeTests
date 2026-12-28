@@ -15,7 +15,7 @@ Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Id: | Gesetzliche Krankenversicherung/Z977188448 (use: official) |
+| Other Id: | Krankenversichertennummer/Z977188448 (use: official) |
 | Contact Detail | Anna-Louisa-Karsch Str. 2 Berlin DE-BE 10178 DE |
 
 
@@ -49,7 +49,7 @@ Elisa Schmidt-Huber (official) Female, DoB: 1973-03-12 ( Medical record number: 
     "type" : {
       "coding" : [{
         "system" : "http://fhir.de/CodeSystem/identifier-type-de-basis",
-        "code" : "GKV"
+        "code" : "KVZ10"
       }]
     },
     "system" : "http://fhir.de/sid/gkv/kvid-10",

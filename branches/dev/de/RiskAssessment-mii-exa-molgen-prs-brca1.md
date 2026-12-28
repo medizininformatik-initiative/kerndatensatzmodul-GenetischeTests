@@ -50,8 +50,8 @@ Profil: [MII PR MolGen Polygener Risiko Score](StructureDefinition-mii-pr-molgen
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
-          "code" : "414152003",
-          "display" : "European (ethnic group)"
+          "code" : "160513005",
+          "display" : "European origin (finding)"
         }],
         "text" : "Der verwendete Polygene Risikoscore wurde bisher nur für die europäische Bevölkerung bei Brustkrebs validiert."
       }

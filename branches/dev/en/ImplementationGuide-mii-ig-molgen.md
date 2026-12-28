@@ -123,9 +123,9 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
 * Parameter: system-version
   * Value: LOINC[2.83]
 * Parameter: system-version
-  * Value: geneId[20250704]
+  * Value: geneId[20260707]
 * Parameter: system-version
-  * Value: Human Phenotype Ontology[20250303]
+  * Value: Human Phenotype Ontology[20260623]
 * Parameter: system-version
   * Value: sequenceontology.org[20241118]
 * Parameter: system-version
@@ -2239,8 +2239,8 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "Observation/mii-exa-molgen-variante-comprehensive-pathogenic"
       },
-      "name" : "KMT2A variant c.3463C>T (WES case)",
-      "description" : "Variant NM_001197104.2:c.3463C>T, p.(Arg1155Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case.",
+      "name" : "KMT2A variant c.3451C>T (WES case)",
+      "description" : "Variant NM_001197104.2:c.3451C>T, p.(Arg1151Ter), in the KMT2A gene, found by whole exome sequencing. The central finding of the WES case.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante"
     },
     {

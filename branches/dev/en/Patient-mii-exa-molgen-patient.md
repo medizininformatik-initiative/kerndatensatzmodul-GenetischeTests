@@ -15,7 +15,7 @@ Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record nu
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Ids: | * Gesetzliche Krankenversicherung/Z234567890 (use: official)
+| Other Ids: | * Krankenversichertennummer/Z234567890 (use: official)
 * Private Krankenversicherung/123456 (use: secondary)
  |
 | Alt. Name: | Haffer (Name changed for Marriage) |
@@ -52,7 +52,7 @@ Maja Julia Van-der-Dussen (official) Female, DoB: 1968-09-19 ( Medical record nu
     "type" : {
       "coding" : [{
         "system" : "http://fhir.de/CodeSystem/identifier-type-de-basis",
-        "code" : "GKV"
+        "code" : "KVZ10"
       }]
     },
     "system" : "http://fhir.de/sid/gkv/kvid-10",

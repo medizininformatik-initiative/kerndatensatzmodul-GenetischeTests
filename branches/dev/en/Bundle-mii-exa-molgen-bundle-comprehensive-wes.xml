@@ -1129,7 +1129,7 @@
         </meta>
         <language value="en"/>
         <text>
-          <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Observation_mii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-molgen-variante-comprehensive-pathogenic-bundle</b></p><a name="mii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><a name="hcmii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-molgen-variante.html">MII PR MolGen Variante</a> version: 2027.0.1</p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span>, <span title="Codes:{http://terminology.hl7.org/CodeSystem/v2-0074 GE}">Genetics</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 69548-6}">Genetic variant assessment</span></p><p><b>subject</b>: <a href="Bundle-mii-exa-molgen-bundle-comprehensive-wes.html#Patient_mii-exa-molgen-patient-wes">Max Mustermann  Male, DoB: 1970-01-01 ( https://www.medizininformatik-initiative.de/fhir/patient-ids#WES2024001)</a></p><p><b>effective</b>: 2024-01-10</p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48018-6}">Gene studied [ID]</span></p><p><b>value</b>: <span title="Codes:{http://www.genenames.org/geneId HGNC:7132}">KMT2A</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48004-6}">DNA change (c.HGVS)</span></p><p><b>value</b>: <span title="Codes:{http://varnomen.hgvs.org NM_005933.3:c.3463C&gt;T}">NM_005933.3:c.3463C&gt;T</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48005-3}">Amino acid change (pHGVS)</span></p><p><b>value</b>: <span title="Codes:{http://varnomen.hgvs.org p.(Arg1155Ter)}">p.(Arg1155Ter)</span></p></blockquote></div>
+          <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Observation_mii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-molgen-variante-comprehensive-pathogenic-bundle</b></p><a name="mii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><a name="hcmii-exa-molgen-variante-comprehensive-pathogenic-bundle"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-molgen-variante.html">MII PR MolGen Variante</a> version: 2027.0.1</p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span>, <span title="Codes:{http://terminology.hl7.org/CodeSystem/v2-0074 GE}">Genetics</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 69548-6}">Genetic variant assessment</span></p><p><b>subject</b>: <a href="Bundle-mii-exa-molgen-bundle-comprehensive-wes.html#Patient_mii-exa-molgen-patient-wes">Max Mustermann  Male, DoB: 1970-01-01 ( https://www.medizininformatik-initiative.de/fhir/patient-ids#WES2024001)</a></p><p><b>effective</b>: 2024-01-10</p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48018-6}">Gene studied [ID]</span></p><p><b>value</b>: <span title="Codes:{http://www.genenames.org/geneId HGNC:7132}">KMT2A</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48004-6}">DNA change (c.HGVS)</span></p><p><b>value</b>: <span title="Codes:{http://varnomen.hgvs.org NM_001197104.2:c.3451C&gt;T}">NM_001197104.2:c.3451C&gt;T</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48005-3}">Amino acid change (pHGVS)</span></p><p><b>value</b>: <span title="Codes:{http://varnomen.hgvs.org p.(Arg1151Ter)}">p.(Arg1151Ter)</span></p></blockquote></div>
         </text>
         <status value="final"/>
         <category>
@@ -1190,8 +1190,8 @@
           <valueCodeableConcept>
             <coding>
               <system value="http://varnomen.hgvs.org"/>
-              <code value="NM_005933.3:c.3463C&gt;T"/>
-              <display value="NM_005933.3:c.3463C&gt;T"/>
+              <code value="NM_001197104.2:c.3451C&gt;T"/>
+              <display value="NM_001197104.2:c.3451C&gt;T"/>
             </coding>
           </valueCodeableConcept>
         </component>
@@ -1206,8 +1206,8 @@
           <valueCodeableConcept>
             <coding>
               <system value="http://varnomen.hgvs.org"/>
-              <code value="p.(Arg1155Ter)"/>
-              <display value="p.(Arg1155Ter)"/>
+              <code value="p.(Arg1151Ter)"/>
+              <display value="p.(Arg1151Ter)"/>
             </coding>
           </valueCodeableConcept>
         </component>

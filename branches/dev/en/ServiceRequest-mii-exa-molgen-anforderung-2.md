@@ -26,7 +26,7 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
 
 **requester**: [Dr. Linda Rubens(official)](Practitioner-mii-exa-molgen-practitioner-physician.md)
 
-**reasonCode**: Premature infant (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
+**reasonCode**: Preterm infant less than 37 completed weeks gestation (finding), Low birth weight infant (disorder), Fetal microcephaly (disorder), Carrier of muscular dystrophy (finding), Long eyelashes
 
 **reasonReference**: 
 
@@ -89,8 +89,8 @@ Profile: [MII PR MolGen Anforderung genetischer Test](StructureDefinition-mii-pr
   "reasonCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "395507008",
-      "display" : "Premature infant (finding)"
+      "code" : "1371409000",
+      "display" : "Preterm infant less than 37 completed weeks gestation (finding)"
     }]
   },
   {
